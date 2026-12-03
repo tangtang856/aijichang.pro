@@ -437,4 +437,19 @@
 
     renderCompare();
   }
+
+  /* 4. 回到顶部快捷按钮 */
+  var topBtn = document.getElementById("back-to-top");
+  if (topBtn) {
+    window.addEventListener(
+      "scroll",
+      function () {
+        topBtn.classList.toggle("is-visible", window.scrollY > 420);
+      },
+      { passive: true }
+    );
+    topBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 })();

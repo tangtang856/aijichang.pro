@@ -17,6 +17,8 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议 | AI机场志">
   <meta name="twitter:description" content="解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议","description":"解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。","datePublished":"2026-10-22","dateModified":"2026-12-03","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"AI机场志","url":"https://aijichang.pro/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://aijichang.pro/blog/"},{"@type":"ListItem","position":3,"name":"Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议","item":"https://aijichang.pro/blog/midjourney-discord-proxy-tips/"}]}</script>
@@ -94,6 +96,17 @@
           <h2 id="s3">三、网页版 Midjourney 的额外风控提示</h2>
           <p>如今越来越多创作者直接使用 <code>midjourney.com</code> 网页端生图，其前端托管在 Cloudflare 之后。若频繁切换高污染出口 IP，容易在每次刷新时反复弹出人机校验打断批量作图。建议将 <code>discord.com</code>、<code>discordapp.com</code> 与 <code>midjourney.com</code> 绑定至同一固定策略组，兼顾登录会话一致性与高清出图加载效率。</p>
 
+          
+    <div class="callout" style="margin-top:1.5rem;">
+      <div class="callout-title">延伸行动与站内关联推荐</div>
+      <p style="margin-bottom:0.65rem;">读完本文后，您可以直接进入对应的 <strong>AI 服务专用专题</strong>、查看实核品牌深度评测或同屏横向对比：</p>
+      <div class="hero-actions" style="margin-bottom:0;">
+        <a class="btn btn-sm btn-primary" href="../../recommend/ai/index.html">AI 服务专用专题</a>
+        <a class="btn btn-sm btn-secondary" href="../../compare/index.html#muguang,feimaoyun,firefly">横向对比相关品牌</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/muguang/index.html">暮光网络评测</a><a class="btn btn-sm btn-secondary" href="../../review/feimaoyun/index.html">飞猫云评测</a><a class="btn btn-sm btn-secondary" href="../../review/firefly/index.html">萤火虫评测</a>
+      </div>
+    </div>
+
           <h2>相关推荐阅读</h2>
           <div class="grid-3" style="margin-top:0.85rem;">
             
@@ -113,6 +126,18 @@
               <div class="card-footer"><a href="../openai-api-developer-routing/index.html">阅读 &rarr;</a></div>
             </div>
           </div>
+          
+    <nav class="pager-nav" aria-label="连续阅读导航">
+      <a class="pager-card" href="../cursor-copilot-low-latency-nodes/index.html">
+        <span class="pager-dir">&larr; 上一篇 (46/100)</span>
+        <span class="pager-title">Cursor 与 GitHub Copilot 编程补全卡顿？低延迟节点选择思路</span>
+      </a>
+      <a class="pager-hub" href="../index.html">全部 100 篇文章</a>
+      <a class="pager-card pager-card-next" href="../perplexity-ai-search-network/index.html">
+        <span class="pager-dir">下一篇 (48/100) &rarr;</span>
+        <span class="pager-title">Perplexity AI 联网检索加速指南：选日新美欧哪个节点更快？</span>
+      </a>
+    </nav>
         </article>
         
     <aside class="sidebar" aria-label="侧边栏导航">
@@ -126,7 +151,7 @@
       <div class="sidebar-box">
         <h3>相关专题与工具</h3>
         <ul class="sidebar-links">
-          <li><a href="../../recommend/ai/index.html">进入对应场景机场推荐</a></li><li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li><li><a href="../../compare/index.html">机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台使用教程中心</a></li>
+          <li><a href="../../recommend/ai/index.html">进入对应场景机场推荐</a></li><li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li><li><a href="../../compare/index.html">机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台使用教程中心</a></li><li><a href="../../blog/claude-account-safety-network/index.html">Claude 账号频繁触发验证甚至受限？网络与节点层面的 5 条避坑守则</a></li><li><a href="../../blog/gemini-region-availability-guide/index.html">Google Gemini 提示地区不支持怎么办？节点国家与账号归属排查</a></li><li><a href="../../blog/cursor-copilot-low-latency-nodes/index.html">Cursor 与 GitHub Copilot 编程补全卡顿？低延迟节点选择思路</a></li><li><a href="../../blog/perplexity-ai-search-network/index.html">Perplexity AI 联网检索加速指南：选日新美欧哪个节点更快？</a></li>
         </ul>
       </div>
       <div class="sidebar-box">
@@ -197,6 +222,7 @@
     </div>
   </div>
 
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
   <script src="../../js/airports-data.js" defer></script>
   <script src="../../js/app.js" defer></script>
 </body>

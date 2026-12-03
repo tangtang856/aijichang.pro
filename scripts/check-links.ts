@@ -26,7 +26,7 @@ export function runLinkCheck(rootDir = process.cwd()) {
     let m;
     while ((m = attrRegex.exec(stripped)) !== null) {
       const rawUrl = m[1].trim();
-      if (!rawUrl || rawUrl.startsWith("#") || rawUrl.startsWith("mailto:") || rawUrl.startsWith("tel:")) continue;
+      if (!rawUrl || rawUrl.startsWith("#") || rawUrl.startsWith("mailto:") || rawUrl.startsWith("tel:") || rawUrl.startsWith("data:")) continue;
       if (rawUrl.startsWith("http://") || rawUrl.startsWith("https://")) continue;
 
       totalCheckedLinks += 1;

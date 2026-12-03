@@ -17,6 +17,8 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="机场与 VPN 节点使用教程中心：30 篇全平台客户端与排错指南 | AI机场志">
   <meta name="twitter:description" content="涵盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、AI 编程分流、流媒体与排错共 30 篇机场节点实操配置教程。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"}]}</script>
 </head>
@@ -70,6 +72,23 @@
     </div>
     <section class="section">
       <div class="container">
+        <div class="starter-path" aria-label="教程上手推荐路线">
+          <div class="starter-step">
+            <small>STEP 01 · 新手必读</small>
+            <a href="subscription-basics/index.html">机场订阅链接与分流基础教程</a>
+            <span>先搞懂订阅格式与 Rule 规则模式</span>
+          </div>
+          <div class="starter-step">
+            <small>STEP 02 · 按设备上手</small>
+            <a href="windows/index.html">Windows</a> / <a href="ios/index.html" style="display:inline;">iOS</a> / <a href="android/index.html" style="display:inline;">Android</a>
+            <span>3 分钟导入订阅，支持一键自动更新</span>
+          </div>
+          <div class="starter-step">
+            <small>STEP 03 · 进阶容灾</small>
+            <a href="dual-subscription-failover/index.html">双机场订阅热备配置教程</a>
+            <span>主力专线 + 飞V 不限时 3 秒无缝切换</span>
+          </div>
+        </div>
         <div class="filter-toolbar">
           <div class="filter-bar" data-filter-bar="#guides-grid" role="group" aria-label="按平台筛选教程">
             <button type="button" class="filter-tab is-active" data-filter="all">全部 (30)</button>
@@ -414,6 +433,7 @@
     </div>
   </div>
 
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
   <script src="../js/airports-data.js" defer></script>
   <script src="../js/app.js" defer></script>
 </body>
