@@ -908,8 +908,10 @@ pre code { background: transparent; color: inherit; border: none; padding: 0; }
   margin-bottom: 1.45rem;
 }
 
-table { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 0.89rem; }
-th, td { padding: 0.82rem 0.78rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table { width: 100%; border-collapse: collapse; min-width: 0; font-size: 0.88rem; }
+th, td { padding: 0.76rem 0.72rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.prose table { font-size: 0.85rem; }
+.prose th, .prose td { padding: 0.68rem 0.62rem; }
 th {
   background: linear-gradient(180deg, #f8faff 0%, #eef2ff 100%);
   color: var(--text);
@@ -976,18 +978,18 @@ tbody tr:hover { background: #f8faff; }
 
 .article-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 2.2rem;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.75rem;
   align-items: start;
   padding: 2.25rem 0 3.2rem;
 }
 .prose {
-  max-width: var(--prose);
+  max-width: 100%;
   min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 1.85rem 2rem;
+  padding: 1.75rem 1.85rem;
   box-shadow: var(--shadow-card);
 }
 .prose h2 {
@@ -1369,4 +1371,5 @@ tbody tr:hover { background: #f8faff; }
     grid-template-columns: minmax(0, 1fr);
   }
   .brand-domain, .top-ticker { display: none; }
+  table { min-width: 620px; }
 }

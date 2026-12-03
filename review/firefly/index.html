@@ -115,36 +115,27 @@
       <table>
         <thead>
           <tr>
-            <th>套餐名称</th>
-            <th>参考价格</th>
-            <th>计费周期</th>
-            <th>标称流量</th>
-            <th>基准每 GB 单价</th>
-            <th>端口带宽</th>
-            <th>设备并发</th>
+            <th>套餐名称与周期</th>
+            <th>价格 / 每 GB 成本</th>
+            <th>流量配额</th>
+            <th>端口与并发</th>
             <th>说明与备注</th>
           </tr>
         </thead>
         <tbody>
           
           <tr>
-            <td><strong>标准月付版</strong></td>
-            <td>¥16</td>
-            <td>月付</td>
-            <td>160GB（基准 1x）</td>
-            <td><strong>约 ¥0.100 / GB</strong></td>
-            <td>600 Mbps（资料标注）</td>
-            <td>5 台设备</td>
+            <td><strong>标准月付版</strong><br><span style="font-size:0.8rem;color:#64748b;">月付</span></td>
+            <td class="num"><strong>¥16</strong><br><span style="font-size:0.8rem;color:#64748b;">约 ¥0.100 / GB</span></td>
+            <td class="num"><strong>160GB</strong><br><span style="font-size:0.8rem;color:#64748b;">基准 1x</span></td>
+            <td class="num"><strong>600 Mbps</strong><br><span style="font-size:0.8rem;color:#64748b;">5 台设备</span></td>
             <td>¥16/月 160GB，每 GB ¥0.100，支持 VLESS / Trojan</td>
           </tr>
           <tr>
-            <td><strong>特惠年付折算档</strong></td>
-            <td>¥96</td>
-            <td>年付折算（参考约¥8/月）</td>
-            <td>720GB（基准 1x）</td>
-            <td><strong>约 ¥0.133 / GB</strong></td>
-            <td>300 Mbps（资料标注）</td>
-            <td>3 台设备</td>
+            <td><strong>特惠年付折算档</strong><br><span style="font-size:0.8rem;color:#64748b;">年付折算（参考约¥8/月）</span></td>
+            <td class="num"><strong>¥96</strong><br><span style="font-size:0.8rem;color:#64748b;">约 ¥0.133 / GB</span></td>
+            <td class="num"><strong>720GB</strong><br><span style="font-size:0.8rem;color:#64748b;">基准 1x</span></td>
+            <td class="num"><strong>300 Mbps</strong><br><span style="font-size:0.8rem;color:#64748b;">3 台设备</span></td>
             <td>参考资料仅标注折算约 ¥8/月（60GB/月），一次性年付总价以官网实时结算页为准</td>
           </tr>
         </tbody>
@@ -172,12 +163,12 @@
       <table>
         <thead>
           <tr>
-            <th>测试节点地区</th>
-            <th>参考延迟</th>
-            <th>网络抖动</th>
-            <th>晚高峰丢包率</th>
-            <th>参考峰值下载（可视化比例）</th>
-            <th>YouTube 4K 速率参考</th>
+            <th>节点地区</th>
+            <th>延迟</th>
+            <th>抖动</th>
+            <th>晚高峰丢包</th>
+            <th>峰值下载参考</th>
+            <th>YouTube 4K</th>
           </tr>
         </thead>
         <tbody>
@@ -187,9 +178,9 @@
             <td class="num nowrap">19 ms</td>
             <td class="num nowrap">1.5 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>546 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:55%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:55%;"></div></div>
             </td>
             <td class="num nowrap">80,481 Kbps</td>
           </tr>
@@ -198,9 +189,9 @@
             <td class="num nowrap">31 ms</td>
             <td class="num nowrap">1.9 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>519 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:52%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:52%;"></div></div>
             </td>
             <td class="num nowrap">77,591 Kbps</td>
           </tr>
@@ -209,9 +200,9 @@
             <td class="num nowrap">49 ms</td>
             <td class="num nowrap">2.0 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>537 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:54%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:54%;"></div></div>
             </td>
             <td class="num nowrap">79,633 Kbps</td>
           </tr>
@@ -220,9 +211,9 @@
             <td class="num nowrap">59 ms</td>
             <td class="num nowrap">2.0 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>518 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:52%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:52%;"></div></div>
             </td>
             <td class="num nowrap">71,752 Kbps</td>
           </tr>
@@ -231,9 +222,9 @@
             <td class="num nowrap">143 ms</td>
             <td class="num nowrap">3.0 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>483 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:48%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:48%;"></div></div>
             </td>
             <td class="num nowrap">64,324 Kbps</td>
           </tr>
@@ -242,9 +233,9 @@
             <td class="num nowrap">172 ms</td>
             <td class="num nowrap">3.1 ms</td>
             <td class="num nowrap">0.4% ~ 0.8%</td>
-            <td class="num nowrap">
+            <td class="num">
               <strong>450 Mbps</strong>
-              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:45%;"></div></div>
+              <div class="meter-track" style="margin-top:4px;min-width:72px;"><div class="meter-fill" style="width:45%;"></div></div>
             </td>
             <td class="num nowrap">60,529 Kbps</td>
           </tr>
