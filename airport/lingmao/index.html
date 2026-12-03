@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>灵猫（Civet）在<a href="../../ranking/overall/index.html">综合推荐榜</a>排名第 5 位，定位于 25 元级标准 IPLC 专线服务。相较于 10–20 元区间注重流量单价或性价比折中的入门方案，灵猫直接从 ¥25/月起步，面向对跨境延迟敏感、需要稳定带宽承载日常办公与中重度开发任务的用户群体。</p><p>在 24–25 元这一核心专线价格带，它与<a href="../../review/flashleap/index.html">闪跃</a>（¥24/150GB）、<a href="../../review/yinxingren/index.html">隐形人</a>（¥24/144GB）及<a href="../../review/laddercloud/index.html">梯子云</a>（¥25/125GB）形成正面竞争，整体更偏向“无多余宣传噱头、协议简洁、千兆旗舰上限高”的稳健风格，更多横向差异可阅读 <a href="../../blog/25-yuan-pure-line-comparison/index.html">24–25 元档专线横评</a>。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>灵猫在公开资料中未列示额外优惠码，两档月付方案定价透明：IPLC 专线版为 ¥25/月含 150GB 流量（折算 ¥0.167/GB），标配 500Mbps 端口带宽与 4 台设备同时在线；旗舰大流量版为 ¥48/月含 350GB 流量（折算 ¥0.137/GB），端口规格跃升至 1000Mbps 且支持 6 台设备在线。</p><p>选购决策上，150GB 的基础配额对绝大多数研发人员、跨境电商运营与多端个人用户来说是一个很舒服的甜点：每天 4–5GB 流量足以覆盖一整天的 IDE 插件联网、文档协作、AI 对话与适量视频浏览。若你是双人共用、拥有 5–6 台联网设备（含 Apple TV 等客厅大屏设备），或每周有大量海外高清视频与模型文件拉取需求，建议直接选择 ¥48 旗舰大流量版，不仅流量翻倍有余，1000Mbps 端口也能释放完整宽带性能。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：英国伦敦 / 德国法兰克福 Telehouse 数据中心</li>
           </ul>
+          <p>灵猫采用纯粹的 <a href="../../glossary/iplc-iepl/index.html">IPLC 专线</a>架构，覆盖香港、台湾、日本、新加坡、美国、英国与德国七个核心节点区域，在跨区传输阶段绕开普通公网国际出口拥堵。协议方面提供 V2Ray 与 Shadowsocks 双主流协议，虽然没有额外集成 Trojan 或 Hysteria 2，但 V2Ray 与 SS 在 Clash Verge Rev、sing-box、Shadowrocket 以及 v2rayNG 等客户端中均拥有最成熟的内核支持。</p><p>在实际配置中，使用 Mihomo（Clash Verge Rev）或 sing-box 时建议开启延迟测试策略组并设置合理的测速间隔（例如 300–600 秒），避免过于频繁的健康检查请求消耗额外连接数；对于看重低功耗的移动设备，优先绑定 Shadowsocks 节点往往能带来更轻快的响应体验。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +245,7 @@
         </tbody>
       </table>
     </div>
+          <p>根据第三方收录参考测速（jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 环境；本站独立实测尚未核实），灵猫在高速率区间表现亮眼：香港（HK）延迟低至 12ms、抖动 0.8ms、丢包率 0.1%–0.3%，下载达到 879Mbps，YouTube 4K 码率 131,858Kbps；台湾（TW）16ms / 844Mbps，日本（JP）33ms / 837Mbps，新加坡（SG）37ms / 832Mbps。</p><p>跨太平洋与欧亚线路同样强劲，美国（US）115ms / 764Mbps、欧洲（DE/UK）132ms / 749Mbps。近端全线突破 830Mbps 且香港延迟压低到 12ms，说明其专线负载控制较好；不过实际表现仍需用户按月实测各自宽带链路验证。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

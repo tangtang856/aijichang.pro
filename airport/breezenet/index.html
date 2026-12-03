@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>微风网络（Breezenet）在<a href="../../ranking/overall/index.html">综合推荐榜</a>位列第 1 位，其核心定位是“以入门级月付预算提供 IEPL/IPLC 专线接入与超大容量流量”。在常规市场定价体系中，多数 IPLC/IEPL 专线服务起步价往往落在 19–25 元/100GB 区间，而微风网络通过微风入门版 ¥8/月 200GB 与微风进阶版 ¥18/月 500GB 两档月付方案，直接击穿了百元以内高流量专线的价格带。</p><p>从生态卡位来看，它既不同于以 ¥4.9/100GB 主打超低门槛与不限时备用的<a href="../../review/feiv/index.html">飞V（FlyV）</a>，也明显区别于 ¥24–¥25 起步的纯高单价专线品牌，更适合预算敏感但又希望保留三协议兼容性与多端设备并发的个人主力用户，详情可结合<a href="../../compare/index.html#breezenet,feimaoyun">微风网络与飞猫云对比</a>一并评估。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>微风网络的两档在售套餐定价结构十分清晰，且折算单位成本极低。微风入门版为 ¥8/月含 200GB 流量（折算 ¥0.040/GB），提供 500Mbps 端口带宽与 4 台设备同时在线；微风进阶版为 ¥18/月含 500GB 流量（折算 ¥0.036/GB），端口提升至 1000Mbps 且设备额度扩充至 6 台。若官网活动期间支持叠加优惠码 <code>weifeng90</code>，实付单价还可进一步下探。</p><p>按日常消耗模型测算：若每月以网页检索、ChatGPT/Claude 文本对话、代码拉取及少量 1080P 视频为主，月耗通常在 60GB–150GB 之间，微风入门版 200GB 绰绰有余。但若家里有手机、平板、台式机、笔记本等 5–6 台终端并行，或经常观看 YouTube 4K 高码率视频（每小时约 5–7GB）及拉取大型镜像，且考虑到参考资料提示入门版在特大促销期偶尔需智能排队，建议直接上 ¥18/月的微风进阶版换取千兆端口与更高并发余量。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>在传输架构上，微风网络采用 <a href="../../glossary/iplc-iepl/index.html">IEPL/IPLC 专线</a>，通过跨境点对点内网传输避开公网国际出口在晚高峰的拥塞路由，节点覆盖香港、台湾、日本、新加坡、美国、英国与德国七大核心地区。协议栈同时提供 VLESS、Shadowsocks 与 Trojan 三种成熟方案，兼顾老旧客户端兼容性与现代加密抗干扰能力。</p><p>客户端调优方面，桌面端推荐使用基于 Mihomo 内核的 Clash Verge Rev 或 sing-box，移动端可选择 Shadowrocket（iOS）与 v2rayNG / Clash Meta for Android。若宽带对标准 TLS 握手更友好，优先启用 Trojan 或 VLESS；若追求移动设备低电量与低首包开销，可切换 Shadowsocks。同时建议开启 Rule 规则分流模式并配合 <a href="../../guides/dns-leak-fix/index.html">DNS 防泄漏配置</a>，确保国内流量直连不占专线配额。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +245,7 @@
         </tbody>
       </table>
     </div>
+          <p>依据第三方收录基准（来源：jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 参考环境；需注意本站独立实测尚未核实），微风网络在港台日新近端节点的表现相当均衡：香港（HK）延迟 15ms、抖动 0.8ms、丢包率 0.1%–0.2%，下载峰值达 831Mbps，YouTube 4K 码率基准为 122,131Kbps；台湾（TW）17ms / 802Mbps，日本（JP）32ms / 792Mbps，新加坡（SG）39ms / 759Mbps。</p><p>跨洲节点方面，美国（US）120ms / 726Mbps、欧洲（DE/UK）129ms / 701Mbps 的参考吞吐同样保持在 700Mbps 以上。这组第三方数据表明其骨干带宽冗余充足，足以支撑多路 4K 串流与高频代码同步；但实际到户速度仍取决于本地运营商、终端路由器性能以及是否处于入门版特大促销排队时段。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>萤火虫（Firefly）在<a href="../../ranking/overall/index.html">综合推荐榜</a>排名第 7 位，定位为“预算友好型的优质优化线路轻量机场”。与前面几家主打 IEPL/IPLC 纯内网专线的品牌不同，萤火虫没有走高溢价专线路线，而是通过优质公网优化线路配合 VLESS 与 Trojan 两大现代轻量化协议，把价格压在 ¥16/月 160GB 与折算约 ¥8/月的轻量年付区间。</p><p>横向对比同价位产品，萤火虫在协议现代化程度上优于部分仅提供老旧协议的入门机场；不过相比同为 ¥16 起步且给到 350GB 双线冗余的<a href="../../review/feimaoyun/index.html">飞猫云</a>，萤火虫更适合流量需求适中、偏好 VLESS/Trojan 简洁体验的轻量与中度用户，详细对比可查阅<a href="../../blog/firefly-vs-feimaoyun/index.html">萤火虫与飞猫云对比分析</a>。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>萤火虫的套餐面向不同使用强度的轻中度用户设计，并支持优惠码 <code>firefly</code>：标准月付版为 ¥16/月含 160GB 流量（折算 ¥0.100/GB），提供 600Mbps 端口与 5 台设备同时在线；特惠年付折算约 ¥8/月，每月包含 60GB 流量、300Mbps 端口与 3 台设备在线。</p><p>从实际消费模型来看，¥16/160GB 是极其均衡的起步选择：支持多达 5 台设备同时在线，覆盖手机、笔记本、平板甚至备用机绰绰有余，160GB 配额应对日常网页查阅、AI 工具对话、社交刷图与适度 1080P/4K 视频毫无压力。而每月 60GB 的特惠年付虽然折算单月仅约 ¥8，但端口降至 300Mbps 且仅限 3 台设备，仅建议长期确认稳妥后的极轻度用户考虑，新客切忌首单直接锁死年付。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>网络架构方面，萤火虫采用“优质优化线路”，覆盖香港、台湾、日本、新加坡、美国、英国与德国七个常用地区。虽然并非纯 IPLC/IEPL 内网点对点专线，但通过优化跨境入口与落地路由，依然能提供远胜直连节点的日常访问体验。协议栈设计得十分现代且克制，专精 VLESS 与 Trojan 两种基于现代 TLS/轻量传输的模型，有效减少了传统加密协议的特征开销与高丢包重传延迟。</p><p>在 Clash Verge Rev（Mihomo）、sing-box、Shadowrocket 或 v2rayNG 客户端中导入订阅即可直接识别。建议优先开启基于域名分流的 Rule 模式，配合<a href="../../guides/windows/index.html">Windows 客户端设置教程</a>或移动端引导完成本地 DNS 调优，最大限度发挥优化线路在网页秒开与接口调用上的响应速度。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +245,7 @@
         </tbody>
       </table>
     </div>
+          <p>参考第三方收录基准（jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 采集；本站独立实测尚未核实），萤火虫的数据客观反映了“优质优化线路”与“纯专线”的真实梯度差：香港（HK）延迟 19ms、抖动 1.5ms、丢包率 0.4%–0.8%，下载 546Mbps，YouTube 4K 基准 80,481Kbps；台湾（TW）31ms / 519Mbps，日本（JP）49ms / 537Mbps，新加坡（SG）59ms / 518Mbps。</p><p>欧美方向美国（US）143ms / 483Mbps、欧洲（DE/UK）172ms / 450Mbps。尽管延迟略高于 11–15ms 级的纯专线品牌，但 450–546Mbps 的全区下载速度依然足够流畅播放 4K 视频与应付高强度科研检索。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

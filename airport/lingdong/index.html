@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>灵动云（Lingdong）</strong>在榜单中位列第 13 名，定位为面向常规办公与日常追剧人群的<strong>优化节点线路</strong>中档机场。它没有追求花哨的营销概念或高频促销折扣（参考资料提示其促销活动相对较少，且未公示优惠码），而是以标准的 ¥20 起步月付、Trojan/Shadowsocks 双成熟协议和简洁的两档定价结构维持日常运营。</p>
+<p>放在全库横向对比中，灵动云处于典型的中游均衡带：它不像 <a href="../../review/feiv/index.html">飞V</a> 那样主打 ¥4.9 超低入门价，也没有 <a href="../../review/yinxingren/index.html">隐形人</a> 的 IEPL 纯专线加持，但 ¥36/月 260GB 的畅享月付档兼具实用单价与 800Mbps 端口，适合喜欢稳定省心、对极限千兆跑分无执念的个人用户。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>灵动云（Lingdong）提供两款结构清晰的月付套餐。基础款<strong>均衡基础版</strong>为 ¥20/月 100GB，限 400Mbps 带宽与 4 台设备，折算约 ¥0.200/GB；高阶款<strong>畅享月付版</strong>定价 ¥36/月 260GB，端口翻倍至 800Mbps 且放宽到 6 台在线，单价显著下降至 ¥0.138/GB。</p>
+<p>从消费模型来看，两档之间的单价差（¥0.200 vs ¥0.138）非常明显：基础版 100GB 只适合轻度查阅文档、收发海外邮件或偶尔用用 AI 对话的极简用户；只要日常会刷 YouTube 4K、看 Netflix 或在手机与电脑之间频繁切换同步，每月 100GB 往往在第三周就捉襟见肘，此时多花 ¥16 升级到 ¥36 畅享版，流量直接增加 1.6 倍且带宽翻倍，实用价值高出许多。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>线路技术上，灵动云（Lingdong）采用常规<strong>优化节点线路</strong>，主要通过精选跨境中转与智能路由优化传输质量，核心协议采用 <strong>Trojan</strong> 与 <strong>Shadowsocks</strong> 组合。Trojan 依托标准 HTTPS TLS 握手伪装，在防探测与晚高峰抗阻断上表现稳健，而 Shadowsocks 则承担低资源占用的常规加速任务，两者都具备极佳的全平台通用性。</p>
+<p>搭配 <strong>Mihomo</strong> 或 <strong>sing-box</strong> 内核时，无需复杂参数调优即可直接解析全部节点。日常建议开启 Trojan 主节点配合 <code>url-test</code> 延迟优选组，若在部分网络环境下出现 TLS 握手超时，可参考 <a href="../../guides/system-time-tls-fix/index.html">系统时间与 TLS 握手排错指南</a> 校准本地时钟；由于线路丢包率略高于纯内网专线，不建议在节点上开启高频自动重连脚本。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +248,8 @@
         </tbody>
       </table>
     </div>
+          <p>引用第三方基准测试记录（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），灵动云（Lingdong）整体呈现出中游优化线的稳态特征：香港延迟 22ms、抖动 1.7ms、丢包 0.4%–0.8%，下行 559Mbps，YouTube 4K 速率 84,364Kbps。</p>
+<p>其它区域数据分布均匀：台湾 32ms / 547Mbps、日本 48ms / 551Mbps、新加坡 59ms / 521Mbps，以及跨洋美国 143ms / 500Mbps、欧洲 163ms / 477Mbps。虽然绝对带宽和 0.4%–0.8% 的丢包率不敌 800–995Mbps 级的专线梯队，但 477–559Mbps 的参考下行对单人日常 4K 播放与常规网页/AI 交互仍绰绰有余。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

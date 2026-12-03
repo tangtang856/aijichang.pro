@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>梯子云（LadderCloud）</strong>位居总榜第 11 位，采用<strong>优化中转与专线混合</strong>架构，主打三协议全兼容与高阶大流量弹性供应。与同样处在 20–50 元价位段的 <a href="../../review/kuajie/index.html">跨界</a>、<a href="../../review/quanqiuyun/index.html">全球云</a> 相比，梯子云的入门起步门槛略高（¥25/月），但在协议覆盖广度与高阶流量池深度上留出了更大冗余空间。</p>
+<p>它的核心受众非常明确：不愿折腾客户端协议适配、希望一套订阅同时搞定手机、桌面电脑和老旧路由器的中大流量用户。该品牌未额外公示优惠码，而是把资源集中在 Shadowsocks/Trojan/V2Ray 全兼容接入与千兆高阶扩容上，覆盖香港、台湾、日本、新加坡、美国与英德七大区域，属于稳扎稳打的实用派定位。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>梯子云（LadderCloud）采用两档月付设计。基础档<strong>中转基础版</strong>为 ¥25/月 125GB，限 500Mbps 带宽与 4 台设备，折合每 GB 约 ¥0.200；高阶档<strong>海量专线版</strong>定价 ¥48/月，表格稳妥标称 350GB 流量（参考备注提及最高弹性可达 500GB）、1000Mbps 端口与 6 台在线设备，按 350GB 保底口径计算单价大幅降至 ¥0.137/GB。</p>
+<p>算一笔简单的账：基础版 ¥0.200/GB 的单位流量成本在同类品牌中并不算低，仅适合月耗精准控制在 100GB 以内、看重全协议省心接入的用户；一旦月流量需求来到 150GB 以上，升级至 ¥48 海量专线版相当于预算不到翻倍（+92%），却换来保底近 3 倍的流量（最高弹性甚至接近 4 倍）及翻倍的千兆端口，显然进阶档才是梯子云真正的甜点配置。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：英国伦敦 / 德国法兰克福 Telehouse 数据中心</li>
           </ul>
+          <p>在传输层，梯子云（LadderCloud）采取<strong>优化中转与专线混合</strong>的折中策略：热门核心节点依托专线保证低抖动，部分长尾或负载分流通道由优质 BGP 中转承载，从而控制整体运维成本并维持 0.1%–0.2% 的低丢包区间。尤为难得的是它同时支持 <strong>Shadowsocks、Trojan 与 V2Ray</strong> 三大经典协议，无论老版本客户端还是新内核均能开箱读取。</p>
+<p>在 <strong>Mihomo</strong> 与 <strong>sing-box</strong> 配对上，建议在策略组中把香港、日本等高频节点的 Trojan 或 Shadowsocks 线路置于自动测速优先位，获得更低的 TLS 握手延迟；而 V2Ray 节点可作为部分运营商对特定端口 QoS 限速时的轮换备选。设备管理方面，Windows/macOS 主机推荐按 <a href="../../guides/windows-singbox/index.html">sing-box 规则配置指南</a> 开启 Tun 模式接管命令行与海外桌面应用。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +248,8 @@
         </tbody>
       </table>
     </div>
+          <p>参考第三方评测数据（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），梯子云（LadderCloud）在全区域维持 0.1%–0.2% 丢包水平，亚太近端速率表现相当扎实：香港 15ms / 1.1ms 抖动 / 814Mbps（YouTube 4K 119,910Kbps）、台湾 15ms / 774Mbps。</p>
+<p>日本与新加坡节点分别为 33ms / 791Mbps 与 36ms / 770Mbps，体感响应敏捷；跨洋链路美国延迟 120ms / 712Mbps、欧洲 131ms / 704Mbps。整组数据曲线平滑，亚太至欧美下载均守住 700Mbps 以上大关，说明其中转与专线混合调度在参考环境下表现均衡。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

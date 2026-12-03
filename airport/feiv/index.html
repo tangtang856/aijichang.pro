@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>飞V（FlyV）</strong>排在榜单第 10 位，是全站 14 个收录品牌中定价门槛最低且产品定位最独特的<strong>优化线路</strong>服务商。它用 ¥4.9/月 100GB 的官方直供特惠价直接击穿入门底线，同时提供了全库罕见的 <strong>¥29 不限时 200GB 永久不清零流量包</strong>，在以纯月付主导的机场市场中切出了精准的“极低预算 + 长期冷备份”生态位。</p>
+<p>与动辄 ¥20–¥30 起步的纯专线机场（如 <a href="../../review/yinxingren/index.html">隐形人</a> 或 <a href="../../review/wavenet/index.html">浪网</a>）不同，飞V 并不追求极致千兆与豪华节点池，而是将带宽成本压缩在精选节点与 Trojan/V2Ray 基础协议上，适合作为预算有限新手的第一张低成本入场券，或主力专线用户的第二应急保底订阅。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>飞V（FlyV）的两套方案服务于完全不同的使用频率，不可简单用月付单价混同比较。<strong>轻量入门版</strong>仅售 ¥4.9/月，含 100GB 流量、300Mbps 端口与 3 台设备，折合仅 ¥0.049/GB，试错成本几乎可以忽略；<strong>不限时海量版</strong>一次性 ¥29 买断 200GB 流量，永久不清零，支持 500Mbps 端口与 5 台设备，折算约 ¥0.145/GB。</p>
+<p>具体选择建议极其明确：如果你每天都需要稳定查阅文献、轻度使用网页服务且月流量不超过 80GB，直接按月续 ¥4.9 轻量版性价比全站无敌；如果你本身已经买了其它主力专线机场，只是偶尔在主线维护、出差或月末流量见底时应急顶上，每月消耗不到 15–20GB，那么 ¥29 不限时包能用上大半年甚至一年，摊薄下来每月不到 ¥3。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>在网络架构上，飞V（FlyV）采用常规<strong>优化线路</strong>而非高成本纯内网专线，资料亦坦诚提示其<strong>节点数量相对精简，且晚高峰带宽存在一定限制</strong>。这一架构特性反映在参考指标上就是丢包率略高于专线品牌（0.4%–0.8%），但好在协议选择了兼容性极佳的 <strong>Trojan</strong> 与 <strong>V2Ray</strong>，能在多数客户端上零门槛导入运行。</p>
+<p>若搭配 <strong>Mihomo</strong> 或 <strong>sing-box</strong> 内核，建议配合 <a href="../../guides/dual-subscription-failover/index.html">双订阅主备容灾（fallback）策略</a> 使用：将主力专线设为优先组，把飞V（FlyV）的 Trojan 节点放入 fallback 故障转移组，并拉长健康检查间隔（如 600 秒）以减少探测流量损耗。单用时优先勾选延迟最低的香港或日本节点，避开晚高峰大文件并发下载。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +248,8 @@
         </tbody>
       </table>
     </div>
+          <p>据第三方收录基准数据（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），飞V（FlyV）的速率呈现出与价位相符的中游优化线特征：香港延迟 22ms、抖动 1.6ms、丢包 0.4%–0.8%，下行 625Mbps，YouTube 4K 码率 98,952Kbps。</p>
+<p>其他地区参考数据为：台湾 29ms / 581Mbps、日本 52ms / 595Mbps、新加坡 53ms / 588Mbps，以及跨洋的美国 140ms / 540Mbps、欧洲 166ms / 534Mbps。虽然绝对延迟比 IEPL 专线高出约 10–35ms 且存在轻微丢包，但 534–625Mbps 的标称参考下载仍远超 4K 视频解码门槛，不过实际晚高峰限速幅度仍需以日后实测为准。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

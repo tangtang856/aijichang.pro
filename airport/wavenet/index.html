@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>浪网（WaveNet）</strong>排在榜单第 12 位，定位为偏中高端的<strong>自研客户端优化线路</strong>服务商。与完全依赖第三方开源客户端起步的传统机场不同，浪网将核心卖点放在“官方自研客户端的一体化开箱体验”以及 VLESS/Trojan 现代协议栈之上，同时给到了 5–8 台较为宽松的同时在线设备配额。</p>
+<p>从定价区间看，¥30/月 150GB 与 ¥58/月 360GB 属于全站偏高客单价阵营（高于同梯队的 <a href="../../review/kuajie/index.html">跨界</a> 与 <a href="../../review/yinxingren/index.html">隐形人</a>），且既不设低价试错档和按量不限时包，也暂未列示优惠码。这意味着它瞄准的是对十几元价差不敏感、不愿折腾复杂分流规则、希望安装即可稳定跑满千兆带宽的进阶办公与 AI 用户。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>浪网（WaveNet）的两款主力月付方案节奏分明：<strong>自研优化版</strong>定价 ¥30/月 150GB，给到 600Mbps 端口与 5 台在线，折合 ¥0.200/GB；<strong>自研旗舰版</strong>定价 ¥58/月 360GB，开放 1000Mbps 全速端口与 8 台设备并发，单价回落至 ¥0.161/GB。</p>
+<p>按使用模型评估，个人用户日常携带手机、平板和笔记本共 3–4 台设备，月消耗约 100–140GB 处理 AI 工作流、高清会议与文档同步时，¥30 优化版即可完全覆盖，且 600Mbps 端口足够应付大附件秒传；若存在团队小型合租、家庭多电视与多台桌面机同时在线（5–8 台），或者每月 4K 流媒体与模型权重下载频繁突破 200GB，升级到 ¥58 旗舰版不仅能多撑 3 台终端，千兆端口与每 GB 节省近 20% 的单价差也会体现出价值。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：英国伦敦 / 德国法兰克福 Telehouse 数据中心</li>
           </ul>
+          <p>技术实现上，浪网（WaveNet）以<strong>自研客户端优化线路</strong>配合 <strong>VLESS 与 Trojan</strong> 双现代协议构建传输通道。VLESS 相比早期协议大幅削减了冗余加密头开销，对现代加密指令集极为友好；Trojan 则依靠标准 TLS 特征隐蔽穿行，两者结合能有效规避深层包检测干扰，助力其在参考测试中交出 0.0% 丢包的成绩。</p>
+<p>在客户端生态方面，不爱折腾的用户可直接用官方自研客户端一键直连；而熟悉分流的进阶玩家依然可以通过订阅链接接入 <strong>Mihomo（Clash Verge Rev）</strong> 或 <strong>sing-box</strong>。推荐在 sing-box 中启用 VLESS 节点的标准 TLS/Vision（视节点下发参数而定）直连策略组，并搭配 <a href="../../guides/android-singbox/index.html">Android sing-box 配置教程</a> 或桌面端分流模板，实现国内外流量毫秒级无感切换。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +248,8 @@
         </tbody>
       </table>
     </div>
+          <p>根据第三方收录数据（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），浪网（WaveNet）的峰值吞吐能力相当突出：香港延迟 12ms、抖动 0.7ms、丢包 0.0%，下载实录高达 995Mbps，YouTube 4K 码率达到 158,039Kbps，几乎顶到测试环境千兆天花板。</p>
+<p>其余区域保持全线 0.0% 丢包记录，但中远端延迟呈现典型路由阶梯：台湾 30ms / 945Mbps、日本 49ms / 983Mbps、新加坡 54ms / 937Mbps，美国 140ms / 889Mbps，欧洲 160ms / 853Mbps。换言之，它的吞吐带宽极其充沛，近端香港极快，而台日新欧美延迟略高于纯 IEPL 专线约 15–30ms，更偏重高吞吐体验。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

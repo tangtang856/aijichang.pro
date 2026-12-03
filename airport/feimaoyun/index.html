@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>飞猫云（FlyCat）位居<a href="../../ranking/overall/index.html">综合推荐榜</a>第 3 位，主打“IEPL/IPLC 专线 + 优质中转双线冗余”的大流量性价比路线。它在市场上的核心差异化非常鲜明：既以 ¥16/月提供高达 350GB 的大流量月付方案，又在常规港台日新美欧之外额外覆盖了韩国（KR）节点，填补了多数同价位机场缺少韩区线路的空白。</p><p>相比<a href="../../review/breezenet/index.html">微风网络</a>的极低价纯月付阶梯，飞猫云在 16 元档直接给出 6 台设备并发与双线冗余，同时保留了折算约 ¥7/月起的特惠年付选项；与同样含韩区节点的<a href="../../review/yinxingren/index.html">隐形人</a>（¥24/144GB）相比，飞猫云在流量单价上更亲民，非常适合东亚多区用户及大流量主力需求。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>飞猫云目前核心公开两套方案，配合优惠码 <code>flycat888</code> 可在官方活动期进一步优化实付：其一是畅享月付版，¥16/月含 350GB 流量（折算仅 ¥0.046/GB），提供 800Mbps 端口与 6 台设备同时在线；其二是特惠年付折算档，折合约 ¥7/月起，每月 150GB 流量、400Mbps 端口与 4 台设备（注：一次性年付精确总价需在购买前前往官网核实）。</p><p>选型逻辑上，新用户无论预算多少，首单都强烈建议先选 ¥16 的畅享月付版：一方面月付试错成本可控，另一方面 350GB 配合 800Mbps 端口和 6 台设备足以支撑全家多终端与高频 4K 观影。只有当你连续月付观察 1–2 个月确认本地线路高度契合，且每月用量稳定在 150GB 以内时，再去核实并考虑特惠年付档。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>韩国：首尔 LG Uplus / SK Broadband 节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>在网络工程层面，飞猫云采用“IEPL/IPLC 专线 + 优质中转双线冗余”混合调度，兼顾专线的低丢包特性与多线中转在极端网络波动下的容灾切换能力。地区覆盖涵盖香港、台湾、日本、韩国（KR）、新加坡、美国、英国与德国，其中韩国首尔节点对东亚跨区业务尤为实用。</p><p>协议支持 Shadowsocks、V2Ray 与 Trojan 三大成熟协议，并提供对新手友好的官方一键导入适配，在 Clash Verge Rev（Mihomo）、sing-box、Shadowrocket、v2rayNG 等主流客户端上均无需复杂手工改写规则即可上手。日常使用时，若单一中转入口遇到本地运营商晚高峰 QoS，可在客户端面板切换同地区专线节点或尝试在 Trojan 与 Shadowsocks 协议间切换测试连通质量。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -253,6 +256,7 @@
         </tbody>
       </table>
     </div>
+          <p>参考第三方收录测速（jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 基准；本站独立实测尚未核实），飞猫云七大测试区表现均匀：香港（HK）延迟 15ms、抖动 1.0ms、丢包率 0.1%–0.3%，下载 773Mbps，YouTube 4K 码率 123,217Kbps；台湾（TW）19ms / 734Mbps，日本（JP）34ms / 742Mbps，韩国（KR）35ms / 725Mbps，新加坡（SG）40ms / 727Mbps。</p><p>欧美方向美国（US）116ms / 668Mbps、欧洲（DE/UK）130ms / 675Mbps，整体带宽曲线十分平缓。尽管单区极限峰值略低于纯高价千兆专线，但 668–773Mbps 的全区均衡吞吐与 35ms 级韩日延迟，已远超多数日常办公与超高清视频所需。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

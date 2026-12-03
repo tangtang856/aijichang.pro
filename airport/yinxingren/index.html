@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>隐形人（Invisible）</strong>在排行榜位列第 9 名，定位为兼顾高并发设备数与强抗干扰能力的 <strong>IEPL 纯专线</strong>中高端品牌。与第 8 名的 <a href="../../review/kuajie/index.html">跨界</a> 相比，隐形人起步月付仅高出 ¥4（¥24 起），但换来了更纯正的 IEPL 内网专线标签、独有的韩国（KR）首尔落地，以及全库领先的 5–8 台设备同时在线配额。</p>
+<p>从受众定位看，它明显瞄准多设备重度使用者、远程开发工程师及高频 AI 订阅人群：手机、平板、笔记本加公司台式机同时挂机不易触发连接数上限，也不必为多台设备反复踢线。此外，品牌公开了可核验优惠码 <code>yxr888</code>，在 ¥24–¥48 月付档位具备一定价格弹性，整体属于偏品质向的稳态主力方案，补齐了中端市场对韩区节点与高设备并发的空白。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>隐形人（Invisible）提供两档清晰月付套餐。入门<strong>纯专线入门版</strong>为 ¥24/月 144GB，限 500Mbps 速率与 5 台设备，折算约 ¥0.167/GB；主力<strong>纯专线主力版</strong>为 ¥48/月 350GB，解锁 1000Mbps 满血端口并放宽至 8 台设备并发，单价降至约 ¥0.137/GB（下单时可尝试核验优惠码 <code>yxr888</code> 以确认当期减免）。</p>
+<p>选型逻辑上，单人双持手机加电脑、月耗 80–130GB 的常规办公与 AI 用户，¥24 入门版的 144GB 配额比常规 100GB 档多出近半余量，容错率极高；而拥有 5 台以上终端、需要带起家庭电视盒子（如 Apple TV）或高频同步代码仓/4K 影片的用户，选 ¥48 主力版不仅单价更低，8 台在线上限也基本告别踢设备烦恼。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>韩国：首尔 LG Uplus / SK Broadband 节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：英国伦敦 / 德国法兰克福 Telehouse 数据中心</li>
           </ul>
+          <p>隐形人（Invisible）核心采用 <strong>IEPL 纯专线</strong>架构，通过以太网专用通道点对点连接境内入口与境外节点，绕开常规国际公网路由拥塞点，从而在参考数据中实现全区域 0.0% 丢包表现。其协议栈同时覆盖 <strong>Shadowsocks</strong>、<strong>Trojan</strong> 与 <strong>Hysteria 2</strong>，形成“传统低功耗 + 现代抗弱网”的双重保障。</p>
+<p>搭配 <strong>Mihomo</strong> 或 <strong>sing-box</strong> 内核时，日常有线宽带或稳定 Wi-Fi 环境下优先路由至 Shadowsocks 或 Trojan 节点，获得最低握手延迟与高吞吐；一旦身处高铁、校园网或酒店等高丢包弱网环境，利用 sing-box 原生 Hysteria 2（基于 QUIC）协议组快速切换，可依靠积极拥塞控制稳住 SSH 会话与 AI 流式响应，避免频繁断流重连。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -253,6 +259,8 @@
         </tbody>
       </table>
     </div>
+          <p>引用第三方基准测试记录（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），隐形人（Invisible）在 7 大测试节点中跑出了极其亮眼的近千兆表现：香港延迟仅 10ms、抖动 0.7ms、丢包 0.0%，下载达 991Mbps、YouTube 4K 高达 157,691Kbps。</p>
+<p>亚太与欧美区域同样保持全线零丢包参考记录：台湾 17ms / 964Mbps、日本 32ms / 980Mbps、韩国 33ms / 941Mbps、新加坡 37ms / 926Mbps；长距跨洲的美国 118ms / 911Mbps、欧洲 131ms / 849Mbps，跨洋带宽衰减控制优异，说明其 IEPL 专线底层带宽冗余充足。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

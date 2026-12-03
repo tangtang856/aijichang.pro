@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>闪跃（FlashLeap）在<a href="../../ranking/overall/index.html">综合推荐榜</a>位列第 6 位，定位为“IPLC 纯专线极速与低丢包代表”。与多数采用“专线+中转混跑”的服务商不同，闪跃坚持 IPLC 纯专线架构，并将起步门槛定在 ¥24/月 150GB，试图在 25 元以内的中高端档位提供接近第一梯队的延迟与零丢包表现。</p><p>横向来看，它的定价与<a href="../../review/yinxingren/index.html">隐形人</a>（¥24/144GB）几乎完全重合，且比<a href="../../review/lingmao/index.html">灵猫</a>（¥25/150GB）和<a href="../../review/wavenet/index.html">浪网</a>（¥30/150GB）起步更低，三协议覆盖（SS/Trojan/V2Ray）也比部分双协议专线更全面，详细对比可参考<a href="../../compare/index.html#flashleap,lingmao">闪跃与灵猫对比</a>。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>闪跃提供两档纯专线月付套餐，结账时可留意优惠码 <code>shanyue</code> 的可用折扣：纯专线入门版为 ¥24/月含 150GB 流量（折算 ¥0.160/GB），配备 500Mbps 端口带宽与 4 台设备同时在线；纯专线进阶版为 ¥46/月含 360GB 流量（折算 ¥0.128/GB），端口直接开放至 1000Mbps，同时支持 6 台设备在线。</p><p>从成本核算看，无论是入门版的 ¥0.160/GB 还是进阶版的 ¥0.128/GB，闪跃在 24–25 元纯专线阵营中都极具账面竞争力。单人移动办公、编程与日常 1080P 娱乐选 ¥24/150GB 足够稳妥；若你有客厅电视盒子、多台电脑并行或高频观看 4K 流媒体（月耗超过 200GB），¥46/360GB 进阶版不仅单 GB 成本更低，千兆端口也能充分释放纯专线的高速优势。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>技术层面，闪跃主打 <a href="../../glossary/iplc-iepl/index.html">IPLC 纯专线</a>传输，覆盖香港、台湾、日本、新加坡、美国、英国与德国七大核心地区。全纯专线架构的意义在于大幅缩短跨境跳数并减少公网绕行，从而将抖动和丢包压缩到极低水平。协议栈同时提供 Shadowsocks、Trojan 与 V2Ray 三种方案，完整覆盖轻量高速、TLS 伪装防特征识别及传统客户端兼容场景。</p><p>搭配 Clash Verge Rev（Mihomo 内核）或 sing-box 客户端时，若办公网对传统端口策略较严，推荐首选 Trojan 协议节点利用标准 TLS 特征穿透；日常家庭宽带下则可使用 Shadowsocks 获取最低开销与最快首包响应。同时建议按设备需求开启 TUN 模式或合理配置分流规则，确保开发终端与浏览器均稳健走代理。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +245,7 @@
         </tbody>
       </table>
     </div>
+          <p>从第三方参考测速基准（jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 采集；本站尚未独立复测）来看，闪跃的数据在榜单前列极具辨识度——全测试区丢包率均为 0.0%：香港（HK）延迟仅 11ms、抖动 0.5ms，下载飙升至 960Mbps，YouTube 4K 码率 139,705Kbps；台湾（TW）15ms / 918Mbps，日本（JP）33ms / 946Mbps，新加坡（SG）35ms / 895Mbps。</p><p>欧美远程节点美国（US）115ms / 840Mbps、欧洲（DE/UK）135ms / 829Mbps，全区下载均跑在 829Mbps 以上。零丢包与 0.5ms 极低香港抖动印证了其纯专线入口的通道质量，当然入门版实际使用时仍受 500Mbps 端口上限约束。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

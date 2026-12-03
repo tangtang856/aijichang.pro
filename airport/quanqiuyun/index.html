@@ -89,7 +89,9 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p><strong>全球云（GlobalCloud）</strong>在本站排名第 14 位，主打<strong>中转优化线路</strong>与 <strong>VLESS / Trojan</strong> 双现代协议。虽然它不像榜单前列的纯 IEPL/IPLC 专线那样主打极致 10ms 以内超低延迟（参考资料也提示其中转路由相比全内网专线延迟通常高约 20ms 左右），但它把重心放在了更实惠的大流量单价与现代协议适配上。</p>
+<p>在实际市场定位中，全球云与同为 ¥20 起步的 <a href="../../review/lingdong/index.html">灵动云</a>、<a href="../../review/kuajie/index.html">跨界</a> 同台竞争，凭借进阶档 ¥38/月 300GB 实现低至 ¥0.127/GB 的高性价比，且官方列明了可核验优惠码 <code>tt88</code>，非常契合不打竞技类外服网游、更看重下载吞吐与大流量追剧的务实派用户。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +152,15 @@
         </tbody>
       </table>
     </div>
+          <p>全球云（GlobalCloud）划分两档常规月付方案。入门<strong>中转经典版</strong>定价 ¥20/月 120GB，提供 500Mbps 端口与 4 台在线，折算每 GB 约 ¥0.167；进阶<strong>中转海量版</strong>仅需 ¥38/月即可拿满 300GB 流量、800Mbps 端口以及 6 台设备在线，折算单价进一步拉低至 <strong>¥0.127/GB</strong>，且购入前可测试叠加优惠码 <code>tt88</code>。</p>
+<p>从流量账目看，轻度办公、刷文档与日常 AI 交互每月 80–110GB 的用户选 ¥20 经典版即可；而如果你有频繁观看 4K 流媒体、同步网盘资料、下载大型数据集或全家共享 4–6 台设备的需求，¥38 海量版仅增加 ¥18 预算却换来多出 180GB 的总容量与 800Mbps 高带宽，每 GB 成本低至一毛二分多，性价比显著胜出。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>架构方面，全球云（GlobalCloud）采用成熟的<strong>中转优化线路</strong>方案，通过国内多线 BGP 入口聚合流量后再经优化通道转发至境外落地，相比纯内网专线虽多出约 20ms 左右的转接耗时，但在抗突发丢包与带宽成本控制上取得了不错平衡（参考丢包率维持在 0.1%–0.2%）。协议层面提供 <strong>VLESS 与 Trojan</strong>，精准契合新一代代理内核。</p>
+<p>客户端配置时，高度建议搭配 <strong>Mihomo（Clash Verge Rev）</strong> 或 <strong>sing-box</strong> 等支持现代协议栈的新内核（可参考 <a href="../../guides/android-v2rayng/index.html">v2rayNG 配置指南</a> 或 <a href="../../guides/windows-singbox/index.html">Windows sing-box 教程</a>）。日常分流优先调用 VLESS 节点以利用其极简帧头提高吞吐，Trojan 节点则作为备用通道；由于节点延迟稍高于纯内网专线，测速间隔设在 300–600 秒即可。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +248,8 @@
         </tbody>
       </table>
     </div>
+          <p>依据第三方收录参考测试（来源：jiediantuijian.shop 2026-11-26，1000Mbps 电信/联通晚高峰 20:30–22:30；<strong>本站独立实测尚未核实</strong>），全球云（GlobalCloud）呈现出“远端延迟略高、但吞吐带宽十分充沛”的典型中转线画像：香港延迟 12ms、抖动 1.2ms、丢包 0.1%–0.2%，下载达 848Mbps，YouTube 4K 跑出 123,393Kbps。</p>
+<p>其余测试节点数据为：台湾 30ms / 819Mbps、日本 47ms / 839Mbps、新加坡 59ms / 781Mbps、美国 146ms / 744Mbps、欧洲 171ms / 719Mbps。可以看到，其台日新欧美延迟确实比纯 IEPL 专线高出约 15–40ms，但全区依然稳稳跑出 719–848Mbps 的高吞吐，对非实时竞技类业务几无感知差异。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">

@@ -89,7 +89,8 @@
       </div>
       <div class="container article-layout">
         <article class="prose">
-          <h2 id="overview">一、核心参数概览</h2>
+          <h2 id="overview">一、核心参数概览与品牌背景</h2>
+          <p>暮光网络（Twilight）在<a href="../../ranking/overall/index.html">综合推荐榜</a>排名第 2 位，定位为“官方直售、无繁琐折扣套路的稳健型专线机场”。与依靠优惠券促销打低价吸引流量的入门站不同，暮光网络采用透明直售策略，将核心精力放在专线品质维护与 VLESS/Shadowsocks 双协议的长期可用性上。</p><p>在 20 元主力专线梯队中，它的定价与<a href="../../review/wuyou/index.html">无忧</a>（¥19/100GB）、<a href="../../review/kuajie/index.html">跨界</a>（¥20/120GB）处于同一竞争带，但在基础流量额度（120GB）与进阶档（¥38/300GB）的单 GB 经济性上更具优势，详情亦可查阅 <a href="../../blog/wuyou-vs-muguang-vs-kuajie/index.html">20 元档三强对比</a> 或直接使用<a href="../../compare/index.html#muguang,wuyou">同屏对比工具</a>。</p>
           <div class="table-wrap">
             <table>
               <tbody>
@@ -150,11 +151,13 @@
         </tbody>
       </table>
     </div>
+          <p>暮光网络提供两档结构简洁的月付套餐，官方直售无额外优惠码：专线基础月付为 ¥20/月含 120GB 流量（折算 ¥0.167/GB），标称 500Mbps 端口与 4 台设备在线；海量进阶月付为 ¥38/月含 300GB 流量（折算 ¥0.127/GB），端口提升至 800Mbps，设备额度放宽至 6 台。</p><p>从流量消耗模型看，¥20/120GB 非常适合单人多端日常科研检索、GitHub 代码同步、AI 对话与适度 1080P 视频学习（日均 2–3GB 即在安全线内）。而一旦工作流涉及频繁拉取 Docker 镜像、云端数据集下载或每晚连续播放 4K 流媒体（月均易突破 180GB），选择 ¥38/300GB 不仅将每 GB 单价压低了近 24%，还能获得 800Mbps 端口与 6 台并发，性价比明显优于基础档叠加加量。</p>
 
-          <h2 id="nodes">三、物理节点落点分布</h2>
+          <h2 id="nodes">三、物理节点落点与技术架构解析</h2>
           <ul>
             <li>香港：沙田 / 柴湾 Mega-i BGP 专线落地</li><li>台湾：台北 是方电讯 (Chief Telecom) 机房</li><li>日本：东京 Equinix TY8 原生住宅落地</li><li>新加坡：裕廊西 Global Switch 骨干节点</li><li>美国：洛杉矶 One Wilshire 跨太平洋枢纽</li><li>欧洲：德国法兰克福 / 英国伦敦 Telehouse 数据中心</li>
           </ul>
+          <p>技术架构上，暮光网络基于<a href="../../glossary/iplc-iepl/index.html">专线节点</a>覆盖香港、台湾、日本、新加坡、美国、德国与英国七大区域，减少跨境公网路由绕行与高峰丢包。协议栈精简而现代，主推 VLESS 与 Shadowsocks 两套核心协议：Shadowsocks 负责保障各平台老旧客户端的开箱即用，而 VLESS 凭借无冗余重加密头设计与更灵活的传输层特性，在 Mihomo 与 sing-box 内核下能带来更低 CPU 占用与更优的连接复用效率。</p><p>使用 Clash Verge Rev、Shadowrocket 或 v2rayNG 导入订阅后，建议优先测试 VLESS 节点在本地运营商下的握手速度；对于路由器或低功耗移动终端，则可按需保留 Shadowsocks 节点作为日常规则分流主力，并通过定期更新订阅保持节点列表同步。</p>
 
           <h2 id="speed">四、晚高峰参考测速基准表（第三方收录）</h2>
           
@@ -242,6 +245,7 @@
         </tbody>
       </table>
     </div>
+          <p>根据第三方参考测速基准（jiediantuijian.shop，2026-11-26，1000 Mbps 电信/联通晚高峰 20:30–22:30 采集；本站独立实测尚未核实），暮光网络各主要区域表现相当扎实：香港（HK）延迟 15ms、抖动 1.0ms、丢包率 0.1%–0.2%，下载 818Mbps，YouTube 4K 码率 123,110Kbps；台湾（TW）18ms / 783Mbps，日本（JP）31ms / 779Mbps，新加坡（SG）39ms / 761Mbps。</p><p>长距离欧美线路方面，美国（US）121ms / 714Mbps 与欧洲（DE/UK）134ms / 713Mbps 同样维持在 710Mbps 以上的高吞吐水准。极低的亚太抖动与跨洲稳定下载速率，使其适合需要稳定远程 SSH、海外云面板操作与高清流媒体的场景，但购前仍需留意当地宽带差异。</p>
 
           <h2 id="unverified">五、尚未核实边界与数据来源</h2>
           <div class="callout callout-warn">
