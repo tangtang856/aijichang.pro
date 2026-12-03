@@ -114,7 +114,15 @@ window.AIRPORTS_DATA = [
       "本站独立晚高峰测速与丢包率：尚未核实",
       "是否存在特定冷门节点高倍率扣费：尚未核实",
       "优惠码及实时促销有效期请以官网结算页为准"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "微风网络机场怎么样？2026 Breezenet 套餐价格、200GB–500GB 流量、IEPL 节点与测速评测 | AI机场志",
+      "reviewDescription": "微风网络（Breezenet）怎么样？深度解析微风网络机场 2026 套餐价格（月付 ¥8/200GB、¥18/500GB）、IEPL/IPLC 专线节点分布（港台日新美英德）、VLESS/SS/Trojan 协议、4–6 台设备限制、500–1000Mbps 端口标注与晚高峰测速核验说明，附官网入口。",
+      "reviewKeywords": "微风网络,微风网络机场,Breezenet,微风网络怎么样,微风网络如何,微风网络套餐价格,微风网络流量,微风网络节点,微风网络测速,微风网络评测,微风网络官网",
+      "profileTitle": "微风网络（Breezenet）机场资料档案：¥8 起套餐价格、节点分布、协议与测速核验说明 | AI机场志",
+      "profileDescription": "微风网络（Breezenet）机场完整参数档案：整理微风入门版 ¥8/月 200GB 与进阶版 ¥18/月 500GB 资费、IEPL/IPLC 线路、多地区节点清单、端口带宽标注、AI 与流媒体解锁资料及测速核验状态。",
+      "profileKeywords": "微风网络官网,微风网络Breezenet,微风网络参数,微风网络价格表,微风网络节点列表,微风网络测速说明,IEPL专线机场"
+    }
   },
   {
     "rank": 2,
@@ -222,7 +230,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立晚高峰测速与在线率：尚未核实",
       "季付/年付政策及单节点倍率：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "暮光网络机场怎么样？2026 Twilight 套餐价格、120GB–300GB 流量、专线节点与测速评测 | AI机场志",
+      "reviewDescription": "暮光网络（Twilight）机场如何？全面拆解暮光网络 2026 套餐价格（月付 ¥20/120GB、¥38/300GB）、专线节点地区（港台日新美德英）、VLESS/Shadowsocks 双协议、500–800Mbps 端口标注、AI/流媒体支持与测速核验状态。",
+      "reviewKeywords": "暮光网络,暮光网络机场,Twilight机场,暮光网络怎么样,暮光网络如何,暮光网络套餐价格,暮光网络流量,暮光网络节点,暮光网络测速,暮光网络评测,暮光网络官网",
+      "profileTitle": "暮光网络（Twilight）机场资料档案：¥20 起套餐价格、VLESS 节点、流量与测速说明 | AI机场志",
+      "profileDescription": "暮光网络（Twilight）机场结构化参数档案：汇总专线基础月付 ¥20/120GB、海量进阶 ¥38/300GB 价格流量表、VLESS/SS 协议兼容、4–6 台设备配额、端口标注与晚高峰测速核验说明。",
+      "profileKeywords": "暮光网络官网,暮光网络参数,暮光网络价格表,暮光网络节点,暮光网络测速,VLESS专线机场"
+    }
   },
   {
     "rank": 3,
@@ -333,7 +349,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "特惠年付一次性实付总额：尚未核实（按折算 ¥7/月 × 12 估算参考）",
       "本站独立晚高峰速率与丢包率：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "飞猫云机场怎么样？2026 FlyCat 月付 ¥16/350GB 价格、双线节点、年付折算与测速评测 | AI机场志",
+      "reviewDescription": "飞猫云（FlyCat）机场如何？深入评测飞猫云 2026 畅享月付 ¥16/350GB 与年付折算约 ¥7/月（150GB/月）套餐价格、IEPL/IPLC+中转双线冗余节点、SS/V2Ray/Trojan 三协议、400–800Mbps 端口标注与测速核验情况。",
+      "reviewKeywords": "飞猫云,飞猫云机场,FlyCat机场,飞猫云怎么样,飞猫云如何,飞猫云套餐价格,飞猫云流量,飞猫云节点,飞猫云测速,飞猫云评测,飞猫云官网",
+      "profileTitle": "飞猫云（FlyCat）机场资料档案：套餐价格表、350GB 流量、节点协议与测速核验说明 | AI机场志",
+      "profileDescription": "飞猫云（FlyCat）完整资料档案：涵盖畅享月付 ¥16/350GB 及特惠年付折算档参数、港台日新美韩德英节点覆盖、一键客户端兼容、4–6 台设备限制与晚高峰测速核验说明。",
+      "profileKeywords": "飞猫云官网,飞猫云参数,飞猫云价格表,飞猫云节点列表,飞猫云测速说明,性价比大流量机场"
+    }
   },
   {
     "rank": 4,
@@ -440,7 +464,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立晚高峰测速数据：尚未核实",
       "特定冷门节点倍率与优惠码状态：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "无忧机场怎么样？2026 WorryFree IPLC 专线 ¥19 起价格、流量、节点与测速核验评测 | AI机场志",
+      "reviewDescription": "无忧（WorryFree）机场如何？客观分析无忧机场 2026 套餐价格（月付 ¥19/100GB、¥36/260GB）、真实 IPLC 专线架构、Shadowsocks/V2Ray 协议、400–800Mbps 端口标注、港台日新美英德节点与测速核验状态。",
+      "reviewKeywords": "无忧机场,无忧链接,WorryFree机场,无忧机场怎么样,无忧机场如何,无忧机场套餐价格,无忧机场流量,无忧机场节点,无忧机场测速,无忧机场评测,无忧官网",
+      "profileTitle": "无忧（WorryFree）机场资料档案：IPLC 套餐价格、100GB–260GB 流量与节点测速说明 | AI机场志",
+      "profileDescription": "无忧（WorryFree）机场参数档案：收录无忧基础版 ¥19/月 100GB 与进阶版 ¥36/月 260GB 套餐价格、IPLC 专线地区覆盖、4–6 台设备限制、端口标注及独立测速核验说明。",
+      "profileKeywords": "无忧机场官网,无忧WorryFree,无忧机场参数,无忧套餐价格表,无忧节点,IPLC专线测速"
+    }
   },
   {
     "rank": 5,
@@ -549,7 +581,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立测速与流媒体解锁实测：尚未核实",
       "是否存在高倍率专线节点：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "灵猫机场怎么样？2026 Civet IPLC 专线 ¥25 起价格、150GB–350GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "灵猫（Civet）机场如何？深度评测灵猫机场 2026 套餐价格（月付 ¥25/150GB、¥48/350GB）、IPLC 专线节点、V2Ray/Shadowsocks 协议、500–1000Mbps 端口标注、ChatGPT/Claude/4K 流媒体资料及测速核验状态。",
+      "reviewKeywords": "灵猫机场,灵猫Civet,灵猫怎么样,灵猫机场如何,灵猫套餐价格,灵猫流量,灵猫节点,灵猫测速,灵猫评测,灵猫官网",
+      "profileTitle": "灵猫（Civet）机场资料档案：套餐价格、千兆端口标注、IPLC 节点与测速核验说明 | AI机场志",
+      "profileDescription": "灵猫（Civet）机场完整资料档案：汇总 IPLC 专线版 ¥25/150GB 与旗舰版 ¥48/350GB 资费、500–1000Mbps 端口标注、港台日新美英德节点列表、4–6 台设备限制与测速核验说明。",
+      "profileKeywords": "灵猫官网,灵猫机场参数,灵猫价格表,灵猫IPLC节点,灵猫测速说明,IPLC机场推荐"
+    }
   },
   {
     "rank": 6,
@@ -661,7 +701,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立晚高峰延迟与测速数据：尚未核实",
       "单节点倍率细则：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "闪跃 FlashLeap 机场怎么样？2026 IPLC 纯专线 ¥24 起价格、流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "闪跃（FlashLeap）机场如何？详细解析闪跃 2026 套餐价格（月付 ¥24/150GB、¥46/360GB）、IPLC 纯专线低延迟架构、SS/Trojan/V2Ray 三协议、500–1000Mbps 端口标注、节点分布与晚高峰测速核验状态。",
+      "reviewKeywords": "闪跃机场,FlashLeap,闪跃怎么样,闪跃机场如何,闪跃套餐价格,闪跃流量,闪跃节点,闪跃测速,FlashLeap评测,闪跃官网",
+      "profileTitle": "闪跃（FlashLeap）机场资料档案：纯专线套餐价格、150GB–360GB 流量与节点测速说明 | AI机场志",
+      "profileDescription": "闪跃（FlashLeap）机场参数档案：列出纯专线入门版 ¥24/150GB 与进阶版 ¥46/360GB 资费、三协议兼容、4–6 台设备支持、多地区节点与独立测速核验说明。",
+      "profileKeywords": "闪跃官网,FlashLeap参数,闪跃价格表,闪跃IPLC节点,闪跃测速说明,低延迟专线机场"
+    }
   },
   {
     "rank": 7,
@@ -766,7 +814,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "年付一次性实付总价：尚未核实（按折算 ¥8/月 × 12 估算）",
       "本站独立晚高峰测速与丢包率：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "萤火虫 Firefly 机场怎么样？2026 月付 ¥16/160GB 价格、VLESS 节点、流量与测速评测 | AI机场志",
+      "reviewDescription": "萤火虫（Firefly）机场如何？客观评测萤火虫 2026 标准月付 ¥16/160GB 与年付折算约 ¥8/月（60GB/月）价格流量、VLESS/Trojan 现代协议、300–600Mbps 端口标注、3–5 台设备配额及节点测速核验说明。",
+      "reviewKeywords": "萤火虫机场,Firefly机场,萤火虫怎么样,萤火虫机场如何,萤火虫套餐价格,萤火虫流量,萤火虫节点,萤火虫测速,Firefly评测,萤火虫官网",
+      "profileTitle": "萤火虫（Firefly）机场资料档案：套餐价格、年付折算流量、VLESS 节点与测速说明 | AI机场志",
+      "profileDescription": "萤火虫（Firefly）机场结构化资料档案：整理标准月付 ¥16/160GB、特惠年付折算档参数、VLESS/Trojan 协议、港台日新美英德节点、设备限制与晚高峰测速核验状态。",
+      "profileKeywords": "萤火虫机场官网,Firefly参数,萤火虫价格表,萤火虫节点,萤火虫测速说明,VLESS机场"
+    }
   },
   {
     "rank": 8,
@@ -876,7 +932,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "当前月付库存状态与补货频率：尚未核实",
       "本站独立晚高峰测速结果：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "跨界机场怎么样？2026 Kuajie 全专线 ¥20 起价格、120GB–320GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "跨界（Kuajie）机场如何？深度拆解跨界 2026 全专线套餐价格（月付 ¥20/120GB、¥42/320GB）、Shadowsocks/Trojan 轻量低功耗协议、500–1000Mbps 端口标注、4–6 台设备限制及节点测速核验说明。",
+      "reviewKeywords": "跨界机场,跨界云,Kuajie机场,跨界机场怎么样,跨界机场如何,跨界套餐价格,跨界流量,跨界节点,跨界测速,跨界评测,跨界官网",
+      "profileTitle": "跨界（Kuajie）机场资料档案：全专线套餐价格、SS/Trojan 节点与测速核验说明 | AI机场志",
+      "profileDescription": "跨界（Kuajie）机场完整参数档案：包含全专线基础版 ¥20/120GB 与旗舰版 ¥42/320GB 资费、软路由与客户端兼容清单、地区节点覆盖、端口标注与独立测速核验状态。",
+      "profileKeywords": "跨界机场官网,跨界Kuajie参数,跨界价格表,跨界专线节点,跨界测速说明,全专线机场"
+    }
   },
   {
     "rank": 9,
@@ -993,7 +1057,15 @@ window.AIRPORTS_DATA = [
       "本站独立晚高峰测速与丢包率：尚未核实",
       "各节点具体流量倍率明细：尚未核实",
       "季付或年付折扣请以官网最新页面为准"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "隐形人机场怎么样？2026 Invisible IEPL 纯专线 ¥24 起价格、流量、Hysteria 2 节点与测速评测 | AI机场志",
+      "reviewDescription": "隐形人（Invisible）机场如何？全面评测隐形人 2026 IEPL 纯专线套餐价格（月付 ¥24/144GB、¥48/350GB）、SS/Trojan/Hysteria 2 三协议、5–8 台多设备配额、500–1000Mbps 端口标注与测速核验情况。",
+      "reviewKeywords": "隐形人机场,Invisible机场,隐形人怎么样,隐形人机场如何,隐形人套餐价格,隐形人流量,隐形人节点,隐形人测速,隐形人评测,隐形人官网",
+      "profileTitle": "隐形人（Invisible）机场资料档案：IEPL 套餐价格、5–8 台设备、节点与测速说明 | AI机场志",
+      "profileDescription": "隐形人（Invisible）机场参数档案：汇集纯专线入门版 ¥24/144GB、主力版 ¥48/350GB 资费、Hysteria 2/Trojan/SS 协议、港台日新美英韩德节点与晚高峰测速核验说明。",
+      "profileKeywords": "隐形人机场官网,Invisible参数,隐形人价格表,隐形人IEPL节点,隐形人测速说明,Hysteria2专线机场"
+    }
   },
   {
     "rank": 10,
@@ -1100,7 +1172,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "晚高峰实际带宽限制与丢包表现：尚未核实",
       "不限时流量包节点倍率细则：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "飞V机场怎么样？2026 FlyV ¥4.9 月付与 ¥29/200GB 不限时流量、节点与测速核验评测 | AI机场志",
+      "reviewDescription": "飞V（FlyV）机场如何？深度评测飞V 2026 轻量月付 ¥4.9/100GB 与不限时永久流量包 ¥29/200GB 套餐价格、Trojan/V2Ray 协议、300–500Mbps 端口标注、3–5 台设备配额及应急备用测速核验说明。",
+      "reviewKeywords": "飞V机场,FlyV机场,飞V怎么样,飞V机场如何,飞V套餐价格,飞V不限时流量,飞V节点,飞V测速,飞V评测,飞V官网",
+      "profileTitle": "飞V（FlyV）机场资料档案：低价月付与不限时流量包价格、节点协议与测速说明 | AI机场志",
+      "profileDescription": "飞V（FlyV）机场结构化参数档案：详列 ¥4.9/月 100GB 入门档与 ¥29/200GB 不限时海量包资费、优化线路地区覆盖、客户端兼容列表及晚高峰测速核验说明。",
+      "profileKeywords": "飞V机场官网,FlyV参数,飞V价格表,不限时流量包机场,飞V节点,飞V测速说明"
+    }
   },
   {
     "rank": 11,
@@ -1210,7 +1290,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "500GB 弹性流量具体档位与条件：尚未核实",
       "本站独立晚高峰测速数据：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "梯子云 LadderCloud 机场怎么样？2026 ¥25 起套餐价格、125GB–500GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "梯子云（LadderCloud）机场如何？客观解析梯子云 2026 中转基础版 ¥25/125GB 与海量专线版 ¥48/350GB（弹性可达 500GB）价格流量、SS/Trojan/V2Ray 三协议、500–1000Mbps 端口标注及测速核验状态。",
+      "reviewKeywords": "梯子云,梯子云机场,LadderCloud,梯子云怎么样,梯子云如何,梯子云套餐价格,梯子云流量,梯子云节点,梯子云测速,梯子云评测,梯子云官网",
+      "profileTitle": "梯子云（LadderCloud）机场资料档案：套餐价格、三协议节点、弹性流量与测速说明 | AI机场志",
+      "profileDescription": "梯子云（LadderCloud）机场完整资料档案：汇总基础版 ¥25/125GB、海量专线版 ¥48/350GB 资费与每 GB 单价、三协议支持、4–6 台设备限制、多国节点及独立测速核验说明。",
+      "profileKeywords": "梯子云官网,LadderCloud参数,梯子云价格表,梯子云节点,梯子云测速说明,大流量专线机场"
+    }
   },
   {
     "rank": 12,
@@ -1319,7 +1407,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "自研客户端更新频率及具体支持系统明细：尚未核实",
       "本站独立晚高峰测速结果：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "浪网 WaveNet 机场怎么样？2026 自研客户端 ¥30 起价格、150GB–360GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "浪网（WaveNet）机场如何？全面评测浪网 2026 自研优化版 ¥30/150GB 与旗舰版 ¥58/360GB 套餐价格、自研客户端与 VLESS/Trojan 协议、5–8 台多设备配额、600–1000Mbps 端口标注及节点测速核验说明。",
+      "reviewKeywords": "浪网机场,WaveNet机场,浪网怎么样,浪网机场如何,浪网套餐价格,浪网流量,浪网节点,浪网测速,WaveNet评测,浪网官网",
+      "profileTitle": "浪网（WaveNet）机场资料档案：自研线路套餐价格、5–8 台设备、VLESS 节点与测速说明 | AI机场志",
+      "profileDescription": "浪网（WaveNet）机场参数档案：列出自研优化版 ¥30/150GB、旗舰版 ¥58/360GB 价格流量、VLESS/Trojan 协议、港台日新美英德节点覆盖、设备上限与独立测速核验说明。",
+      "profileKeywords": "浪网官网,WaveNet参数,浪网价格表,浪网自研客户端,浪网节点,浪网测速说明"
+    }
   },
   {
     "rank": 13,
@@ -1425,7 +1521,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立晚高峰测速与丢包率：尚未核实",
       "各节点具体倍率与季年付方案：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "灵动云机场怎么样？2026 Lingdong ¥20 起套餐价格、100GB–260GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "灵动云（Lingdong）机场如何？深度分析灵动云 2026 均衡基础版 ¥20/100GB 与畅享月付版 ¥36/260GB 套餐价格、Trojan/Shadowsocks 协议、400–800Mbps 端口标注、4–6 台设备限制及节点测速核验状态。",
+      "reviewKeywords": "灵动云,灵动云机场,Lingdong机场,灵动云怎么样,灵动云如何,灵动云套餐价格,灵动云流量,灵动云节点,灵动云测速,灵动云评测,灵动云官网",
+      "profileTitle": "灵动云（Lingdong）机场资料档案：Trojan/SS 套餐价格、流量配额与节点测速说明 | AI机场志",
+      "profileDescription": "灵动云（Lingdong）机场完整参数档案：整理均衡基础版 ¥20/100GB、畅享月付版 ¥36/260GB 资费与每 GB 单价、Trojan 防封协议、多地区节点与晚高峰测速核验说明。",
+      "profileKeywords": "灵动云官网,灵动云参数,灵动云价格表,灵动云节点,灵动云测速说明,Trojan机场推荐"
+    }
   },
   {
     "rank": 14,
@@ -1532,7 +1636,15 @@ window.AIRPORTS_DATA = [
     "unverifiedNotes": [
       "本站独立晚高峰测速与延迟测试：尚未核实",
       "单节点倍率与最新优惠活动：尚未核实"
-    ]
+    ],
+    "tdk": {
+      "reviewTitle": "全球云机场怎么样？2026 GlobalCloud 中转 ¥20 起价格、120GB–300GB 流量、节点与测速评测 | AI机场志",
+      "reviewDescription": "全球云（GlobalCloud）机场如何？客观评测全球云 2026 经典中转版 ¥20/120GB 与海量版 ¥38/300GB 套餐价格、VLESS/Trojan 双协议、500–800Mbps 端口标注、4–6 台设备限制、延迟差异与测速核验状态。",
+      "reviewKeywords": "全球云,全球云机场,GlobalCloud机场,全球云怎么样,全球云如何,全球云套餐价格,全球云流量,全球云节点,全球云测速,全球云评测,全球云官网",
+      "profileTitle": "全球云（GlobalCloud）机场资料档案：经典中转套餐价格、VLESS/Trojan 节点与测速说明 | AI机场志",
+      "profileDescription": "全球云（GlobalCloud）机场参数档案：汇集经典版 ¥20/120GB 与海量版 ¥38/300GB 套餐价格流量、VLESS/Trojan 协议支持、港台日新美英德节点覆盖与独立测速核验说明。",
+      "profileKeywords": "全球云官网,GlobalCloud参数,全球云价格表,全球云节点,全球云测速说明,中转优化机场"
+    }
   }
 ];
 window.SITE_SEARCH_INDEX = [
@@ -1637,100 +1749,100 @@ window.SITE_SEARCH_INDEX = [
   {
     "path": "airport/breezenet/index.html",
     "title": "微风网络（Breezenet） 资料档案",
-    "desc": "微风网络（Breezenet）结构化资料档案，包含公开起步价（¥8/月起（200GB 月付入门版））、IEPL / IPLC 专线、支持协议（VLESS/Shadowsocks/Trojan）及未核实项清单。",
+    "desc": "微风网络（Breezenet）机场完整参数档案：整理微风入门版 ¥8/月 200GB 与进阶版 ¥18/月 500GB 资费、IEPL/IPLC 线路、多地区节点清单、端口带宽标注、AI 与流媒体解锁资料及测速核验状态。",
     "category": "品牌资料库",
-    "tags": "微风网络（Breezenet） breezenet VLESS Shadowsocks Trojan IEPL / IPLC 专线"
+    "tags": "微风网络（Breezenet） breezenet VLESS Shadowsocks Trojan IEPL / IPLC 专线 测速 价格 流量 节点"
   },
   {
     "path": "airport/muguang/index.html",
     "title": "暮光网络（Twilight） 资料档案",
-    "desc": "暮光网络（Twilight）结构化资料档案，包含公开起步价（¥20/月起（120GB 专线基础月付））、专线节点、支持协议（VLESS/Shadowsocks）及未核实项清单。",
+    "desc": "暮光网络（Twilight）机场结构化参数档案：汇总专线基础月付 ¥20/120GB、海量进阶 ¥38/300GB 价格流量表、VLESS/SS 协议兼容、4–6 台设备配额、端口标注与晚高峰测速核验说明。",
     "category": "品牌资料库",
-    "tags": "暮光网络（Twilight） muguang VLESS Shadowsocks 专线节点"
+    "tags": "暮光网络（Twilight） muguang VLESS Shadowsocks 专线节点 测速 价格 流量 节点"
   },
   {
     "path": "airport/feimaoyun/index.html",
     "title": "飞猫云（FlyCat） 资料档案",
-    "desc": "飞猫云（FlyCat）结构化资料档案，包含公开起步价（畅享月付 ¥16/月（350GB）；特惠年付折算约 ¥7/月起（150GB/月））、IEPL / IPLC + 优质中转双线冗余、支持协议（Shadowsocks/V2Ray/Trojan）及未核实项清单。",
+    "desc": "飞猫云（FlyCat）完整资料档案：涵盖畅享月付 ¥16/350GB 及特惠年付折算档参数、港台日新美韩德英节点覆盖、一键客户端兼容、4–6 台设备限制与晚高峰测速核验说明。",
     "category": "品牌资料库",
-    "tags": "飞猫云（FlyCat） feimaoyun Shadowsocks V2Ray Trojan IEPL / IPLC + 优质中转双线冗余"
+    "tags": "飞猫云（FlyCat） feimaoyun Shadowsocks V2Ray Trojan IEPL / IPLC + 优质中转双线冗余 测速 价格 流量 节点"
   },
   {
     "path": "airport/wuyou/index.html",
     "title": "无忧（WorryFree） 资料档案",
-    "desc": "无忧（WorryFree）结构化资料档案，包含公开起步价（¥19/月起（100GB IPLC 专线基础版））、IPLC 专线、支持协议（Shadowsocks/V2Ray）及未核实项清单。",
+    "desc": "无忧（WorryFree）机场参数档案：收录无忧基础版 ¥19/月 100GB 与进阶版 ¥36/月 260GB 套餐价格、IPLC 专线地区覆盖、4–6 台设备限制、端口标注及独立测速核验说明。",
     "category": "品牌资料库",
-    "tags": "无忧（WorryFree） wuyou Shadowsocks V2Ray IPLC 专线"
+    "tags": "无忧（WorryFree） wuyou Shadowsocks V2Ray IPLC 专线 测速 价格 流量 节点"
   },
   {
     "path": "airport/lingmao/index.html",
     "title": "灵猫（Civet） 资料档案",
-    "desc": "灵猫（Civet）结构化资料档案，包含公开起步价（¥25/月起（150GB IPLC 专线版））、IPLC 专线、支持协议（V2Ray/Shadowsocks）及未核实项清单。",
+    "desc": "灵猫（Civet）机场完整资料档案：汇总 IPLC 专线版 ¥25/150GB 与旗舰版 ¥48/350GB 资费、500–1000Mbps 端口标注、港台日新美英德节点列表、4–6 台设备限制与测速核验说明。",
     "category": "品牌资料库",
-    "tags": "灵猫（Civet） lingmao V2Ray Shadowsocks IPLC 专线"
+    "tags": "灵猫（Civet） lingmao V2Ray Shadowsocks IPLC 专线 测速 价格 流量 节点"
   },
   {
     "path": "airport/flashleap/index.html",
     "title": "闪跃（FlashLeap） 资料档案",
-    "desc": "闪跃（FlashLeap）结构化资料档案，包含公开起步价（¥24/月起（150GB IPLC 纯专线入门版））、IPLC 纯专线、支持协议（Shadowsocks/Trojan/V2Ray）及未核实项清单。",
+    "desc": "闪跃（FlashLeap）机场参数档案：列出纯专线入门版 ¥24/150GB 与进阶版 ¥46/360GB 资费、三协议兼容、4–6 台设备支持、多地区节点与独立测速核验说明。",
     "category": "品牌资料库",
-    "tags": "闪跃（FlashLeap） flashleap Shadowsocks Trojan V2Ray IPLC 纯专线"
+    "tags": "闪跃（FlashLeap） flashleap Shadowsocks Trojan V2Ray IPLC 纯专线 测速 价格 流量 节点"
   },
   {
     "path": "airport/firefly/index.html",
     "title": "萤火虫（Firefly） 资料档案",
-    "desc": "萤火虫（Firefly）结构化资料档案，包含公开起步价（标准月付 ¥16/月（160GB）；特惠年付折算约 ¥8/月起（60GB/月））、优质优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
+    "desc": "萤火虫（Firefly）机场结构化资料档案：整理标准月付 ¥16/160GB、特惠年付折算档参数、VLESS/Trojan 协议、港台日新美英德节点、设备限制与晚高峰测速核验状态。",
     "category": "品牌资料库",
-    "tags": "萤火虫（Firefly） firefly VLESS Trojan 优质优化线路"
+    "tags": "萤火虫（Firefly） firefly VLESS Trojan 优质优化线路 测速 价格 流量 节点"
   },
   {
     "path": "airport/kuajie/index.html",
     "title": "跨界（Kuajie） 资料档案",
-    "desc": "跨界（Kuajie）结构化资料档案，包含公开起步价（¥20/月起（120GB 全专线基础版））、全专线架构、支持协议（Shadowsocks/Trojan）及未核实项清单。",
+    "desc": "跨界（Kuajie）机场完整参数档案：包含全专线基础版 ¥20/120GB 与旗舰版 ¥42/320GB 资费、软路由与客户端兼容清单、地区节点覆盖、端口标注与独立测速核验状态。",
     "category": "品牌资料库",
-    "tags": "跨界（Kuajie） kuajie Shadowsocks Trojan 全专线架构"
+    "tags": "跨界（Kuajie） kuajie Shadowsocks Trojan 全专线架构 测速 价格 流量 节点"
   },
   {
     "path": "airport/yinxingren/index.html",
     "title": "隐形人（Invisible） 资料档案",
-    "desc": "隐形人（Invisible）结构化资料档案，包含公开起步价（¥24/月起（144GB IEPL 纯专线入门版））、IEPL 纯专线、支持协议（Shadowsocks/Trojan/Hysteria 2）及未核实项清单。",
+    "desc": "隐形人（Invisible）机场参数档案：汇集纯专线入门版 ¥24/144GB、主力版 ¥48/350GB 资费、Hysteria 2/Trojan/SS 协议、港台日新美英韩德节点与晚高峰测速核验说明。",
     "category": "品牌资料库",
-    "tags": "隐形人（Invisible） yinxingren Shadowsocks Trojan Hysteria 2 IEPL 纯专线"
+    "tags": "隐形人（Invisible） yinxingren Shadowsocks Trojan Hysteria 2 IEPL 纯专线 测速 价格 流量 节点"
   },
   {
     "path": "airport/feiv/index.html",
     "title": "飞V（FlyV） 资料档案",
-    "desc": "飞V（FlyV）结构化资料档案，包含公开起步价（¥4.9/月起（100GB 月付）；另提供 ¥29/200GB 不限时流量包）、优化线路、支持协议（Trojan/V2Ray）及未核实项清单。",
+    "desc": "飞V（FlyV）机场结构化参数档案：详列 ¥4.9/月 100GB 入门档与 ¥29/200GB 不限时海量包资费、优化线路地区覆盖、客户端兼容列表及晚高峰测速核验说明。",
     "category": "品牌资料库",
-    "tags": "飞V（FlyV） feiv Trojan V2Ray 优化线路"
+    "tags": "飞V（FlyV） feiv Trojan V2Ray 优化线路 测速 价格 流量 节点"
   },
   {
     "path": "airport/laddercloud/index.html",
     "title": "梯子云（LadderCloud） 资料档案",
-    "desc": "梯子云（LadderCloud）结构化资料档案，包含公开起步价（¥25/月起（125GB 中转基础版））、优化中转 / 专线混合、支持协议（Shadowsocks/Trojan/V2Ray）及未核实项清单。",
+    "desc": "梯子云（LadderCloud）机场完整资料档案：汇总基础版 ¥25/125GB、海量专线版 ¥48/350GB 资费与每 GB 单价、三协议支持、4–6 台设备限制、多国节点及独立测速核验说明。",
     "category": "品牌资料库",
-    "tags": "梯子云（LadderCloud） laddercloud Shadowsocks Trojan V2Ray 优化中转 / 专线混合"
+    "tags": "梯子云（LadderCloud） laddercloud Shadowsocks Trojan V2Ray 优化中转 / 专线混合 测速 价格 流量 节点"
   },
   {
     "path": "airport/wavenet/index.html",
     "title": "浪网（WaveNet） 资料档案",
-    "desc": "浪网（WaveNet）结构化资料档案，包含公开起步价（¥30/月起（150GB 自研优化版））、自研客户端优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
+    "desc": "浪网（WaveNet）机场参数档案：列出自研优化版 ¥30/150GB、旗舰版 ¥58/360GB 价格流量、VLESS/Trojan 协议、港台日新美英德节点覆盖、设备上限与独立测速核验说明。",
     "category": "品牌资料库",
-    "tags": "浪网（WaveNet） wavenet VLESS Trojan 自研客户端优化线路"
+    "tags": "浪网（WaveNet） wavenet VLESS Trojan 自研客户端优化线路 测速 价格 流量 节点"
   },
   {
     "path": "airport/lingdong/index.html",
     "title": "灵动云（Lingdong） 资料档案",
-    "desc": "灵动云（Lingdong）结构化资料档案，包含公开起步价（¥20/月起（100GB 均衡基础版））、优化节点线路、支持协议（Trojan/Shadowsocks）及未核实项清单。",
+    "desc": "灵动云（Lingdong）机场完整参数档案：整理均衡基础版 ¥20/100GB、畅享月付版 ¥36/260GB 资费与每 GB 单价、Trojan 防封协议、多地区节点与晚高峰测速核验说明。",
     "category": "品牌资料库",
-    "tags": "灵动云（Lingdong） lingdong Trojan Shadowsocks 优化节点线路"
+    "tags": "灵动云（Lingdong） lingdong Trojan Shadowsocks 优化节点线路 测速 价格 流量 节点"
   },
   {
     "path": "airport/quanqiuyun/index.html",
     "title": "全球云（GlobalCloud） 资料档案",
-    "desc": "全球云（GlobalCloud）结构化资料档案，包含公开起步价（¥20/月起（120GB 中转经典版））、中转优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
+    "desc": "全球云（GlobalCloud）机场参数档案：汇集经典版 ¥20/120GB 与海量版 ¥38/300GB 套餐价格流量、VLESS/Trojan 协议支持、港台日新美英德节点覆盖与独立测速核验说明。",
     "category": "品牌资料库",
-    "tags": "全球云（GlobalCloud） quanqiuyun VLESS Trojan 中转优化线路"
+    "tags": "全球云（GlobalCloud） quanqiuyun VLESS Trojan 中转优化线路 测速 价格 流量 节点"
   },
   {
     "path": "review/index.html",
@@ -1742,100 +1854,100 @@ window.SITE_SEARCH_INDEX = [
   {
     "path": "review/breezenet/index.html",
     "title": "微风网络（Breezenet） 深度评测",
-    "desc": "2026 微风网络（Breezenet）独立客观评测：拆解¥8/月起（200GB 月付入门版）真实每 GB 成本、IEPL / IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "微风网络（Breezenet）怎么样？深度解析微风网络机场 2026 套餐价格（月付 ¥8/200GB、¥18/500GB）、IEPL/IPLC 专线节点分布（港台日新美英德）、VLESS/SS/Trojan 协议、4–6 台设备限制、500–1000Mbps 端口标注与晚高峰测速核验说明，附官网入口。",
     "category": "独立评测",
-    "tags": "微风网络（Breezenet） 评测 优缺点 套餐 VLESS Shadowsocks Trojan"
+    "tags": "微风网络（Breezenet） 评测 优缺点 套餐 价格 流量 节点 测速 VLESS Shadowsocks Trojan"
   },
   {
     "path": "review/muguang/index.html",
     "title": "暮光网络（Twilight） 深度评测",
-    "desc": "2026 暮光网络（Twilight）独立客观评测：拆解¥20/月起（120GB 专线基础月付）真实每 GB 成本、专线节点架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "暮光网络（Twilight）机场如何？全面拆解暮光网络 2026 套餐价格（月付 ¥20/120GB、¥38/300GB）、专线节点地区（港台日新美德英）、VLESS/Shadowsocks 双协议、500–800Mbps 端口标注、AI/流媒体支持与测速核验状态。",
     "category": "独立评测",
-    "tags": "暮光网络（Twilight） 评测 优缺点 套餐 VLESS Shadowsocks"
+    "tags": "暮光网络（Twilight） 评测 优缺点 套餐 价格 流量 节点 测速 VLESS Shadowsocks"
   },
   {
     "path": "review/feimaoyun/index.html",
     "title": "飞猫云（FlyCat） 深度评测",
-    "desc": "2026 飞猫云（FlyCat）独立客观评测：拆解畅享月付 ¥16/月（350GB）；特惠年付折算约 ¥7/月起（150GB/月）真实每 GB 成本、IEPL / IPLC + 优质中转双线冗余架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "飞猫云（FlyCat）机场如何？深入评测飞猫云 2026 畅享月付 ¥16/350GB 与年付折算约 ¥7/月（150GB/月）套餐价格、IEPL/IPLC+中转双线冗余节点、SS/V2Ray/Trojan 三协议、400–800Mbps 端口标注与测速核验情况。",
     "category": "独立评测",
-    "tags": "飞猫云（FlyCat） 评测 优缺点 套餐 Shadowsocks V2Ray Trojan"
+    "tags": "飞猫云（FlyCat） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks V2Ray Trojan"
   },
   {
     "path": "review/wuyou/index.html",
     "title": "无忧（WorryFree） 深度评测",
-    "desc": "2026 无忧（WorryFree）独立客观评测：拆解¥19/月起（100GB IPLC 专线基础版）真实每 GB 成本、IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "无忧（WorryFree）机场如何？客观分析无忧机场 2026 套餐价格（月付 ¥19/100GB、¥36/260GB）、真实 IPLC 专线架构、Shadowsocks/V2Ray 协议、400–800Mbps 端口标注、港台日新美英德节点与测速核验状态。",
     "category": "独立评测",
-    "tags": "无忧（WorryFree） 评测 优缺点 套餐 Shadowsocks V2Ray"
+    "tags": "无忧（WorryFree） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks V2Ray"
   },
   {
     "path": "review/lingmao/index.html",
     "title": "灵猫（Civet） 深度评测",
-    "desc": "2026 灵猫（Civet）独立客观评测：拆解¥25/月起（150GB IPLC 专线版）真实每 GB 成本、IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "灵猫（Civet）机场如何？深度评测灵猫机场 2026 套餐价格（月付 ¥25/150GB、¥48/350GB）、IPLC 专线节点、V2Ray/Shadowsocks 协议、500–1000Mbps 端口标注、ChatGPT/Claude/4K 流媒体资料及测速核验状态。",
     "category": "独立评测",
-    "tags": "灵猫（Civet） 评测 优缺点 套餐 V2Ray Shadowsocks"
+    "tags": "灵猫（Civet） 评测 优缺点 套餐 价格 流量 节点 测速 V2Ray Shadowsocks"
   },
   {
     "path": "review/flashleap/index.html",
     "title": "闪跃（FlashLeap） 深度评测",
-    "desc": "2026 闪跃（FlashLeap）独立客观评测：拆解¥24/月起（150GB IPLC 纯专线入门版）真实每 GB 成本、IPLC 纯专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "闪跃（FlashLeap）机场如何？详细解析闪跃 2026 套餐价格（月付 ¥24/150GB、¥46/360GB）、IPLC 纯专线低延迟架构、SS/Trojan/V2Ray 三协议、500–1000Mbps 端口标注、节点分布与晚高峰测速核验状态。",
     "category": "独立评测",
-    "tags": "闪跃（FlashLeap） 评测 优缺点 套餐 Shadowsocks Trojan V2Ray"
+    "tags": "闪跃（FlashLeap） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks Trojan V2Ray"
   },
   {
     "path": "review/firefly/index.html",
     "title": "萤火虫（Firefly） 深度评测",
-    "desc": "2026 萤火虫（Firefly）独立客观评测：拆解标准月付 ¥16/月（160GB）；特惠年付折算约 ¥8/月起（60GB/月）真实每 GB 成本、优质优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "萤火虫（Firefly）机场如何？客观评测萤火虫 2026 标准月付 ¥16/160GB 与年付折算约 ¥8/月（60GB/月）价格流量、VLESS/Trojan 现代协议、300–600Mbps 端口标注、3–5 台设备配额及节点测速核验说明。",
     "category": "独立评测",
-    "tags": "萤火虫（Firefly） 评测 优缺点 套餐 VLESS Trojan"
+    "tags": "萤火虫（Firefly） 评测 优缺点 套餐 价格 流量 节点 测速 VLESS Trojan"
   },
   {
     "path": "review/kuajie/index.html",
     "title": "跨界（Kuajie） 深度评测",
-    "desc": "2026 跨界（Kuajie）独立客观评测：拆解¥20/月起（120GB 全专线基础版）真实每 GB 成本、全专线架构架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "跨界（Kuajie）机场如何？深度拆解跨界 2026 全专线套餐价格（月付 ¥20/120GB、¥42/320GB）、Shadowsocks/Trojan 轻量低功耗协议、500–1000Mbps 端口标注、4–6 台设备限制及节点测速核验说明。",
     "category": "独立评测",
-    "tags": "跨界（Kuajie） 评测 优缺点 套餐 Shadowsocks Trojan"
+    "tags": "跨界（Kuajie） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks Trojan"
   },
   {
     "path": "review/yinxingren/index.html",
     "title": "隐形人（Invisible） 深度评测",
-    "desc": "2026 隐形人（Invisible）独立客观评测：拆解¥24/月起（144GB IEPL 纯专线入门版）真实每 GB 成本、IEPL 纯专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "隐形人（Invisible）机场如何？全面评测隐形人 2026 IEPL 纯专线套餐价格（月付 ¥24/144GB、¥48/350GB）、SS/Trojan/Hysteria 2 三协议、5–8 台多设备配额、500–1000Mbps 端口标注与测速核验情况。",
     "category": "独立评测",
-    "tags": "隐形人（Invisible） 评测 优缺点 套餐 Shadowsocks Trojan Hysteria 2"
+    "tags": "隐形人（Invisible） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks Trojan Hysteria 2"
   },
   {
     "path": "review/feiv/index.html",
     "title": "飞V（FlyV） 深度评测",
-    "desc": "2026 飞V（FlyV）独立客观评测：拆解¥4.9/月起（100GB 月付）；另提供 ¥29/200GB 不限时流量包真实每 GB 成本、优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "飞V（FlyV）机场如何？深度评测飞V 2026 轻量月付 ¥4.9/100GB 与不限时永久流量包 ¥29/200GB 套餐价格、Trojan/V2Ray 协议、300–500Mbps 端口标注、3–5 台设备配额及应急备用测速核验说明。",
     "category": "独立评测",
-    "tags": "飞V（FlyV） 评测 优缺点 套餐 Trojan V2Ray"
+    "tags": "飞V（FlyV） 评测 优缺点 套餐 价格 流量 节点 测速 Trojan V2Ray"
   },
   {
     "path": "review/laddercloud/index.html",
     "title": "梯子云（LadderCloud） 深度评测",
-    "desc": "2026 梯子云（LadderCloud）独立客观评测：拆解¥25/月起（125GB 中转基础版）真实每 GB 成本、优化中转 / 专线混合架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "梯子云（LadderCloud）机场如何？客观解析梯子云 2026 中转基础版 ¥25/125GB 与海量专线版 ¥48/350GB（弹性可达 500GB）价格流量、SS/Trojan/V2Ray 三协议、500–1000Mbps 端口标注及测速核验状态。",
     "category": "独立评测",
-    "tags": "梯子云（LadderCloud） 评测 优缺点 套餐 Shadowsocks Trojan V2Ray"
+    "tags": "梯子云（LadderCloud） 评测 优缺点 套餐 价格 流量 节点 测速 Shadowsocks Trojan V2Ray"
   },
   {
     "path": "review/wavenet/index.html",
     "title": "浪网（WaveNet） 深度评测",
-    "desc": "2026 浪网（WaveNet）独立客观评测：拆解¥30/月起（150GB 自研优化版）真实每 GB 成本、自研客户端优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "浪网（WaveNet）机场如何？全面评测浪网 2026 自研优化版 ¥30/150GB 与旗舰版 ¥58/360GB 套餐价格、自研客户端与 VLESS/Trojan 协议、5–8 台多设备配额、600–1000Mbps 端口标注及节点测速核验说明。",
     "category": "独立评测",
-    "tags": "浪网（WaveNet） 评测 优缺点 套餐 VLESS Trojan"
+    "tags": "浪网（WaveNet） 评测 优缺点 套餐 价格 流量 节点 测速 VLESS Trojan"
   },
   {
     "path": "review/lingdong/index.html",
     "title": "灵动云（Lingdong） 深度评测",
-    "desc": "2026 灵动云（Lingdong）独立客观评测：拆解¥20/月起（100GB 均衡基础版）真实每 GB 成本、优化节点线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "灵动云（Lingdong）机场如何？深度分析灵动云 2026 均衡基础版 ¥20/100GB 与畅享月付版 ¥36/260GB 套餐价格、Trojan/Shadowsocks 协议、400–800Mbps 端口标注、4–6 台设备限制及节点测速核验状态。",
     "category": "独立评测",
-    "tags": "灵动云（Lingdong） 评测 优缺点 套餐 Trojan Shadowsocks"
+    "tags": "灵动云（Lingdong） 评测 优缺点 套餐 价格 流量 节点 测速 Trojan Shadowsocks"
   },
   {
     "path": "review/quanqiuyun/index.html",
     "title": "全球云（GlobalCloud） 深度评测",
-    "desc": "2026 全球云（GlobalCloud）独立客观评测：拆解¥20/月起（120GB 中转经典版）真实每 GB 成本、中转优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "desc": "全球云（GlobalCloud）机场如何？客观评测全球云 2026 经典中转版 ¥20/120GB 与海量版 ¥38/300GB 套餐价格、VLESS/Trojan 双协议、500–800Mbps 端口标注、4–6 台设备限制、延迟差异与测速核验状态。",
     "category": "独立评测",
-    "tags": "全球云（GlobalCloud） 评测 优缺点 套餐 VLESS Trojan"
+    "tags": "全球云（GlobalCloud） 评测 优缺点 套餐 价格 流量 节点 测速 VLESS Trojan"
   },
   {
     "path": "compare/index.html",
