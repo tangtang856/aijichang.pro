@@ -23,7 +23,7 @@
 1. 在 Bing Webmaster Tools 左侧进入 **Sitemaps**。
 2. 点击 **Submit sitemap**，填入：
    `https://aijichang.pro/sitemap-index.xml`
-3. 等待抓取完成，核对已发现 URL 数量与本站 51 个可索引页面一致（`404.html` 已被排除在 Sitemap 外）。
+3. 等待抓取完成，核对已发现 URL 数量与本站 67 个可索引页面一致（`404.html` 已被排除在 Sitemap 外）。
 
 ---
 
@@ -56,7 +56,7 @@ npm run indexnow -- --dry-run
 npm run indexnow
 
 # 提交单个指定 URL
-npm run indexnow -- --url https://aijichang.pro/review/flyingbird/
+npm run indexnow -- --url https://aijichang.pro/review/breezenet/
 
 # 批量提交指定多个 URL
 npm run indexnow -- --urls https://aijichang.pro/ranking/value/,https://aijichang.pro/compare/

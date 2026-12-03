@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="稳定优先机场推荐：多线冗余与成熟协议架构分析 | AI机场志">
   <meta name="twitter:description" content="从专线架构、多线 BGP 入口、成熟协议栈及双订阅冗余策略四个维度，整理稳定性导向的机场服务资料。">
   <link rel="stylesheet" href="../../css/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"稳定优先机场推荐：看重连续可用性怎么选","itemListElement":[{"@type":"ListItem","position":1,"name":"飞鸟机场（FlyingBird）","url":"https://aijichang.pro/review/flyingbird/"},{"@type":"ListItem","position":2,"name":"TAG VPN（TAG 机场）","url":"https://aijichang.pro/review/tagvpn/"},{"@type":"ListItem","position":3,"name":"WgetCloud（原 GaCloud）","url":"https://aijichang.pro/review/wgetcloud/"},{"@type":"ListItem","position":4,"name":"奶昔机场（Nexitally）","url":"https://aijichang.pro/review/nexitally/"},{"@type":"ListItem","position":5,"name":"AmyTelecom（Amy 机场）","url":"https://aijichang.pro/review/amytelecom/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"稳定优先机场推荐：看重连续可用性怎么选","itemListElement":[{"@type":"ListItem","position":1,"name":"隐形人（Invisible）","url":"https://aijichang.pro/review/yinxingren/"},{"@type":"ListItem","position":2,"name":"闪跃（FlashLeap）","url":"https://aijichang.pro/review/flashleap/"},{"@type":"ListItem","position":3,"name":"浪网（WaveNet）","url":"https://aijichang.pro/review/wavenet/"},{"@type":"ListItem","position":4,"name":"无忧（WorryFree）","url":"https://aijichang.pro/review/wuyou/"},{"@type":"ListItem","position":5,"name":"暮光网络（Twilight）","url":"https://aijichang.pro/review/muguang/"},{"@type":"ListItem","position":6,"name":"灵猫（Civet）","url":"https://aijichang.pro/review/lingmao/"},{"@type":"ListItem","position":7,"name":"跨界（Kuajie）","url":"https://aijichang.pro/review/kuajie/"},{"@type":"ListItem","position":8,"name":"梯子云（LadderCloud）","url":"https://aijichang.pro/review/laddercloud/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么同一家机场在不同宽带上稳定性差异很大？","acceptedAnswer":{"@type":"Answer","text":"电信、联通、移动的国内骨干路由与晚高峰 QoS 策略不同。具备多线 BGP 入口的机场通常对三网适配更均衡。"}},{"@type":"Question","name":"客户端内核会影响稳定性吗？","acceptedAnswer":{"@type":"Answer","text":"会。保持 Clash Verge Rev（Mihomo 内核）或 sing-box 为较新稳定版本，并合理配置规则分流与健康检查间隔，能显著减少误断联。"}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"机场推荐","item":"https://aijichang.pro/recommend/"},{"@type":"ListItem","position":3,"name":"稳定优先","item":"https://aijichang.pro/recommend/stable/"}]}</script>
 </head>
@@ -62,9 +62,9 @@
           <h1>稳定优先机场推荐：看重连续可用性怎么选</h1>
           <p class="section-subtitle">“稳定”不是一句广告语，而是由入口冗余（多线 BGP）、跨境传输架构（IPLC/IEPL 专线）、传输协议抗干扰能力（Trojan / Shadowsocks-2022 / AnyTLS）以及运营历史共同决定的系统工程。本页梳理定位偏向稳定性的品牌档案，并给出务实的容灾配置思路。</p>
           <div class="page-meta-row">
-            <span>匹配档案：5 家</span>
+            <span>匹配档案：8 家</span>
             <span>最后核验：2026-12-03</span>
-            <a href="../../compare/index.html#flyingbird,tagvpn,wgetcloud,nexitally">将本页候选加入横向对比 &rarr;</a>
+            <a href="../../compare/index.html#yinxingren,flashleap,wavenet,wuyou">将本页候选加入横向对比 &rarr;</a>
           </div>
         </div>
       </div>
@@ -81,112 +81,186 @@
             
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-blue">IPLC 内网专线</span>
+        <span class="badge badge-blue">IEPL 纯专线</span>
         <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
       </div>
-      <h3 class="card-title"><a href="../../review/flyingbird/index.html">飞鸟机场（FlyingBird）</a></h3>
-      <p>运营多年的专线机场服务商，主打全节点 IPLC 内网专线与 Shadowsocks 协议，入门月付门槛相对亲民，且公开说明不限制同时在线客户端数量，并提供多平台定制客户端。</p>
+      <h3 class="card-title"><a href="../../review/yinxingren/index.html">隐形人（Invisible）</a></h3>
+      <p>主打 IEPL 纯专线架构与多协议抗干扰能力的中高端机场，支持 Shadowsocks、Trojan 与 Hysteria 2，提供 5–8 台较宽裕的同时在线设备配额，面向看重稳定性与多端办公的用户。</p>
       <div class="airport-kv">
-        <div><strong>起步参考价</strong><span>约 ¥15/月（青铜月付档）</span></div>
+        <div><strong>起步参考价</strong><span>¥24/月起（144GB IEPL 纯专线入门版）</span></div>
+        <div><strong>起步套餐流量</strong><span>144GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks / Trojan / Hysteria 2</span></div>
+        <div><strong>适合人群</strong><span>看重连续稳定性的远程办公与开发用户</span></div>
+      </div>
+      <div class="pros-cons-mini">
+        <p><strong>优点：</strong>IEPL 纯专线定位，同时涵盖 Shadowsocks、Trojan 与抗弱网的 Hysteria 2 协议</p>
+        <p><strong>注意：</strong>起步月付 ¥24 高于普通入门低价机场，不提供免费长期试用</p>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-sm btn-primary" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/yinxingren/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/yinxingren/index.html">资料档案</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-blue">IPLC 纯专线</span>
+        <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
+      </div>
+      <h3 class="card-title"><a href="../../review/flashleap/index.html">闪跃（FlashLeap）</a></h3>
+      <p>定位 IPLC 纯专线架构的稳定型机场服务，提供 ¥24/月 150GB 入门版与 ¥46/月 360GB 进阶版，支持 Shadowsocks、Trojan 与 V2Ray 协议，主打低延迟办公、游戏与 4K 流媒体场景。</p>
+      <div class="airport-kv">
+        <div><strong>起步参考价</strong><span>¥24/月起（150GB IPLC 纯专线入门版）</span></div>
+        <div><strong>起步套餐流量</strong><span>150GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks / Trojan / V2Ray</span></div>
+        <div><strong>适合人群</strong><span>看重 IPLC 专线稳定性的常规与中重度用户</span></div>
+      </div>
+      <div class="pros-cons-mini">
+        <p><strong>优点：</strong>IPLC 纯专线架构定位清晰，入门 ¥24/150GB 与进阶 ¥46/360GB 档位梯度合理</p>
+        <p><strong>注意：</strong>参考资料提示热门促销期部分节点或库存可能紧俏</p>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-sm btn-primary" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/flashleap/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/flashleap/index.html">资料档案</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-blue">自研客户端优化线路</span>
+        <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
+      </div>
+      <h3 class="card-title"><a href="../../review/wavenet/index.html">浪网（WaveNet）</a></h3>
+      <p>主打自研客户端体验与 VLESS / Trojan 先进协议栈的进阶机场，提供 ¥30/月 150GB 与 ¥58/月 360GB 两个主力月付档位，支持 5–8 台设备同时在线。</p>
+      <div class="airport-kv">
+        <div><strong>起步参考价</strong><span>¥30/月起（150GB 自研优化版）</span></div>
+        <div><strong>起步套餐流量</strong><span>150GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>VLESS / Trojan</span></div>
+        <div><strong>适合人群</strong><span>预算 30–60 元/月、偏爱开箱自研客户端与稳定性的进阶用户</span></div>
+      </div>
+      <div class="pros-cons-mini">
+        <p><strong>优点：</strong>支持 5–8 台设备在线，且提供自研客户端配合 VLESS / Trojan 现代协议</p>
+        <p><strong>注意：</strong>月付 ¥30 起步门槛相对偏高，入门档每 GB 成本约 ¥0.200</p>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-sm btn-primary" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/wavenet/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/wavenet/index.html">资料档案</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-blue">IPLC 专线</span>
+        <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
+      </div>
+      <h3 class="card-title"><a href="../../review/wuyou/index.html">无忧（WorryFree）</a></h3>
+      <p>定位亲民档 IPLC 专线机场，基础版月付 ¥19 包含 100GB 流量，进阶版 ¥36 提供 260GB 流量，支持 Shadowsocks 与 V2Ray 经典协议，面向注重专线性价比的个人用户。</p>
+      <div class="airport-kv">
+        <div><strong>起步参考价</strong><span>¥19/月起（100GB IPLC 专线基础版）</span></div>
         <div><strong>起步套餐流量</strong><span>100GB（月付）</span></div>
-        <div><strong>支持协议</strong><span>Shadowsocks</span></div>
-        <div><strong>适合人群</strong><span>预算 15–30 元/月的性价比用户</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks / V2Ray</span></div>
+        <div><strong>适合人群</strong><span>预算 20 元左右想尝试 IPLC 专线的个人用户</span></div>
       </div>
       <div class="pros-cons-mini">
-        <p><strong>优点：</strong>提供 ¥15/月 100GB 的低门槛月付专线方案，试错成本较低</p>
-        <p><strong>注意：</strong>实时晚高峰峰值速率与丢包率本站尚未独立实测</p>
+        <p><strong>优点：</strong>¥19/月即可入手 IPLC 专线定位套餐，月付门槛控制在 20 元以内</p>
+        <p><strong>注意：</strong>基础档标称端口 400 Mbps 处于中等水平，重度大文件下载需选进阶版</p>
       </div>
       <div class="card-footer">
-        <a class="btn btn-sm btn-primary" href="../../review/flyingbird/index.html">查看深度评测</a>
-        <a class="btn btn-sm btn-secondary" href="../../airport/flyingbird/index.html">资料档案</a>
+        <a class="btn btn-sm btn-primary" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/wuyou/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/wuyou/index.html">资料档案</a>
       </div>
     </article>
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-blue">IEPL / AIA 专线架构</span>
+        <span class="badge badge-blue">专线节点</span>
         <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
       </div>
-      <h3 class="card-title"><a href="../../review/tagvpn/index.html">TAG VPN（TAG 机场）</a></h3>
-      <p>老牌高品质专线机场之一，核心辨识度在于覆盖大量冷门国家/地区节点与原生或家宽属性出口，适合跨境电商、流媒体多区解锁以及对特定国家 IP 有明确需求的用户。</p>
+      <h3 class="card-title"><a href="../../review/muguang/index.html">暮光网络（Twilight）</a></h3>
+      <p>提供清晰月付阶梯的专线节点机场，基础月付 ¥20 包含 120GB 流量，海量进阶月付 ¥38 包含 300GB 流量，采用 VLESS 与 Shadowsocks 双协议架构。</p>
       <div class="airport-kv">
-        <div><strong>起步参考价</strong><span>约 ¥160–¥185/季起（参考按季折合约 ¥55/月，具体以官网档位为准）</span></div>
-        <div><strong>起步套餐流量</strong><span>750GB（季付（3个月））</span></div>
-        <div><strong>支持协议</strong><span>Shadowsocks</span></div>
-        <div><strong>适合人群</strong><span>需要冷门国家或特定地区 IP 的跨境与外贸用户</span></div>
+        <div><strong>起步参考价</strong><span>¥20/月起（120GB 专线基础月付）</span></div>
+        <div><strong>起步套餐流量</strong><span>120GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>VLESS / Shadowsocks</span></div>
+        <div><strong>适合人群</strong><span>每月消耗 100–300GB 的常规主力用户</span></div>
       </div>
       <div class="pros-cons-mini">
-        <p><strong>优点：</strong>节点覆盖国家与地区数量显著多于普通机场，包含较多冷门地区与原生/家宽类型节点</p>
-        <p><strong>注意：</strong>常以季付、半年付或年付为主，缺乏超低价月付尝鲜门槛</p>
+        <p><strong>优点：</strong>进阶档 ¥38/300GB 单价约 ¥0.127/GB，在 20–40 元专线区间较为均衡</p>
+        <p><strong>注意：</strong>参考资料提示暂无免费试用通道，设备限制在 4–6 台</p>
       </div>
       <div class="card-footer">
-        <a class="btn btn-sm btn-primary" href="../../review/tagvpn/index.html">查看深度评测</a>
-        <a class="btn btn-sm btn-secondary" href="../../airport/tagvpn/index.html">资料档案</a>
+        <a class="btn btn-sm btn-primary" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/muguang/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/muguang/index.html">资料档案</a>
       </div>
     </article>
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-blue">多线 BGP 入口 + IPLC/IEPL 内网专线</span>
+        <span class="badge badge-blue">IPLC 专线</span>
         <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
       </div>
-      <h3 class="card-title"><a href="../../review/wgetcloud/index.html">WgetCloud（原 GaCloud）</a></h3>
-      <p>定位中高端的稳定专线机场（前身为 GaCloud），采用多线 BGP 入口配合 IPLC/IEPL 内网专线，并精简统一至 Trojan 传输协议，主打面向开发、外贸与远程办公人群的稳定体验。</p>
+      <h3 class="card-title"><a href="../../review/lingmao/index.html">灵猫（Civet）</a></h3>
+      <p>定位中端真实 IPLC 专线的机场服务，提供 ¥25/月 150GB 专线版与 ¥48/月 350GB 旗舰大流量版，采用 V2Ray 与 Shadowsocks 协议，侧重晚高峰稳定与原生解锁体验。</p>
       <div class="airport-kv">
-        <div><strong>起步参考价</strong><span>基础专线约 ¥79/月（160GB），另提供季付/年付档位</span></div>
-        <div><strong>起步套餐流量</strong><span>160GB（月付）</span></div>
-        <div><strong>支持协议</strong><span>Trojan</span></div>
-        <div><strong>适合人群</strong><span>远程办公与外贸从业者</span></div>
+        <div><strong>起步参考价</strong><span>¥25/月起（150GB IPLC 专线版）</span></div>
+        <div><strong>起步套餐流量</strong><span>150GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>V2Ray / Shadowsocks</span></div>
+        <div><strong>适合人群</strong><span>看重 IPLC 专线质量的办公与开发用户</span></div>
       </div>
       <div class="pros-cons-mini">
-        <p><strong>优点：</strong>多线 BGP 入口配合专线架构，兼顾电信、联通、移动不同宽带的接入适应性</p>
-        <p><strong>注意：</strong>基础月付约 ¥79 起步，每 GB 标称成本明显高于普通性价比机场</p>
+        <p><strong>优点：</strong>真实 IPLC 专线定位明确，旗舰档标称 1000 Mbps 端口与 350GB 大流量</p>
+        <p><strong>注意：</strong>起步月付 ¥25 属于常规专线门槛，不适合追求 10 元以内超低价的用户</p>
       </div>
       <div class="card-footer">
-        <a class="btn btn-sm btn-primary" href="../../review/wgetcloud/index.html">查看深度评测</a>
-        <a class="btn btn-sm btn-secondary" href="../../airport/wgetcloud/index.html">资料档案</a>
+        <a class="btn btn-sm btn-primary" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/lingmao/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/lingmao/index.html">资料档案</a>
       </div>
     </article>
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-blue">高端内网专线架构</span>
+        <span class="badge badge-blue">全专线架构</span>
         <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
       </div>
-      <h3 class="card-title"><a href="../../review/nexitally/index.html">奶昔机场（Nexitally）</a></h3>
-      <p>中文机场领域知名度极高的老牌高端专线服务商，拥有自研管理面板与定制客户端体系，支持 Shadowsocks、Trojan 及 AnyTLS 等协议，以高定价与大流量高品质专线定位著称。</p>
+      <h3 class="card-title"><a href="../../review/kuajie/index.html">跨界（Kuajie）</a></h3>
+      <p>采用全专线架构与 Shadowsocks / Trojan 轻量协议的机场服务，主打设备低功耗连接与稳定传输，提供 ¥20/月 120GB 基础版及 ¥42/月 320GB 旗舰版。</p>
       <div class="airport-kv">
-        <div><strong>起步参考价</strong><span>Smart Access 约 ¥123 / 31天（500GB，限 2 台设备）</span></div>
-        <div><strong>起步套餐流量</strong><span>500GB（31天月付）</span></div>
-        <div><strong>支持协议</strong><span>Shadowsocks / Trojan / AnyTLS</span></div>
-        <div><strong>适合人群</strong><span>月消耗 300–500GB 且预算充裕的重度用户</span></div>
+        <div><strong>起步参考价</strong><span>¥20/月起（120GB 全专线基础版）</span></div>
+        <div><strong>起步套餐流量</strong><span>120GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks / Trojan</span></div>
+        <div><strong>适合人群</strong><span>注重手机低功耗或软路由部署的专线用户</span></div>
       </div>
       <div class="pros-cons-mini">
-        <p><strong>优点：</strong>协议更新跟进积极（支持 Shadowsocks、Trojan 及 AnyTLS），技术栈成熟</p>
-        <p><strong>注意：</strong>单月起步门槛约 ¥123，对普通轻度或预算有限用户明显偏高</p>
+        <p><strong>优点：</strong>全专线架构起步 ¥20/月，门槛适中；旗舰档 ¥42/320GB 单价表现均衡</p>
+        <p><strong>注意：</strong>参考资料提示月付套餐偶有售罄需等待补货</p>
       </div>
       <div class="card-footer">
-        <a class="btn btn-sm btn-primary" href="../../review/nexitally/index.html">查看深度评测</a>
-        <a class="btn btn-sm btn-secondary" href="../../airport/nexitally/index.html">资料档案</a>
+        <a class="btn btn-sm btn-primary" href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/kuajie/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/kuajie/index.html">资料档案</a>
       </div>
     </article>
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-blue">深港 IPLC 专线架构</span>
+        <span class="badge badge-blue">优化中转 / 专线混合</span>
         <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
       </div>
-      <h3 class="card-title"><a href="../../review/amytelecom/index.html">AmyTelecom（Amy 机场）</a></h3>
-      <p>知名高端品牌 Nexitally（奶昔）体系下的关联分支品牌，主打深港 IPLC 高品质专线与 Shadowsocks / SS-2022 协议，提供比主站更轻量的入门年付及中档月付选择。</p>
+      <h3 class="card-title"><a href="../../review/laddercloud/index.html">梯子云（LadderCloud）</a></h3>
+      <p>采用优化中转与专线结合架构的综合机场，支持 Shadowsocks、Trojan 与 V2Ray 三大通用协议，基础档 ¥25/月 125GB，海量专线版 ¥48/月提供 350GB（公开备注提及弹性可达 500GB）。</p>
       <div class="airport-kv">
-        <div><strong>起步参考价</strong><span>Gold 月付约 ¥57/月（300GB）；Bronze 轻量年付约 ¥273/年（50GB/月）</span></div>
-        <div><strong>起步套餐流量</strong><span>300GB（月付）</span></div>
-        <div><strong>支持协议</strong><span>Shadowsocks / Shadowsocks-2022</span></div>
-        <div><strong>适合人群</strong><span>想体验高端深港专线但觉得奶昔主站门槛偏高的用户</span></div>
+        <div><strong>起步参考价</strong><span>¥25/月起（125GB 中转基础版）</span></div>
+        <div><strong>起步套餐流量</strong><span>125GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks / Trojan / V2Ray</span></div>
+        <div><strong>适合人群</strong><span>偏好三协议全兼容的中大流量用户</span></div>
       </div>
       <div class="pros-cons-mini">
-        <p><strong>优点：</strong>与奶昔主站同源专线体系，但月付 Gold 档位（约 ¥57/300GB）门槛更亲和</p>
-        <p><strong>注意：</strong>Bronze 轻量档主要为年付模式，单月仅 50GB，不适合大流量视频用户</p>
+        <p><strong>优点：</strong>SS / Trojan / V2Ray 三协议齐全，全平台客户端兼容度高</p>
+        <p><strong>注意：</strong>基础档 ¥25/125GB（¥0.200/GB）起步单价略高于同档纯月付竞争者</p>
       </div>
       <div class="card-footer">
-        <a class="btn btn-sm btn-primary" href="../../review/amytelecom/index.html">查看深度评测</a>
-        <a class="btn btn-sm btn-secondary" href="../../airport/amytelecom/index.html">资料档案</a>
+        <a class="btn btn-sm btn-primary" href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/laddercloud/index.html">深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/laddercloud/index.html">资料档案</a>
       </div>
     </article>
           </div>
@@ -265,7 +339,7 @@
     <div class="search-dialog">
       <div class="search-input-row">
         <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
-        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：飞鸟、性价比、Clash）..." autocomplete="off">
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
         <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
       </div>
       <div id="site-search-results" class="search-results"></div>

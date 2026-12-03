@@ -40,7 +40,7 @@
       searchResults.innerHTML =
         '<div style="padding:1.25rem;text-align:center;color:#64748b;font-size:0.92rem;">未找到与“' +
         escapeHtml(query) +
-        '”直接匹配的页面，建议尝试：机场推荐、性价比、IPLC、Clash、飞鸟、魔戒。</div>';
+        '”直接匹配的页面，建议尝试：微风网络、隐形人、飞猫云、飞V、性价比、IPLC、Clash。</div>';
       return;
     }
 
@@ -118,7 +118,7 @@
       map[a.slug] = a;
     });
 
-    var selected = ["flyingbird", "mojie", "wgetcloud"];
+    var selected = ["breezenet", "yinxingren", "feiv"];
     if (window.location.hash && window.location.hash.length > 1) {
       var fromHash = window.location.hash
         .slice(1)
@@ -297,14 +297,20 @@
           }
         },
         {
-          label: "深度资料入口",
+          label: "深度资料与官网入口",
           render: function (a) {
+            var affBtn = a.affiliateUrl
+              ? ' <a class="btn btn-sm btn-primary" href="' +
+                escapeHtml(a.affiliateUrl) +
+                '" target="_blank" rel="noopener noreferrer sponsored">前往官网</a>'
+              : "";
             return (
-              '<a class="btn btn-sm btn-primary" href="' +
+              '<a class="btn btn-sm btn-secondary" href="' +
               rel("review/" + a.slug + "/index.html") +
               '">独立评测</a> <a class="btn btn-sm btn-secondary" href="' +
               rel("airport/" + a.slug + "/index.html") +
-              '">资料档案</a>'
+              '">资料档案</a>' +
+              affBtn
             );
           }
         }
@@ -370,7 +376,7 @@
 
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
-        selected = ["flyingbird", "mojie", "wgetcloud"];
+        selected = ["breezenet", "yinxingren", "feiv"];
         renderCompare();
       });
     }

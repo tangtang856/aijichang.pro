@@ -1,57 +1,51 @@
 /* 由统一机场数据库同步生成，供横向对比工具与站内搜索使用 */
 window.AIRPORTS_DATA = [
   {
-    "id": "flyingbird",
-    "name": "飞鸟机场（FlyingBird）",
-    "slug": "flyingbird",
-    "tagline": "全 IPLC 专线 · 月付 ¥15 起 · 不限在线设备数",
-    "description": "运营多年的专线机场服务商，主打全节点 IPLC 内网专线与 Shadowsocks 协议，入门月付门槛相对亲民，且公开说明不限制同时在线客户端数量，并提供多平台定制客户端。",
-    "officialUrl": "",
-    "officialUrlNote": "官网域名随网络环境不定期轮换，建议通过官方公开导航页或 Telegram 频道核实最新入口。",
-    "startingPrice": 15,
-    "startingBillingNote": "约 ¥15/月（青铜月付档）",
+    "id": "breezenet",
+    "name": "微风网络（Breezenet）",
+    "slug": "breezenet",
+    "tagline": "IEPL/IPLC 专线 · 月付 ¥8 起 200GB · VLESS / SS / Trojan",
+    "description": "主打高性价比大流量 IEPL/IPLC 专线定位的机场服务，起步月付仅 ¥8 即可获得 200GB 流量，进阶档提供 ¥18/月 500GB 大流量配额，支持 VLESS、Shadowsocks 与 Trojan 多协议。",
+    "officialUrl": "https://edp01.breezenetaff.com/#/?code=h4GlIXwC",
+    "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=h4GlIXwC",
+    "startingPrice": 8,
+    "startingBillingNote": "¥8/月起（200GB 月付入门版）",
     "currency": "CNY",
-    "lineType": "IPLC 内网专线",
+    "lineType": "IEPL / IPLC 专线",
     "plans": [
       {
-        "name": "青铜套餐（月付）",
-        "price": 15,
-        "currency": "CNY",
-        "billingCycle": "monthly",
-        "billingLabel": "月付",
-        "trafficGB": 100,
-        "multiplier": 1,
-        "monthlyEquivalentGB": 100,
-        "monthlyEquivalentPrice": 15,
-        "note": "公开参考价，部分时期存在季付/半年付折扣，以官网实时页面为准"
-      },
-      {
-        "name": "白银套餐（月付）",
-        "price": 30,
+        "name": "微风入门版",
+        "price": 8,
         "currency": "CNY",
         "billingCycle": "monthly",
         "billingLabel": "月付",
         "trafficGB": 200,
         "multiplier": 1,
         "monthlyEquivalentGB": 200,
-        "monthlyEquivalentPrice": 30,
-        "note": "面向常规主力办公与视频用户"
+        "monthlyEquivalentPrice": 8,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥8/月起，200GB 超大月付流量"
       },
       {
-        "name": "黄金套餐（月付）",
-        "price": 75,
+        "name": "微风进阶版",
+        "price": 18,
         "currency": "CNY",
         "billingCycle": "monthly",
         "billingLabel": "月付",
         "trafficGB": 500,
         "multiplier": 1,
         "monthlyEquivalentGB": 500,
-        "monthlyEquivalentPrice": 75,
-        "note": "大流量档位，具体活动价以官方后台为准"
+        "monthlyEquivalentPrice": 18,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "500GB 大流量专线进阶档"
       }
     ],
     "protocols": [
-      "Shadowsocks"
+      "VLESS",
+      "Shadowsocks",
+      "Trojan"
     ],
     "regions": [
       "香港",
@@ -60,89 +54,111 @@ window.AIRPORTS_DATA = [
       "新加坡",
       "美国",
       "英国",
-      "欧洲部分地区"
+      "德国"
     ],
-    "deviceLimit": "官方公开资料标注不限制同时在线设备数（禁止公开分享账号）",
+    "deviceLimit": "4–6 台设备同时在线（随套餐档位区分）",
     "clientSupport": [
-      "官方定制客户端（Windows/macOS/Android）",
       "Clash Verge Rev",
       "Shadowrocket",
-      "sing-box"
+      "sing-box",
+      "v2rayNG",
+      "Clash Meta for Android"
     ],
     "aiSupport": [
-      "官方标注支持 ChatGPT 等主流 AI 服务（具体节点可用性随风控波动）"
+      "ChatGPT Plus",
+      "Claude",
+      "Perplexity",
+      "Midjourney（公开资料标注）"
     ],
     "streamingSupport": [
-      "官方标注支持 Netflix、Disney+ 等主流流媒体（具体片库因节点而异）"
+      "Netflix 4K",
+      "Disney+",
+      "YouTube 4K",
+      "TikTok（公开资料标注）"
     ],
     "advantages": [
-      "提供 ¥15/月 100GB 的低门槛月付专线方案，试错成本较低",
-      "不限制同时在线设备数量，适合手机、电脑、平板多端同用",
-      "采用通用 Shadowsocks 协议，主流第三方客户端与官方客户端兼容性高",
-      "按月付费灵活，不必被迫一次支付高额年费"
+      "¥8/月 200GB 与 ¥18/月 500GB 在月付阵营中每 GB 标称成本极低",
+      "同时支持 VLESS、Shadowsocks、Trojan 三种主流协议，客户端兼容面广",
+      "支持 4–6 台设备同时在线，覆盖常规个人手机、电脑与平板多端场景",
+      "覆盖港、台、日、新、美、英、德等常用地区"
     ],
     "disadvantages": [
-      "实时晚高峰峰值速率与丢包率本站尚未独立实测",
-      "主要提供常规热门地区节点，超冷门国家原生 IP 数量不如主打冷门地区的品牌",
-      "官网访问域可能因环境变化调整，需通过可信渠道确认"
+      "参考资料提示入门档在大型促销高峰期可能存在节点排队拥挤风险",
+      "季付、年付及不限时套餐细则未在公开整理资料中列示",
+      "实时晚高峰速率、丢包率与具体倍率细则：尚未独立实测"
     ],
     "suitableFor": [
-      "预算 15–30 元/月的性价比用户",
-      "多设备同时在线的家庭或个人用户",
-      "首次接触机场的新手"
+      "追求低月付大流量的性价比用户",
+      "日常刷视频、查资料与使用 AI 的个人用户",
+      "首次尝试机场的新手"
     ],
     "categories": [
       "budget",
       "beginner",
-      "stable",
+      "ai",
       "streaming"
     ],
     "transparentMetrics": {
-      "architectureClarity": 8,
+      "architectureClarity": 9,
       "pricingFlexibility": 9,
-      "deviceFriendliness": 9,
-      "regionCoverage": 7
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
     },
     "sources": [
-      "飞鸟机场公开套餐介绍与社区整理资料（2026 年核对）",
-      "公开客户端支持文档汇总"
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
     "unverifiedNotes": [
-      "晚高峰实际测速数据：尚未核实",
-      "当前所有单节点的精确倍率明细：尚未核实（计算表按标准 1x 基准估算）",
-      "特定冷门流媒体地区解锁稳定性：尚未核实"
+      "本站独立晚高峰测速与丢包率：尚未核实",
+      "是否存在特定冷门节点高倍率扣费：尚未核实",
+      "优惠码及实时促销有效期请以官网结算页为准"
     ]
   },
   {
-    "id": "mojie",
-    "name": "魔戒机场（Mojie）",
-    "slug": "mojie",
-    "tagline": "纯按量不限时流量包 · 低频与备用首选 · 多协议支持",
-    "description": "以纯流量按量计费、不限制使用时长为核心特色的机场服务，支持 VMess、Trojan 与 Hysteria 2 等协议，适合低频使用、临时查资料或作为主力专线之外的应急备用节点。",
-    "officialUrl": "https://mojie.uk",
-    "officialUrlNote": "公开常见域名包括 mojie.uk 等镜像，访问前请核对 HTTPS 证书与官方公告。",
-    "startingPrice": 19.9,
-    "startingBillingNote": "约 ¥19.9 / 130GB（不限时按量包，用完为止）",
+    "id": "yinxingren",
+    "name": "隐形人（Invisible）",
+    "slug": "yinxingren",
+    "tagline": "IEPL 纯专线 · 月付 ¥24 起 144GB · 支持 5–8 台设备",
+    "description": "主打 IEPL 纯专线架构与多协议抗干扰能力的中高端机场，支持 Shadowsocks、Trojan 与 Hysteria 2，提供 5–8 台较宽裕的同时在线设备配额，面向看重稳定性与多端办公的用户。",
+    "officialUrl": "https://varnexa.invisibleaff.com/#/?code=5BkMj6bD",
+    "affiliateUrl": "https://varnexa.invisibleaff.com/#/?code=5BkMj6bD",
+    "startingPrice": 24,
+    "startingBillingNote": "¥24/月起（144GB IEPL 纯专线入门版）",
     "currency": "CNY",
-    "lineType": "中转与多协议优化混合线路（不同节点规格有差异）",
+    "lineType": "IEPL 纯专线",
     "plans": [
       {
-        "name": "不限时流量包（基础档）",
-        "price": 19.9,
+        "name": "纯专线入门版",
+        "price": 24,
         "currency": "CNY",
-        "billingCycle": "pay-as-you-go",
-        "billingLabel": "不限时按量",
-        "trafficGB": 130,
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 144,
         "multiplier": 1,
-        "monthlyEquivalentGB": null,
-        "monthlyEquivalentPrice": null,
-        "note": "一次性购买不限到期时间，实际流量受节点倍率影响；不纳入月付直接比价"
+        "monthlyEquivalentGB": 144,
+        "monthlyEquivalentPrice": 24,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "5 台设备",
+        "note": "¥24/月起，144GB/月 IEPL 纯专线"
+      },
+      {
+        "name": "纯专线主力版",
+        "price": 48,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 350,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 350,
+        "monthlyEquivalentPrice": 48,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "8 台设备",
+        "note": "350GB/月大带宽主力档，支持 8 台设备"
       }
     ],
     "protocols": [
-      "VMess",
+      "Shadowsocks",
       "Trojan",
       "Hysteria 2"
     ],
@@ -152,320 +168,45 @@ window.AIRPORTS_DATA = [
       "日本",
       "新加坡",
       "美国",
-      "欧洲常见地区"
-    ],
-    "deviceLimit": "尚未核实（部分公开资料标注宽松或不限设备数，请以后台条款为准）",
-    "clientSupport": [
-      "Clash Verge Rev",
-      "sing-box",
-      "Shadowrocket",
-      "v2rayNG",
-      "Mihomo 内核客户端"
-    ],
-    "aiSupport": [
-      "部分节点支持常见 AI 服务，风控与可用性随出口 IP 变化（尚未独立实测）"
-    ],
-    "streamingSupport": [
-      "部分节点支持常见流媒体解锁，稳定性不如高端独享专线（尚未独立实测）"
-    ],
-    "advantages": [
-      "不限时按量计费，流量用完为止，低频用户不会因月度清零浪费预算",
-      "单 GB 折算标称成本低，非常适合作为主力机场之外的第二备用订阅",
-      "协议涵盖 VMess、Trojan 与抗弱网的 Hysteria 2，适配现代 Mihomo / sing-box 客户端"
-    ],
-    "disadvantages": [
-      "中转与低价定位在晚高峰或敏感时期的稳定性预期通常弱于高端 IPLC/IEPL 专线",
-      "按量包若长期不用，仍存在服务商运营周期与域名变更风险，不宜一次囤积过大流量",
-      "精准节点在线率、倍率列表与设备上限：尚未核实"
-    ],
-    "suitableFor": [
-      "每月流量消耗低于 20GB 的轻度用户",
-      "需要低成本备用机场的双订阅策略用户",
-      "偶尔查阅资料或临时出差用户"
-    ],
-    "categories": [
-      "budget",
-      "beginner"
-    ],
-    "transparentMetrics": {
-      "architectureClarity": 7,
-      "pricingFlexibility": 9,
-      "deviceFriendliness": 7,
-      "regionCoverage": 7
-    },
-    "sources": [
-      "魔戒机场公开按量套餐说明与第三方整理资料（2026 年核对）"
-    ],
-    "lastVerified": "2026-12-03",
-    "testStatus": "official-data",
-    "unverifiedNotes": [
-      "实时晚高峰速率与丢包率：尚未核实",
-      "精确同时在线设备数上限：尚未核实",
-      "高倍率节点占比及具体扣费细则：尚未核实"
-    ]
-  },
-  {
-    "id": "tagvpn",
-    "name": "TAG VPN（TAG 机场）",
-    "slug": "tagvpn",
-    "tagline": "多国冷门原生 IP 节点 · IEPL/AIA 专线 · 季付起步",
-    "description": "老牌高品质专线机场之一，核心辨识度在于覆盖大量冷门国家/地区节点与原生或家宽属性出口，适合跨境电商、流媒体多区解锁以及对特定国家 IP 有明确需求的用户。",
-    "officialUrl": "https://tagvpn.net",
-    "officialUrlNote": "常见主域名为 tagvpn.net，如遇阻断需关注官方公告与可用镜像。",
-    "startingPrice": 165,
-    "startingBillingNote": "约 ¥160–¥185/季起（参考按季折合约 ¥55/月，具体以官网档位为准）",
-    "currency": "CNY",
-    "lineType": "IEPL / AIA 专线架构",
-    "plans": [
-      {
-        "name": "基础季度套餐（参考）",
-        "price": 165,
-        "currency": "CNY",
-        "billingCycle": "quarterly",
-        "billingLabel": "季付（3个月）",
-        "trafficGB": 750,
-        "multiplier": 1,
-        "monthlyEquivalentGB": 250,
-        "monthlyEquivalentPrice": 55,
-        "note": "参考公开季付起步区间（¥160–¥185/季，约 250GB/月），实际价格随官方调整"
-      }
-    ],
-    "protocols": [
-      "Shadowsocks"
-    ],
-    "regions": [
-      "香港",
-      "台湾",
-      "日本",
-      "新加坡",
-      "美国",
       "英国",
-      "德国",
-      "荷兰",
-      "土耳其",
-      "阿根廷",
-      "巴西",
-      "印度等数十个国家/地区"
+      "韩国",
+      "德国"
     ],
-    "deviceLimit": "尚未核实（请购买前在官方套餐页确认具体设备或 IP 限制）",
+    "deviceLimit": "5–8 台设备同时在线",
     "clientSupport": [
       "Clash Verge Rev",
       "Shadowrocket",
-      "Surge",
-      "Loon",
-      "sing-box"
+      "sing-box",
+      "Clash Meta for Android",
+      "Surge"
     ],
     "aiSupport": [
-      "多国出口覆盖广泛，便于切换至 OpenAI / Anthropic / Google 支持区域"
+      "ChatGPT",
+      "Claude",
+      "Midjourney",
+      "Gemini",
+      "Copilot（公开资料标注）"
     ],
     "streamingSupport": [
-      "地区覆盖极广，在流媒体跨区与冷门地区内容访问上具备显著结构优势"
+      "Netflix 4K",
+      "Disney+",
+      "YouTube Premium",
+      "HBO Max（公开资料标注）"
     ],
     "advantages": [
-      "节点覆盖国家与地区数量显著多于普通机场，包含较多冷门地区与原生/家宽类型节点",
-      "IEPL/AIA 专线定位，且运营历史相对较长",
-      "Shadowsocks 协议通用性强，适配主流规则代理软件"
+      "IEPL 纯专线定位，同时涵盖 Shadowsocks、Trojan 与抗弱网的 Hysteria 2 协议",
+      "支持 5–8 台设备同时在线，在同价位专线品牌中设备配额较宽裕",
+      "地区覆盖较全，包含港、台、日、新、美、英、韩、德等常见办公与 AI 区域"
     ],
     "disadvantages": [
-      "常以季付、半年付或年付为主，缺乏超低价月付尝鲜门槛",
-      "具体套餐的精确设备数限制与各冷门节点倍率：尚未核实",
-      "若仅需要港日新美常规节点，为大量冷门地区溢价可能并不划算"
+      "起步月付 ¥24 高于普通入门低价机场，不提供免费长期试用",
+      "公开资料仅列示月付档位，未列示按量不限时流量包",
+      "晚高峰实际延迟与带宽速率：尚未独立实测"
     ],
     "suitableFor": [
-      "需要冷门国家或特定地区 IP 的跨境与外贸用户",
-      "多区流媒体爱好者",
-      "需要多区域切换 AI 服务的进阶用户"
-    ],
-    "categories": [
-      "premium",
-      "streaming",
-      "ai",
-      "stable"
-    ],
-    "transparentMetrics": {
-      "architectureClarity": 8,
-      "pricingFlexibility": 6,
-      "deviceFriendliness": 7,
-      "regionCoverage": 10
-    },
-    "sources": [
-      "TAG VPN 公开介绍与 2026 年多方行业整理资料"
-    ],
-    "lastVerified": "2026-12-03",
-    "testStatus": "official-data",
-    "unverifiedNotes": [
-      "最新季付/年付精确标价（受汇率或活动浮动）：尚未核实",
-      "设备连接数与冷门节点具体倍率表：尚未核实",
-      "独立晚高峰测速结果：尚未核实"
-    ]
-  },
-  {
-    "id": "wgetcloud",
-    "name": "WgetCloud（原 GaCloud）",
-    "slug": "wgetcloud",
-    "tagline": "多线 BGP + 专线架构 · 纯 Trojan 协议 · 面向办公与 AI",
-    "description": "定位中高端的稳定专线机场（前身为 GaCloud），采用多线 BGP 入口配合 IPLC/IEPL 内网专线，并精简统一至 Trojan 传输协议，主打面向开发、外贸与远程办公人群的稳定体验。",
-    "officialUrl": "https://wgetcloud.ltd",
-    "officialUrlNote": "常用公开入口为 wgetcloud.ltd，如域名更新请通过其官方渠道确认。",
-    "startingPrice": 79,
-    "startingBillingNote": "基础专线约 ¥79/月（160GB），另提供季付/年付档位",
-    "currency": "CNY",
-    "lineType": "多线 BGP 入口 + IPLC/IEPL 内网专线",
-    "plans": [
-      {
-        "name": "基础专线（月付）",
-        "price": 79,
-        "currency": "CNY",
-        "billingCycle": "monthly",
-        "billingLabel": "月付",
-        "trafficGB": 160,
-        "multiplier": 1,
-        "monthlyEquivalentGB": 160,
-        "monthlyEquivalentPrice": 79,
-        "note": "公开参考价，新用户部分时期有首单折扣"
-      },
-      {
-        "name": "基础专线（年付）",
-        "price": 758,
-        "currency": "CNY",
-        "billingCycle": "annual",
-        "billingLabel": "年付（12个月）",
-        "trafficGB": 3360,
-        "multiplier": 1,
-        "monthlyEquivalentGB": 280,
-        "monthlyEquivalentPrice": 63.17,
-        "note": "公开资料显示年付档位单月配额高于月付（约 280GB/月），购买前请务必核实官方当前条款并评估长周期风险"
-      }
-    ],
-    "protocols": [
-      "Trojan"
-    ],
-    "regions": [
-      "香港",
-      "台湾",
-      "日本",
-      "新加坡",
-      "美国",
-      "欧洲主要节点"
-    ],
-    "deviceLimit": "尚未核实（不同专线档位可能对应不同设备限制，请以官方后台为准）",
-    "clientSupport": [
-      "Clash Verge Rev",
-      "Shadowrocket",
-      "Surge",
-      "Stash",
-      "sing-box"
-    ],
-    "aiSupport": [
-      "官方及公开资料重点覆盖 ChatGPT、Gemini 等 AI 工具访问场景"
-    ],
-    "streamingSupport": [
-      "官方标注支持常见国际流媒体解锁，实际片库以节点实时状态为准"
-    ],
-    "advantages": [
-      "多线 BGP 入口配合专线架构，兼顾电信、联通、移动不同宽带的接入适应性",
-      "统一采用 Trojan 协议，伪装特征成熟，主流客户端普遍原生支持",
-      "定位清晰，长期面向高频办公、科研开发和跨境业务场景"
-    ],
-    "disadvantages": [
-      "基础月付约 ¥79 起步，每 GB 标称成本明显高于普通性价比机场",
-      "历史调整过低价档位，对轻度预算用户门槛偏高",
-      "各档位具体设备上限与独立晚高峰延迟测试：尚未核实"
-    ],
-    "suitableFor": [
-      "远程办公与外贸从业者",
-      "高频使用 AI 编程与大模型的开发者",
-      "预算充足、将稳定性置于低价之上的用户"
-    ],
-    "categories": [
-      "premium",
-      "stable",
-      "ai"
-    ],
-    "transparentMetrics": {
-      "architectureClarity": 9,
-      "pricingFlexibility": 6,
-      "deviceFriendliness": 8,
-      "regionCoverage": 8
-    },
-    "sources": [
-      "WgetCloud 公开产品资料与 2026 年行业评测整理"
-    ],
-    "lastVerified": "2026-12-03",
-    "testStatus": "official-data",
-    "unverifiedNotes": [
-      "最新月付/年付上架档位与首单折扣细则：尚未核实",
-      "各档位同时在线设备数限制：尚未核实",
-      "本站独立测速与晚高峰丢包率：尚未核实"
-    ]
-  },
-  {
-    "id": "nexitally",
-    "name": "奶昔机场（Nexitally）",
-    "slug": "nexitally",
-    "tagline": "旗舰高端专线 · 自研面板与客户端 · 500GB 大流量档",
-    "description": "中文机场领域知名度极高的老牌高端专线服务商，拥有自研管理面板与定制客户端体系，支持 Shadowsocks、Trojan 及 AnyTLS 等协议，以高定价与大流量高品质专线定位著称。",
-    "officialUrl": "https://nexitally.com",
-    "officialUrlNote": "公开主域名为 nexitally.com，建议配合其官方 Telegram 频道防失联。",
-    "startingPrice": 123,
-    "startingBillingNote": "Smart Access 约 ¥123 / 31天（500GB，限 2 台设备）",
-    "currency": "CNY",
-    "lineType": "高端内网专线架构",
-    "plans": [
-      {
-        "name": "Smart Access（31天周期）",
-        "price": 123,
-        "currency": "CNY",
-        "billingCycle": "monthly",
-        "billingLabel": "31天月付",
-        "trafficGB": 500,
-        "multiplier": 1,
-        "monthlyEquivalentGB": 500,
-        "monthlyEquivalentPrice": 123,
-        "note": "公开参考价，按 31 天周期计费，基础限制 2 台设备在线"
-      }
-    ],
-    "protocols": [
-      "Shadowsocks",
-      "Trojan",
-      "AnyTLS"
-    ],
-    "regions": [
-      "香港",
-      "台湾",
-      "日本",
-      "新加坡",
-      "美国",
-      "欧洲及多地区高端专线"
-    ],
-    "deviceLimit": "Smart Access 基础套餐公开标注限制 2 台设备同时在线",
-    "clientSupport": [
-      "自研专属客户端",
-      "Clash Verge Rev",
-      "Shadowrocket",
-      "Surge",
-      "sing-box"
-    ],
-    "aiSupport": [
-      "广泛用于 ChatGPT、Claude 等高频 AI 场景（实际解锁视节点策略而定）"
-    ],
-    "streamingSupport": [
-      "支持 Netflix、Disney+、YouTube Premium 等常见国际流媒体场景"
-    ],
-    "advantages": [
-      "协议更新跟进积极（支持 Shadowsocks、Trojan 及 AnyTLS），技术栈成熟",
-      "500GB 单周期大流量配额，单 GB 折算成本在高端专线阵营中具备一定规模优势",
-      "自研面板与客户端体系完善，老牌运营周期长"
-    ],
-    "disadvantages": [
-      "单月起步门槛约 ¥123，对普通轻度或预算有限用户明显偏高",
-      "基础 Smart Access 限制 2 台设备同时在线，多端用户可能受限",
-      "轻量低价套餐供应不稳定，常规入手成本较高"
-    ],
-    "suitableFor": [
-      "月消耗 300–500GB 且预算充裕的重度用户",
-      "对稳定性和品牌资历要求高的专业人士",
-      "AI 重度使用者与 4K 流媒体用户"
+      "看重连续稳定性的远程办公与开发用户",
+      "高频使用 ChatGPT / Claude / Copilot 的 AI 用户",
+      "拥有 5–8 台设备的多端用户"
     ],
     "categories": [
       "premium",
@@ -475,62 +216,67 @@ window.AIRPORTS_DATA = [
     ],
     "transparentMetrics": {
       "architectureClarity": 9,
-      "pricingFlexibility": 5,
-      "deviceFriendliness": 7,
+      "pricingFlexibility": 7,
+      "deviceFriendliness": 9,
       "regionCoverage": 9
     },
     "sources": [
-      "Nexitally 公开套餐介绍与行业整理文档（2026 年核对）"
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
     "unverifiedNotes": [
-      "轻量套餐是否开放及当前精确售价：尚未核实",
-      "部分高阶专线节点的实际倍率细则：尚未核实",
-      "独立晚高峰测速数据：尚未核实"
+      "本站独立晚高峰测速与丢包率：尚未核实",
+      "各节点具体流量倍率明细：尚未核实",
+      "季付或年付折扣请以官网最新页面为准"
     ]
   },
   {
-    "id": "amytelecom",
-    "name": "AmyTelecom（Amy 机场）",
-    "slug": "amytelecom",
-    "tagline": "深港 IPLC 专线 · 奶昔体系轻量分支 · SS-2022 协议",
-    "description": "知名高端品牌 Nexitally（奶昔）体系下的关联分支品牌，主打深港 IPLC 高品质专线与 Shadowsocks / SS-2022 协议，提供比主站更轻量的入门年付及中档月付选择。",
-    "officialUrl": "https://amytele.com",
-    "officialUrlNote": "常见公开域包括 amytele.com 等，使用前请确认官方最新可用域。",
-    "startingPrice": 57,
-    "startingBillingNote": "Gold 月付约 ¥57/月（300GB）；Bronze 轻量年付约 ¥273/年（50GB/月）",
+    "id": "flashleap",
+    "name": "闪跃（FlashLeap）",
+    "slug": "flashleap",
+    "tagline": "IPLC 纯专线 · 月付 ¥24 起 150GB · 多协议低延迟定位",
+    "description": "定位 IPLC 纯专线架构的稳定型机场服务，提供 ¥24/月 150GB 入门版与 ¥46/月 360GB 进阶版，支持 Shadowsocks、Trojan 与 V2Ray 协议，主打低延迟办公、游戏与 4K 流媒体场景。",
+    "officialUrl": "https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3",
+    "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3",
+    "startingPrice": 24,
+    "startingBillingNote": "¥24/月起（150GB IPLC 纯专线入门版）",
     "currency": "CNY",
-    "lineType": "深港 IPLC 专线架构",
+    "lineType": "IPLC 纯专线",
     "plans": [
       {
-        "name": "Gold 套餐（月付）",
-        "price": 57,
+        "name": "纯专线入门版",
+        "price": 24,
         "currency": "CNY",
         "billingCycle": "monthly",
         "billingLabel": "月付",
-        "trafficGB": 300,
+        "trafficGB": 150,
         "multiplier": 1,
-        "monthlyEquivalentGB": 300,
-        "monthlyEquivalentPrice": 57,
-        "note": "公开参考价，适合月流量 200–300GB 的中高端用户"
+        "monthlyEquivalentGB": 150,
+        "monthlyEquivalentPrice": 24,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥24/月起，150GB/月 IPLC 纯专线"
       },
       {
-        "name": "Bronze 套餐（年付）",
-        "price": 273,
+        "name": "纯专线进阶版",
+        "price": 46,
         "currency": "CNY",
-        "billingCycle": "annual",
-        "billingLabel": "年付（12个月）",
-        "trafficGB": 600,
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 360,
         "multiplier": 1,
-        "monthlyEquivalentGB": 50,
-        "monthlyEquivalentPrice": 22.75,
-        "note": "轻量年付档位（50GB/月），选购年付前请综合评估自身长期需求"
+        "monthlyEquivalentGB": 360,
+        "monthlyEquivalentPrice": 46,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "360GB/月进阶档，面向大流量与高码率流媒体"
       }
     ],
     "protocols": [
       "Shadowsocks",
-      "Shadowsocks-2022"
+      "Trojan",
+      "V2Ray"
     ],
     "regions": [
       "香港",
@@ -538,36 +284,686 @@ window.AIRPORTS_DATA = [
       "日本",
       "新加坡",
       "美国",
-      "欧洲部分地区"
+      "英国",
+      "德国"
     ],
-    "deviceLimit": "尚未核实（不同套餐档位可能存在差异，请以官方后台说明为准）",
+    "deviceLimit": "4–6 台设备同时在线",
     "clientSupport": [
       "Clash Verge Rev",
       "Shadowrocket",
-      "Surge",
-      "Loon",
+      "sing-box",
+      "v2rayNG",
+      "Loon"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Midjourney（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix 4K",
+      "Disney+",
+      "YouTube 4K（公开资料标注）"
+    ],
+    "advantages": [
+      "IPLC 纯专线架构定位清晰，入门 ¥24/150GB 与进阶 ¥46/360GB 档位梯度合理",
+      "支持 Shadowsocks、Trojan、V2Ray 三类经典通用协议，全平台客户端开箱即用",
+      "进阶档每 GB 折算约 ¥0.128，在纯专线阵营中具备不错的大流量单价"
+    ],
+    "disadvantages": [
+      "参考资料提示热门促销期部分节点或库存可能紧俏",
+      "未在公开资料中列示不限时按量流量包",
+      "实时低延迟数值与晚高峰峰值带宽：尚未独立实测"
+    ],
+    "suitableFor": [
+      "看重 IPLC 专线稳定性的常规与中重度用户",
+      "需要 300GB+ 月流量的 4K 视频与 AI 用户",
+      "偏好通用三协议免折腾的用户"
+    ],
+    "categories": [
+      "premium",
+      "stable",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 9,
+      "pricingFlexibility": 7,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "本站独立晚高峰延迟与测速数据：尚未核实",
+      "单节点倍率细则：尚未核实"
+    ]
+  },
+  {
+    "id": "feimaoyun",
+    "name": "飞猫云（FlyCat）",
+    "slug": "feimaoyun",
+    "tagline": "月付 ¥16 起 350GB（年付折算约 ¥7/月起）· 新手友好",
+    "description": "主打高性价比与新手易上手体验的综合型机场，采用 IEPL/IPLC 与优质中转双线调度，畅享月付版 ¥16 即可提供 350GB 流量，另提供年付折算约 ¥7/月起（150GB/月）特惠方案。",
+    "officialUrl": "https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx",
+    "affiliateUrl": "https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx",
+    "startingPrice": 16,
+    "startingBillingNote": "畅享月付 ¥16/月（350GB）；特惠年付折算约 ¥7/月起（150GB/月）",
+    "currency": "CNY",
+    "lineType": "IEPL / IPLC + 优质中转双线冗余",
+    "plans": [
+      {
+        "name": "畅享月付版",
+        "price": 16,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 350,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 350,
+        "monthlyEquivalentPrice": 16,
+        "bandwidth": "800 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "¥16/月 350GB，双线冗余入口智能调度"
+      },
+      {
+        "name": "特惠年付折算档",
+        "price": 84,
+        "currency": "CNY",
+        "billingCycle": "annual",
+        "billingLabel": "年付折算（参考约¥7/月起）",
+        "trafficGB": 1800,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 150,
+        "monthlyEquivalentPrice": 7,
+        "bandwidth": "400 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "参考资料仅标注折算约 ¥7/月起（150GB/月），一次性年付总价以官网实时结算页为准"
+      }
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "V2Ray",
+      "Trojan"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "德国",
+      "英国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG",
+      "一键导入支持"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Copilot（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube Premium（公开资料标注）"
+    ],
+    "advantages": [
+      "畅享月付版 ¥16/月 350GB，每 GB 标称单价约 ¥0.046，大流量性价比突出",
+      "同时提供 SS / V2Ray / Trojan 协议与新手友好一键配置，入门门槛低",
+      "包含韩国在内的东亚及欧美常见地区，支持 4–6 台设备"
+    ],
+    "disadvantages": [
+      "参考资料提示冷门小众国家地区节点较少",
+      "特惠年付档位一次性精确总价未在外部资料列示，且首次试用建议优先选月付",
+      "实时晚高峰测速与节点倍率明细：尚未独立实测"
+    ],
+    "suitableFor": [
+      "预算 15–20 元且每月需要 200–350GB 流量的新手与常规用户",
+      "多设备日常追剧与查资料用户"
+    ],
+    "categories": [
+      "budget",
+      "beginner",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 9,
+      "deviceFriendliness": 9,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "特惠年付一次性实付总额：尚未核实（按折算 ¥7/月 × 12 估算参考）",
+      "本站独立晚高峰速率与丢包率：尚未核实"
+    ]
+  },
+  {
+    "id": "feiv",
+    "name": "飞V（FlyV）",
+    "slug": "feiv",
+    "tagline": "月付 ¥4.9 起极低门槛 · 提供 ¥29/200GB 不限时流量包",
+    "description": "面向超低预算与应急备用场景的轻量化机场，是本库 14 个品牌中唯一明确提供不限时流量包（¥29 / 200GB 永久不清零）的服务，同时提供 ¥4.9/月 100GB 极低门槛月付档。",
+    "officialUrl": "https://varnexa.flyvaff.com/#/?code=Ks7qO8qe",
+    "affiliateUrl": "https://varnexa.flyvaff.com/#/?code=Ks7qO8qe",
+    "startingPrice": 4.9,
+    "startingBillingNote": "¥4.9/月起（100GB 月付）；另提供 ¥29/200GB 不限时流量包",
+    "currency": "CNY",
+    "lineType": "优化线路",
+    "plans": [
+      {
+        "name": "轻量入门版",
+        "price": 4.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 100,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 100,
+        "monthlyEquivalentPrice": 4.9,
+        "bandwidth": "300 Mbps（资料标注）",
+        "deviceLimit": "3 台设备",
+        "note": "¥4.9/月起，超低入门试错门槛"
+      },
+      {
+        "name": "不限时海量版",
+        "price": 29,
+        "currency": "CNY",
+        "billingCycle": "pay-as-you-go",
+        "billingLabel": "不限时按量",
+        "trafficGB": 200,
+        "multiplier": 1,
+        "monthlyEquivalentGB": null,
+        "monthlyEquivalentPrice": null,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "5 台设备",
+        "note": "200GB 永久不清零，不纳入月付直接比价，适合低频与应急备用"
+      }
+    ],
+    "protocols": [
+      "Trojan",
+      "V2Ray"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "3–5 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "YouTube HD",
+      "Bilibili 港澳台",
+      "Netflix / Disney+（公开资料标注，实际稳定性以官方为准）"
+    ],
+    "advantages": [
+      "¥4.9/月 100GB 起步门槛全库最低，极低成本即可完成入门体验",
+      "提供罕见的 ¥29/200GB 不限时永久流量包，非常适合作为主力专线之外的第二应急备份",
+      "支持 Trojan 与 V2Ray 主流协议，配置简单"
+    ],
+    "disadvantages": [
+      "参考资料提示晚高峰带宽有一定限制，节点数量相比纯专线品牌偏精简",
+      "超低价定位不宜作为高强度商业办公唯一依赖，建议搭配专线主力使用",
+      "实际晚高峰速度与高倍率节点明细：尚未独立实测"
+    ],
+    "suitableFor": [
+      "预算极度有限的轻度查资料用户",
+      "需要低成本不限时备用订阅的双订阅策略用户",
+      "首次体验机场不想多花钱的新手"
+    ],
+    "categories": [
+      "budget",
+      "beginner"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 7,
+      "pricingFlexibility": 10,
+      "deviceFriendliness": 8,
+      "regionCoverage": 7
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "晚高峰实际带宽限制与丢包表现：尚未核实",
+      "不限时流量包节点倍率细则：尚未核实"
+    ]
+  },
+  {
+    "id": "wavenet",
+    "name": "浪网（WaveNet）",
+    "slug": "wavenet",
+    "tagline": "自研客户端优化线路 · 月付 ¥30 起 150GB · 支持 5–8 台设备",
+    "description": "主打自研客户端体验与 VLESS / Trojan 先进协议栈的进阶机场，提供 ¥30/月 150GB 与 ¥58/月 360GB 两个主力月付档位，支持 5–8 台设备同时在线。",
+    "officialUrl": "https://varnexa.wavenetaff.com/#/?code=8fwQQBdy",
+    "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=8fwQQBdy",
+    "startingPrice": 30,
+    "startingBillingNote": "¥30/月起（150GB 自研优化版）",
+    "currency": "CNY",
+    "lineType": "自研客户端优化线路",
+    "plans": [
+      {
+        "name": "自研优化版",
+        "price": 30,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 150,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 150,
+        "monthlyEquivalentPrice": 30,
+        "bandwidth": "600 Mbps（资料标注）",
+        "deviceLimit": "5 台设备",
+        "note": "¥30/月起，150GB/月自研客户端优化线路"
+      },
+      {
+        "name": "自研旗舰版",
+        "price": 58,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 360,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 360,
+        "monthlyEquivalentPrice": 58,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "8 台设备",
+        "note": "360GB/月高流量方案，支持 8 台设备"
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "5–8 台设备同时在线",
+    "clientSupport": [
+      "官方自研客户端",
+      "Clash Verge Rev",
+      "Shadowrocket",
       "sing-box"
     ],
     "aiSupport": [
-      "公开资料标注支持 ChatGPT 等常见 AI 服务访问"
+      "ChatGPT Plus",
+      "Claude",
+      "Perplexity（公开资料标注）"
     ],
     "streamingSupport": [
-      "公开资料标注支持 Netflix、Disney+ 等主流流媒体"
+      "Netflix 4K",
+      "Disney+",
+      "YouTube 4K（公开资料标注）"
     ],
     "advantages": [
-      "与奶昔主站同源专线体系，但月付 Gold 档位（约 ¥57/300GB）门槛更亲和",
-      "支持 Shadowsocks-2022 现代加密协议，兼顾性能与主流内核兼容性",
-      "兼顾轻量年付与中大流量月付，档位梯度比单一高价方案更灵活"
+      "支持 5–8 台设备在线，且提供自研客户端配合 VLESS / Trojan 现代协议",
+      "覆盖香港、台湾、日本、新加坡、美国、英国、德国等主流商务与 AI 节点",
+      "进阶旗舰档标称 1000 Mbps 端口与 360GB 流量，面向高频稳定需求"
     ],
     "disadvantages": [
-      "Bronze 轻量档主要为年付模式，单月仅 50GB，不适合大流量视频用户",
-      "设备同时在线限制与特殊节点倍率明细：尚未核实",
-      "非超低价定位，预算在 20 元/月以下的用户需考虑入门品牌"
+      "月付 ¥30 起步门槛相对偏高，入门档每 GB 成本约 ¥0.200",
+      "不提供低价入门尝鲜或按量不限时流量包",
+      "自研客户端实测稳定性与晚高峰带宽：尚未独立实测"
     ],
     "suitableFor": [
-      "想体验高端深港专线但觉得奶昔主站门槛偏高的用户",
-      "月消耗 200–300GB 的 AI 与流媒体用户",
-      "追求稳定性的中高端个人用户"
+      "预算 30–60 元/月、偏爱开箱自研客户端与稳定性的进阶用户",
+      "多设备同时在线的远程办公与 AI 重度用户"
+    ],
+    "categories": [
+      "premium",
+      "stable",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 6,
+      "deviceFriendliness": 9,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "自研客户端更新频率及具体支持系统明细：尚未核实",
+      "本站独立晚高峰测速结果：尚未核实"
+    ]
+  },
+  {
+    "id": "wuyou",
+    "name": "无忧（WorryFree）",
+    "slug": "wuyou",
+    "tagline": "IPLC 专线 · 月付 ¥19 起 100GB · SS / V2Ray 双协议",
+    "description": "定位亲民档 IPLC 专线机场，基础版月付 ¥19 包含 100GB 流量，进阶版 ¥36 提供 260GB 流量，支持 Shadowsocks 与 V2Ray 经典协议，面向注重专线性价比的个人用户。",
+    "officialUrl": "https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J",
+    "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J",
+    "startingPrice": 19,
+    "startingBillingNote": "¥19/月起（100GB IPLC 专线基础版）",
+    "currency": "CNY",
+    "lineType": "IPLC 专线",
+    "plans": [
+      {
+        "name": "无忧基础版",
+        "price": 19,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 100,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 100,
+        "monthlyEquivalentPrice": 19,
+        "bandwidth": "400 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥19/月起，100GB/月 IPLC 专线"
+      },
+      {
+        "name": "无忧进阶版",
+        "price": 36,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 260,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 260,
+        "monthlyEquivalentPrice": 36,
+        "bandwidth": "800 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "260GB/月进阶专线，每 GB 成本降至约 ¥0.138"
+      }
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "V2Ray"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube HD（公开资料标注）"
+    ],
+    "advantages": [
+      "¥19/月即可入手 IPLC 专线定位套餐，月付门槛控制在 20 元以内",
+      "进阶版 ¥36/260GB 性价比提升明显，适合中等流量主力用户",
+      "Shadowsocks / V2Ray 双协议覆盖全平台老旧与最新客户端"
+    ],
+    "disadvantages": [
+      "基础档标称端口 400 Mbps 处于中等水平，重度大文件下载需选进阶版",
+      "协议暂未列示 Hysteria 2 或 VLESS 等新一代抗弱网协议",
+      "实时晚高峰速度与节点倍率：尚未独立实测"
+    ],
+    "suitableFor": [
+      "预算 20 元左右想尝试 IPLC 专线的个人用户",
+      "日常办公、查资料与适度视频用户"
+    ],
+    "categories": [
+      "budget",
+      "stable",
+      "beginner"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 8,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "本站独立晚高峰测速数据：尚未核实",
+      "特定冷门节点倍率与优惠码状态：尚未核实"
+    ]
+  },
+  {
+    "id": "muguang",
+    "name": "暮光网络（Twilight）",
+    "slug": "muguang",
+    "tagline": "专线节点 · 月付 ¥20 起 120GB · VLESS / Shadowsocks",
+    "description": "提供清晰月付阶梯的专线节点机场，基础月付 ¥20 包含 120GB 流量，海量进阶月付 ¥38 包含 300GB 流量，采用 VLESS 与 Shadowsocks 双协议架构。",
+    "officialUrl": "https://varnexa.twilightaff.com/#/?code=8EtJCnBT",
+    "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=8EtJCnBT",
+    "startingPrice": 20,
+    "startingBillingNote": "¥20/月起（120GB 专线基础月付）",
+    "currency": "CNY",
+    "lineType": "专线节点",
+    "plans": [
+      {
+        "name": "专线基础月付",
+        "price": 20,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 120,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 120,
+        "monthlyEquivalentPrice": 20,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥20/月起，120GB/月专线节点"
+      },
+      {
+        "name": "海量进阶月付",
+        "price": 38,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 300,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 300,
+        "monthlyEquivalentPrice": 38,
+        "bandwidth": "800 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "300GB/月大流量支持，每 GB 约 ¥0.127"
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "德国",
+      "英国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Gemini（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube Premium（公开资料标注）"
+    ],
+    "advantages": [
+      "进阶档 ¥38/300GB 单价约 ¥0.127/GB，在 20–40 元专线区间较为均衡",
+      "支持 VLESS 与 Shadowsocks 双协议，兼顾现代抗干扰能力与通用兼容性",
+      "官方直售定价透明，无需研究复杂折扣套路"
+    ],
+    "disadvantages": [
+      "参考资料提示暂无免费试用通道，设备限制在 4–6 台",
+      "未列示按量不限时流量包，轻度低频用户易产生月度流量结余浪费",
+      "晚高峰实测延迟与丢包率：尚未独立实测"
+    ],
+    "suitableFor": [
+      "每月消耗 100–300GB 的常规主力用户",
+      "偏好 VLESS 现代协议的 AI 与流媒体用户"
+    ],
+    "categories": [
+      "stable",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 8,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "本站独立晚高峰测速与在线率：尚未核实",
+      "季付/年付政策及单节点倍率：尚未核实"
+    ]
+  },
+  {
+    "id": "lingmao",
+    "name": "灵猫（Civet）",
+    "slug": "lingmao",
+    "tagline": "IPLC 专线 · 月付 ¥25 起 150GB · 全节点 AI 与流媒体定位",
+    "description": "定位中端真实 IPLC 专线的机场服务，提供 ¥25/月 150GB 专线版与 ¥48/月 350GB 旗舰大流量版，采用 V2Ray 与 Shadowsocks 协议，侧重晚高峰稳定与原生解锁体验。",
+    "officialUrl": "https://vip02.civetaff.com/#/?code=SXY8qyrG",
+    "affiliateUrl": "https://vip02.civetaff.com/#/?code=SXY8qyrG",
+    "startingPrice": 25,
+    "startingBillingNote": "¥25/月起（150GB IPLC 专线版）",
+    "currency": "CNY",
+    "lineType": "IPLC 专线",
+    "plans": [
+      {
+        "name": "IPLC 专线版",
+        "price": 25,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 150,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 150,
+        "monthlyEquivalentPrice": 25,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥25/月起，150GB/月 IPLC 专线"
+      },
+      {
+        "name": "旗舰大流量版",
+        "price": 48,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 350,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 350,
+        "monthlyEquivalentPrice": 48,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "350GB/月千兆档位，面向流媒体与 AI 高频用户"
+      }
+    ],
+    "protocols": [
+      "V2Ray",
+      "Shadowsocks"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Gemini（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube 4K（公开资料标注）"
+    ],
+    "advantages": [
+      "真实 IPLC 专线定位明确，旗舰档标称 1000 Mbps 端口与 350GB 大流量",
+      "覆盖港、台、日、新、美、英、德等核心区域，兼顾 AI 与流媒体场景",
+      "采用成熟稳定的 V2Ray / Shadowsocks 协议，主流客户端零学习成本"
+    ],
+    "disadvantages": [
+      "起步月付 ¥25 属于常规专线门槛，不适合追求 10 元以内超低价的用户",
+      "未列示按量不限时流量包",
+      "实际原生 IP 解锁比例与晚高峰带宽：尚未独立实测"
+    ],
+    "suitableFor": [
+      "看重 IPLC 专线质量的办公与开发用户",
+      "高频使用 Claude / ChatGPT 与 4K 流媒体的用户"
     ],
     "categories": [
       "premium",
@@ -582,14 +978,546 @@ window.AIRPORTS_DATA = [
       "regionCoverage": 8
     },
     "sources": [
-      "AmyTelecom 公开资料与 2026 年行业整理记录"
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
     "unverifiedNotes": [
-      "各档位精确在线设备限制：尚未核实",
-      "当前实时汇率/定价变动与折扣活动：尚未核实",
-      "本站独立测速数据：尚未核实"
+      "本站独立测速与流媒体解锁实测：尚未核实",
+      "是否存在高倍率专线节点：尚未核实"
+    ]
+  },
+  {
+    "id": "firefly",
+    "name": "萤火虫（Firefly）",
+    "slug": "firefly",
+    "tagline": "月付 ¥16 起 160GB（年付折算约 ¥8/月起）· VLESS / Trojan",
+    "description": "主打轻量低预算与现代协议（VLESS / Trojan）的优质线路机场，标准月付 ¥16 提供 160GB 流量，另提供年付折算约 ¥8/月起（60GB/月）的轻量特惠方案。",
+    "officialUrl": "https://vip02.fireflyaff.com/#/?code=uTKLkAyC",
+    "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=uTKLkAyC",
+    "startingPrice": 16,
+    "startingBillingNote": "标准月付 ¥16/月（160GB）；特惠年付折算约 ¥8/月起（60GB/月）",
+    "currency": "CNY",
+    "lineType": "优质优化线路",
+    "plans": [
+      {
+        "name": "标准月付版",
+        "price": 16,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 160,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 160,
+        "monthlyEquivalentPrice": 16,
+        "bandwidth": "600 Mbps（资料标注）",
+        "deviceLimit": "5 台设备",
+        "note": "¥16/月 160GB，每 GB ¥0.100，支持 VLESS / Trojan"
+      },
+      {
+        "name": "特惠年付折算档",
+        "price": 96,
+        "currency": "CNY",
+        "billingCycle": "annual",
+        "billingLabel": "年付折算（参考约¥8/月）",
+        "trafficGB": 720,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 60,
+        "monthlyEquivalentPrice": 8,
+        "bandwidth": "300 Mbps（资料标注）",
+        "deviceLimit": "3 台设备",
+        "note": "参考资料仅标注折算约 ¥8/月（60GB/月），一次性年付总价以官网实时结算页为准"
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "3–5 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "YouTube Premium（公开资料标注）"
+    ],
+    "advantages": [
+      "标准月付 ¥16/160GB 单价清晰（¥0.100/GB），且支持 5 台设备同时在线",
+      "全面采用 VLESS 与 Trojan 现代加密协议，伪装特征成熟",
+      "提供轻量 60GB/月档位，契合轻度浏览与查资料需求"
+    ],
+    "disadvantages": [
+      "轻量特惠档仅 60GB/月且限 3 台设备，不适合高码率 4K 重度追剧",
+      "非纯 IPLC/IEPL 高端专线架构，极高峰波动需自行短期验证",
+      "特惠年付精确一次性总额及实测速率：尚未核实"
+    ],
+    "suitableFor": [
+      "预算 15 元左右的轻中度月付用户",
+      "偏好 VLESS / Trojan 协议的新手与学生群体"
+    ],
+    "categories": [
+      "budget",
+      "beginner"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 7,
+      "pricingFlexibility": 8,
+      "deviceFriendliness": 8,
+      "regionCoverage": 7
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "年付一次性实付总价：尚未核实（按折算 ¥8/月 × 12 估算）",
+      "本站独立晚高峰测速与丢包率：尚未核实"
+    ]
+  },
+  {
+    "id": "kuajie",
+    "name": "跨界（Kuajie）",
+    "slug": "kuajie",
+    "tagline": "全专线架构 · 月付 ¥20 起 120GB · SS / Trojan 轻量低耗",
+    "description": "采用全专线架构与 Shadowsocks / Trojan 轻量协议的机场服务，主打设备低功耗连接与稳定传输，提供 ¥20/月 120GB 基础版及 ¥42/月 320GB 旗舰版。",
+    "officialUrl": "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+    "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+    "startingPrice": 20,
+    "startingBillingNote": "¥20/月起（120GB 全专线基础版）",
+    "currency": "CNY",
+    "lineType": "全专线架构",
+    "plans": [
+      {
+        "name": "全专线基础版",
+        "price": 20,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 120,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 120,
+        "monthlyEquivalentPrice": 20,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥20/月起，120GB/月全专线架构"
+      },
+      {
+        "name": "全专线旗舰版",
+        "price": 42,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 320,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 320,
+        "monthlyEquivalentPrice": 42,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "320GB/月全专线千兆档，每 GB 约 ¥0.131"
+      }
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "Surge",
+      "路由器软路由"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Perplexity（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube 4K（公开资料标注）"
+    ],
+    "advantages": [
+      "全专线架构起步 ¥20/月，门槛适中；旗舰档 ¥42/320GB 单价表现均衡",
+      "Shadowsocks + Trojan 协议组合开销低，手机续航和软路由兼容性好",
+      "覆盖常规热门东亚与欧美节点，适合多场景日常主力"
+    ],
+    "disadvantages": [
+      "参考资料提示月付套餐偶有售罄需等待补货",
+      "无按量不限时套餐，不适合极低频备用场景",
+      "实际晚高峰速度与补货周期：尚未独立实测"
+    ],
+    "suitableFor": [
+      "注重手机低功耗或软路由部署的专线用户",
+      "月消耗 120–320GB 的办公、AI 与流媒体用户"
+    ],
+    "categories": [
+      "stable",
+      "premium",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 7,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "当前月付库存状态与补货频率：尚未核实",
+      "本站独立晚高峰测速结果：尚未核实"
+    ]
+  },
+  {
+    "id": "laddercloud",
+    "name": "梯子云（LadderCloud）",
+    "slug": "laddercloud",
+    "tagline": "优化中转/专线 · 月付 ¥25 起 125GB · 最高 350–500GB 弹性档",
+    "description": "采用优化中转与专线结合架构的综合机场，支持 Shadowsocks、Trojan 与 V2Ray 三大通用协议，基础档 ¥25/月 125GB，海量专线版 ¥48/月提供 350GB（公开备注提及弹性可达 500GB）。",
+    "officialUrl": "https://varnexa.ladderaff.com/#/?code=eC6eLAbq",
+    "affiliateUrl": "https://varnexa.ladderaff.com/#/?code=eC6eLAbq",
+    "startingPrice": 25,
+    "startingBillingNote": "¥25/月起（125GB 中转基础版）",
+    "currency": "CNY",
+    "lineType": "优化中转 / 专线混合",
+    "plans": [
+      {
+        "name": "中转基础版",
+        "price": 25,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 125,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 125,
+        "monthlyEquivalentPrice": 25,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥25/月起，125GB 高速中转"
+      },
+      {
+        "name": "海量专线版",
+        "price": 48,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 350,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 350,
+        "monthlyEquivalentPrice": 48,
+        "bandwidth": "1000 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "表格标称 350GB/月（参考备注提及最高弹性档可达 500GB，单价按稳妥 350GB 核算）"
+      }
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "Trojan",
+      "V2Ray"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG",
+      "Loon"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude",
+      "Gemini（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube Premium（公开资料标注）"
+    ],
+    "advantages": [
+      "SS / Trojan / V2Ray 三协议齐全，全平台客户端兼容度高",
+      "进阶海量专线版提供 350GB（弹性可达 500GB）大流量与 6 台设备支持",
+      "地区覆盖东亚及欧美主流节点，满足日常 AI 与多区内容需求"
+    ],
+    "disadvantages": [
+      "基础档 ¥25/125GB（¥0.200/GB）起步单价略高于同档纯月付竞争者",
+      "350GB 与 500GB 弹性方案的触发条件未在公开表格详细披露",
+      "实际晚高峰速度与节点倍率：尚未独立实测"
+    ],
+    "suitableFor": [
+      "偏好三协议全兼容的中大流量用户",
+      "需要 350GB+ 月流量看流媒体与办公的用户"
+    ],
+    "categories": [
+      "stable",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 7,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "500GB 弹性流量具体档位与条件：尚未核实",
+      "本站独立晚高峰测速数据：尚未核实"
+    ]
+  },
+  {
+    "id": "lingdong",
+    "name": "灵动云（Lingdong）",
+    "slug": "lingdong",
+    "tagline": "优化节点 · 月付 ¥20 起 100GB · Trojan / Shadowsocks",
+    "description": "主打均衡配置与 Trojan 安全防封协议的稳定型中档机场，基础版 ¥20/月 100GB，畅享月付版 ¥36/月 260GB，支持 4–6 台设备与主流地区覆盖。",
+    "officialUrl": "https://varnexa.lingdongaff.com/#/?code=kd4yTgUr",
+    "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=kd4yTgUr",
+    "startingPrice": 20,
+    "startingBillingNote": "¥20/月起（100GB 均衡基础版）",
+    "currency": "CNY",
+    "lineType": "优化节点线路",
+    "plans": [
+      {
+        "name": "均衡基础版",
+        "price": 20,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 100,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 100,
+        "monthlyEquivalentPrice": 20,
+        "bandwidth": "400 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥20/月起，100GB/月均衡配置"
+      },
+      {
+        "name": "畅享月付版",
+        "price": 36,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 260,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 260,
+        "monthlyEquivalentPrice": 36,
+        "bandwidth": "800 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "260GB/月，Trojan 安全协议稳定防封"
+      }
+    ],
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "Surge"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "YouTube 4K",
+      "Disney+（公开资料标注）"
+    ],
+    "advantages": [
+      "Trojan + Shadowsocks 组合成熟稳定，客户端适配无障碍",
+      "畅享月付版 ¥36/260GB 较基础档单价下降明显（约 ¥0.138/GB）",
+      "定价档位清晰，覆盖 4–6 台常规多端设备"
+    ],
+    "disadvantages": [
+      "参考资料提示促销折扣活动相对较少，基础档 ¥20/100GB 单价偏常规",
+      "未标注纯 IPLC/IEPL 内网专线标识，亦无按量不限时包",
+      "晚高峰实测速度与节点倍率：尚未独立实测"
+    ],
+    "suitableFor": [
+      "偏好 Trojan 协议与简洁档位的日常中度用户",
+      "预算 20–36 元/月的个人办公与追剧用户"
+    ],
+    "categories": [
+      "beginner",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 7,
+      "pricingFlexibility": 7,
+      "deviceFriendliness": 8,
+      "regionCoverage": 7
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "本站独立晚高峰测速与丢包率：尚未核实",
+      "各节点具体倍率与季年付方案：尚未核实"
+    ]
+  },
+  {
+    "id": "quanqiuyun",
+    "name": "全球云（GlobalCloud）",
+    "slug": "quanqiuyun",
+    "tagline": "经典中转优化 · 月付 ¥20 起 120GB · VLESS / Trojan 双协议",
+    "description": "采用经典中转优化线路与 VLESS / Trojan 双协议的均衡型机场，提供 ¥20/月 120GB 经典版与 ¥38/月 300GB 海量版，支持 4–6 台设备同时在线。",
+    "officialUrl": "https://sswdh.gcvipaff.com/#/?code=8N1mSmYo",
+    "affiliateUrl": "https://sswdh.gcvipaff.com/#/?code=8N1mSmYo",
+    "startingPrice": 20,
+    "startingBillingNote": "¥20/月起（120GB 中转经典版）",
+    "currency": "CNY",
+    "lineType": "中转优化线路",
+    "plans": [
+      {
+        "name": "中转经典版",
+        "price": 20,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 120,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 120,
+        "monthlyEquivalentPrice": 20,
+        "bandwidth": "500 Mbps（资料标注）",
+        "deviceLimit": "4 台设备",
+        "note": "¥20/月起，120GB/月经典中转优化"
+      },
+      {
+        "name": "中转海量版",
+        "price": 38,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "billingLabel": "月付",
+        "trafficGB": 300,
+        "multiplier": 1,
+        "monthlyEquivalentGB": 300,
+        "monthlyEquivalentPrice": 38,
+        "bandwidth": "800 Mbps（资料标注）",
+        "deviceLimit": "6 台设备",
+        "note": "300GB/月，VLESS / Trojan 双协议"
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "deviceLimit": "4–6 台设备同时在线",
+    "clientSupport": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "sing-box",
+      "v2rayNG"
+    ],
+    "aiSupport": [
+      "ChatGPT",
+      "Claude（公开资料标注）"
+    ],
+    "streamingSupport": [
+      "Netflix",
+      "Disney+",
+      "YouTube 4K（公开资料标注）"
+    ],
+    "advantages": [
+      "中转海量版 ¥38/300GB 单价约 ¥0.127/GB，兼顾大流量与合理月费",
+      "采用 VLESS / Trojan 双现代协议，适配主流新内核客户端",
+      "支持 4–6 台设备及主流东亚/欧美节点"
+    ],
+    "disadvantages": [
+      "参考资料提示相比全内网 IPLC/IEPL 专线，中转路由延迟通常高约 20ms 左右",
+      "未列示按量不限时流量包",
+      "晚高峰实测速率与实时优惠码状态：尚未独立实测"
+    ],
+    "suitableFor": [
+      "看重 VLESS/Trojan 现代协议与 300GB 大流量的中度用户",
+      "对极限游戏低延迟无严苛要求的办公与流媒体用户"
+    ],
+    "categories": [
+      "beginner",
+      "ai",
+      "streaming"
+    ],
+    "transparentMetrics": {
+      "architectureClarity": 8,
+      "pricingFlexibility": 8,
+      "deviceFriendliness": 8,
+      "regionCoverage": 8
+    },
+    "sources": [
+      "提取自 jiediantuijian.shop 公开套餐与线路整理资料（2026-12-03 核对）"
+    ],
+    "lastVerified": "2026-12-03",
+    "testStatus": "official-data",
+    "unverifiedNotes": [
+      "本站独立晚高峰测速与延迟测试：尚未核实",
+      "单节点倍率与最新优惠活动：尚未核实"
     ]
   }
 ];
@@ -611,14 +1539,14 @@ window.SITE_SEARCH_INDEX = [
   {
     "path": "recommend/budget/index.html",
     "title": "2026 性价比机场与低预算套餐推荐",
-    "desc": "聚焦 15–30 元月付及不限时按量付费的高性价比机场，公开折算每 GB 单价，避开低价年付跑路陷阱。",
+    "desc": "聚焦 4.9–20 元月付及不限时流量包的高性价比机场，公开折算每 GB 单价，避开盲目高价或低质陷阱。",
     "category": "机场推荐专题",
     "tags": "低预算与性价比 机场推荐 vpn节点 梯子推荐"
   },
   {
     "path": "recommend/premium/index.html",
     "title": "2026 高端专线机场推荐（IPLC / IEPL）",
-    "desc": "整理 WgetCloud、Nexitally 奶昔、AmyTelecom、TAG VPN 等主打 IPLC/IEPL 内网专线的高端机场资料与套餐对比。",
+    "desc": "整理隐形人、闪跃 FlashLeap、浪网 WaveNet、灵猫、跨界等主打 IPLC/IEPL 专线与进阶优化线路的高端机场资料与套餐对比。",
     "category": "机场推荐专题",
     "tags": "高端专线 机场推荐 vpn节点 梯子推荐"
   },
@@ -660,7 +1588,7 @@ window.SITE_SEARCH_INDEX = [
   {
     "path": "ranking/overall/index.html",
     "title": "2026 机场综合排行榜",
-    "desc": "2026 中文机场综合排行榜，公开 4 项可核验评价维度，涵盖飞鸟、WgetCloud、AmyTelecom、TAG VPN、奶昔与魔戒机场对比。",
+    "desc": "2026 中文机场综合排行榜，公开 4 项可核验评价维度，涵盖微风网络、隐形人、闪跃、飞猫云、浪网、无忧等 14 家品牌对比。",
     "category": "排行榜",
     "tags": "综合排行榜 机场排名 机场推荐"
   },
@@ -687,52 +1615,108 @@ window.SITE_SEARCH_INDEX = [
   },
   {
     "path": "airport/index.html",
-    "title": "中文机场品牌资料库：公开套餐、协议与地区结构化档案",
-    "desc": "AI机场志统一结构化机场数据库，收录飞鸟、魔戒、TAG VPN、WgetCloud、奶昔与 AmyTelecom 的公开套餐、协议与核验状态。",
+    "title": "中文机场品牌资料库：14 家品牌公开套餐与协议结构化档案",
+    "desc": "AI机场志统一结构化机场数据库，收录微风网络、隐形人、闪跃、飞猫云、飞V、浪网、无忧、暮光网络、灵猫、萤火虫、跨界、梯子云、灵动云与全球云共 14 家公开档案。",
     "category": "品牌资料库",
-    "tags": "机场资料库 飞鸟 魔戒 TAG WgetCloud 奶昔 AmyTelecom"
+    "tags": "机场资料库 微风网络 隐形人 闪跃 飞猫云 飞V 浪网 无忧 暮光网络 灵猫 萤火虫 跨界 梯子云 灵动云 全球云"
   },
   {
-    "path": "airport/flyingbird/index.html",
-    "title": "飞鸟机场（FlyingBird） 资料档案",
-    "desc": "飞鸟机场（FlyingBird）结构化资料档案，包含公开起步价（约 ¥15/月（青铜月付档））、IPLC 内网专线、支持协议（Shadowsocks）及未核实项清单。",
+    "path": "airport/breezenet/index.html",
+    "title": "微风网络（Breezenet） 资料档案",
+    "desc": "微风网络（Breezenet）结构化资料档案，包含公开起步价（¥8/月起（200GB 月付入门版））、IEPL / IPLC 专线、支持协议（VLESS/Shadowsocks/Trojan）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "飞鸟机场（FlyingBird） flyingbird Shadowsocks IPLC 内网专线"
+    "tags": "微风网络（Breezenet） breezenet VLESS Shadowsocks Trojan IEPL / IPLC 专线"
   },
   {
-    "path": "airport/mojie/index.html",
-    "title": "魔戒机场（Mojie） 资料档案",
-    "desc": "魔戒机场（Mojie）结构化资料档案，包含公开起步价（约 ¥19.9 / 130GB（不限时按量包，用完为止））、中转与多协议优化混合线路（不同节点规格有差异）、支持协议（VMess/Trojan/Hysteria 2）及未核实项清单。",
+    "path": "airport/yinxingren/index.html",
+    "title": "隐形人（Invisible） 资料档案",
+    "desc": "隐形人（Invisible）结构化资料档案，包含公开起步价（¥24/月起（144GB IEPL 纯专线入门版））、IEPL 纯专线、支持协议（Shadowsocks/Trojan/Hysteria 2）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "魔戒机场（Mojie） mojie VMess Trojan Hysteria 2 中转与多协议优化混合线路（不同节点规格有差异）"
+    "tags": "隐形人（Invisible） yinxingren Shadowsocks Trojan Hysteria 2 IEPL 纯专线"
   },
   {
-    "path": "airport/tagvpn/index.html",
-    "title": "TAG VPN（TAG 机场） 资料档案",
-    "desc": "TAG VPN（TAG 机场）结构化资料档案，包含公开起步价（约 ¥160–¥185/季起（参考按季折合约 ¥55/月，具体以官网档位为准））、IEPL / AIA 专线架构、支持协议（Shadowsocks）及未核实项清单。",
+    "path": "airport/flashleap/index.html",
+    "title": "闪跃（FlashLeap） 资料档案",
+    "desc": "闪跃（FlashLeap）结构化资料档案，包含公开起步价（¥24/月起（150GB IPLC 纯专线入门版））、IPLC 纯专线、支持协议（Shadowsocks/Trojan/V2Ray）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "TAG VPN（TAG 机场） tagvpn Shadowsocks IEPL / AIA 专线架构"
+    "tags": "闪跃（FlashLeap） flashleap Shadowsocks Trojan V2Ray IPLC 纯专线"
   },
   {
-    "path": "airport/wgetcloud/index.html",
-    "title": "WgetCloud（原 GaCloud） 资料档案",
-    "desc": "WgetCloud（原 GaCloud）结构化资料档案，包含公开起步价（基础专线约 ¥79/月（160GB），另提供季付/年付档位）、多线 BGP 入口 + IPLC/IEPL 内网专线、支持协议（Trojan）及未核实项清单。",
+    "path": "airport/feimaoyun/index.html",
+    "title": "飞猫云（FlyCat） 资料档案",
+    "desc": "飞猫云（FlyCat）结构化资料档案，包含公开起步价（畅享月付 ¥16/月（350GB）；特惠年付折算约 ¥7/月起（150GB/月））、IEPL / IPLC + 优质中转双线冗余、支持协议（Shadowsocks/V2Ray/Trojan）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "WgetCloud（原 GaCloud） wgetcloud Trojan 多线 BGP 入口 + IPLC/IEPL 内网专线"
+    "tags": "飞猫云（FlyCat） feimaoyun Shadowsocks V2Ray Trojan IEPL / IPLC + 优质中转双线冗余"
   },
   {
-    "path": "airport/nexitally/index.html",
-    "title": "奶昔机场（Nexitally） 资料档案",
-    "desc": "奶昔机场（Nexitally）结构化资料档案，包含公开起步价（Smart Access 约 ¥123 / 31天（500GB，限 2 台设备））、高端内网专线架构、支持协议（Shadowsocks/Trojan/AnyTLS）及未核实项清单。",
+    "path": "airport/feiv/index.html",
+    "title": "飞V（FlyV） 资料档案",
+    "desc": "飞V（FlyV）结构化资料档案，包含公开起步价（¥4.9/月起（100GB 月付）；另提供 ¥29/200GB 不限时流量包）、优化线路、支持协议（Trojan/V2Ray）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "奶昔机场（Nexitally） nexitally Shadowsocks Trojan AnyTLS 高端内网专线架构"
+    "tags": "飞V（FlyV） feiv Trojan V2Ray 优化线路"
   },
   {
-    "path": "airport/amytelecom/index.html",
-    "title": "AmyTelecom（Amy 机场） 资料档案",
-    "desc": "AmyTelecom（Amy 机场）结构化资料档案，包含公开起步价（Gold 月付约 ¥57/月（300GB）；Bronze 轻量年付约 ¥273/年（50GB/月））、深港 IPLC 专线架构、支持协议（Shadowsocks/Shadowsocks-2022）及未核实项清单。",
+    "path": "airport/wavenet/index.html",
+    "title": "浪网（WaveNet） 资料档案",
+    "desc": "浪网（WaveNet）结构化资料档案，包含公开起步价（¥30/月起（150GB 自研优化版））、自研客户端优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
     "category": "品牌资料库",
-    "tags": "AmyTelecom（Amy 机场） amytelecom Shadowsocks Shadowsocks-2022 深港 IPLC 专线架构"
+    "tags": "浪网（WaveNet） wavenet VLESS Trojan 自研客户端优化线路"
+  },
+  {
+    "path": "airport/wuyou/index.html",
+    "title": "无忧（WorryFree） 资料档案",
+    "desc": "无忧（WorryFree）结构化资料档案，包含公开起步价（¥19/月起（100GB IPLC 专线基础版））、IPLC 专线、支持协议（Shadowsocks/V2Ray）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "无忧（WorryFree） wuyou Shadowsocks V2Ray IPLC 专线"
+  },
+  {
+    "path": "airport/muguang/index.html",
+    "title": "暮光网络（Twilight） 资料档案",
+    "desc": "暮光网络（Twilight）结构化资料档案，包含公开起步价（¥20/月起（120GB 专线基础月付））、专线节点、支持协议（VLESS/Shadowsocks）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "暮光网络（Twilight） muguang VLESS Shadowsocks 专线节点"
+  },
+  {
+    "path": "airport/lingmao/index.html",
+    "title": "灵猫（Civet） 资料档案",
+    "desc": "灵猫（Civet）结构化资料档案，包含公开起步价（¥25/月起（150GB IPLC 专线版））、IPLC 专线、支持协议（V2Ray/Shadowsocks）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "灵猫（Civet） lingmao V2Ray Shadowsocks IPLC 专线"
+  },
+  {
+    "path": "airport/firefly/index.html",
+    "title": "萤火虫（Firefly） 资料档案",
+    "desc": "萤火虫（Firefly）结构化资料档案，包含公开起步价（标准月付 ¥16/月（160GB）；特惠年付折算约 ¥8/月起（60GB/月））、优质优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "萤火虫（Firefly） firefly VLESS Trojan 优质优化线路"
+  },
+  {
+    "path": "airport/kuajie/index.html",
+    "title": "跨界（Kuajie） 资料档案",
+    "desc": "跨界（Kuajie）结构化资料档案，包含公开起步价（¥20/月起（120GB 全专线基础版））、全专线架构、支持协议（Shadowsocks/Trojan）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "跨界（Kuajie） kuajie Shadowsocks Trojan 全专线架构"
+  },
+  {
+    "path": "airport/laddercloud/index.html",
+    "title": "梯子云（LadderCloud） 资料档案",
+    "desc": "梯子云（LadderCloud）结构化资料档案，包含公开起步价（¥25/月起（125GB 中转基础版））、优化中转 / 专线混合、支持协议（Shadowsocks/Trojan/V2Ray）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "梯子云（LadderCloud） laddercloud Shadowsocks Trojan V2Ray 优化中转 / 专线混合"
+  },
+  {
+    "path": "airport/lingdong/index.html",
+    "title": "灵动云（Lingdong） 资料档案",
+    "desc": "灵动云（Lingdong）结构化资料档案，包含公开起步价（¥20/月起（100GB 均衡基础版））、优化节点线路、支持协议（Trojan/Shadowsocks）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "灵动云（Lingdong） lingdong Trojan Shadowsocks 优化节点线路"
+  },
+  {
+    "path": "airport/quanqiuyun/index.html",
+    "title": "全球云（GlobalCloud） 资料档案",
+    "desc": "全球云（GlobalCloud）结构化资料档案，包含公开起步价（¥20/月起（120GB 中转经典版））、中转优化线路、支持协议（VLESS/Trojan）及未核实项清单。",
+    "category": "品牌资料库",
+    "tags": "全球云（GlobalCloud） quanqiuyun VLESS Trojan 中转优化线路"
   },
   {
     "path": "review/index.html",
@@ -742,46 +1726,102 @@ window.SITE_SEARCH_INDEX = [
     "tags": "机场评测 独立评测 优缺点 避坑"
   },
   {
-    "path": "review/flyingbird/index.html",
-    "title": "飞鸟机场（FlyingBird） 深度评测",
-    "desc": "2026 飞鸟机场（FlyingBird）独立客观评测：拆解约 ¥15/月（青铜月付档）真实每 GB 成本、IPLC 内网专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/breezenet/index.html",
+    "title": "微风网络（Breezenet） 深度评测",
+    "desc": "2026 微风网络（Breezenet）独立客观评测：拆解¥8/月起（200GB 月付入门版）真实每 GB 成本、IEPL / IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "飞鸟机场（FlyingBird） 评测 优缺点 套餐 Shadowsocks"
+    "tags": "微风网络（Breezenet） 评测 优缺点 套餐 VLESS Shadowsocks Trojan"
   },
   {
-    "path": "review/mojie/index.html",
-    "title": "魔戒机场（Mojie） 深度评测",
-    "desc": "2026 魔戒机场（Mojie）独立客观评测：拆解约 ¥19.9 / 130GB（不限时按量包，用完为止）真实每 GB 成本、中转与多协议优化混合线路（不同节点规格有差异）架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/yinxingren/index.html",
+    "title": "隐形人（Invisible） 深度评测",
+    "desc": "2026 隐形人（Invisible）独立客观评测：拆解¥24/月起（144GB IEPL 纯专线入门版）真实每 GB 成本、IEPL 纯专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "魔戒机场（Mojie） 评测 优缺点 套餐 VMess Trojan Hysteria 2"
+    "tags": "隐形人（Invisible） 评测 优缺点 套餐 Shadowsocks Trojan Hysteria 2"
   },
   {
-    "path": "review/tagvpn/index.html",
-    "title": "TAG VPN（TAG 机场） 深度评测",
-    "desc": "2026 TAG VPN（TAG 机场）独立客观评测：拆解约 ¥160–¥185/季起（参考按季折合约 ¥55/月，具体以官网档位为准）真实每 GB 成本、IEPL / AIA 专线架构架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/flashleap/index.html",
+    "title": "闪跃（FlashLeap） 深度评测",
+    "desc": "2026 闪跃（FlashLeap）独立客观评测：拆解¥24/月起（150GB IPLC 纯专线入门版）真实每 GB 成本、IPLC 纯专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "TAG VPN（TAG 机场） 评测 优缺点 套餐 Shadowsocks"
+    "tags": "闪跃（FlashLeap） 评测 优缺点 套餐 Shadowsocks Trojan V2Ray"
   },
   {
-    "path": "review/wgetcloud/index.html",
-    "title": "WgetCloud（原 GaCloud） 深度评测",
-    "desc": "2026 WgetCloud（原 GaCloud）独立客观评测：拆解基础专线约 ¥79/月（160GB），另提供季付/年付档位真实每 GB 成本、多线 BGP 入口 + IPLC/IEPL 内网专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/feimaoyun/index.html",
+    "title": "飞猫云（FlyCat） 深度评测",
+    "desc": "2026 飞猫云（FlyCat）独立客观评测：拆解畅享月付 ¥16/月（350GB）；特惠年付折算约 ¥7/月起（150GB/月）真实每 GB 成本、IEPL / IPLC + 优质中转双线冗余架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "WgetCloud（原 GaCloud） 评测 优缺点 套餐 Trojan"
+    "tags": "飞猫云（FlyCat） 评测 优缺点 套餐 Shadowsocks V2Ray Trojan"
   },
   {
-    "path": "review/nexitally/index.html",
-    "title": "奶昔机场（Nexitally） 深度评测",
-    "desc": "2026 奶昔机场（Nexitally）独立客观评测：拆解Smart Access 约 ¥123 / 31天（500GB，限 2 台设备）真实每 GB 成本、高端内网专线架构架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/feiv/index.html",
+    "title": "飞V（FlyV） 深度评测",
+    "desc": "2026 飞V（FlyV）独立客观评测：拆解¥4.9/月起（100GB 月付）；另提供 ¥29/200GB 不限时流量包真实每 GB 成本、优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "奶昔机场（Nexitally） 评测 优缺点 套餐 Shadowsocks Trojan AnyTLS"
+    "tags": "飞V（FlyV） 评测 优缺点 套餐 Trojan V2Ray"
   },
   {
-    "path": "review/amytelecom/index.html",
-    "title": "AmyTelecom（Amy 机场） 深度评测",
-    "desc": "2026 AmyTelecom（Amy 机场）独立客观评测：拆解Gold 月付约 ¥57/月（300GB）；Bronze 轻量年付约 ¥273/年（50GB/月）真实每 GB 成本、深港 IPLC 专线架构架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "path": "review/wavenet/index.html",
+    "title": "浪网（WaveNet） 深度评测",
+    "desc": "2026 浪网（WaveNet）独立客观评测：拆解¥30/月起（150GB 自研优化版）真实每 GB 成本、自研客户端优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
     "category": "独立评测",
-    "tags": "AmyTelecom（Amy 机场） 评测 优缺点 套餐 Shadowsocks Shadowsocks-2022"
+    "tags": "浪网（WaveNet） 评测 优缺点 套餐 VLESS Trojan"
+  },
+  {
+    "path": "review/wuyou/index.html",
+    "title": "无忧（WorryFree） 深度评测",
+    "desc": "2026 无忧（WorryFree）独立客观评测：拆解¥19/月起（100GB IPLC 专线基础版）真实每 GB 成本、IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "无忧（WorryFree） 评测 优缺点 套餐 Shadowsocks V2Ray"
+  },
+  {
+    "path": "review/muguang/index.html",
+    "title": "暮光网络（Twilight） 深度评测",
+    "desc": "2026 暮光网络（Twilight）独立客观评测：拆解¥20/月起（120GB 专线基础月付）真实每 GB 成本、专线节点架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "暮光网络（Twilight） 评测 优缺点 套餐 VLESS Shadowsocks"
+  },
+  {
+    "path": "review/lingmao/index.html",
+    "title": "灵猫（Civet） 深度评测",
+    "desc": "2026 灵猫（Civet）独立客观评测：拆解¥25/月起（150GB IPLC 专线版）真实每 GB 成本、IPLC 专线架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "灵猫（Civet） 评测 优缺点 套餐 V2Ray Shadowsocks"
+  },
+  {
+    "path": "review/firefly/index.html",
+    "title": "萤火虫（Firefly） 深度评测",
+    "desc": "2026 萤火虫（Firefly）独立客观评测：拆解标准月付 ¥16/月（160GB）；特惠年付折算约 ¥8/月起（60GB/月）真实每 GB 成本、优质优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "萤火虫（Firefly） 评测 优缺点 套餐 VLESS Trojan"
+  },
+  {
+    "path": "review/kuajie/index.html",
+    "title": "跨界（Kuajie） 深度评测",
+    "desc": "2026 跨界（Kuajie）独立客观评测：拆解¥20/月起（120GB 全专线基础版）真实每 GB 成本、全专线架构架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "跨界（Kuajie） 评测 优缺点 套餐 Shadowsocks Trojan"
+  },
+  {
+    "path": "review/laddercloud/index.html",
+    "title": "梯子云（LadderCloud） 深度评测",
+    "desc": "2026 梯子云（LadderCloud）独立客观评测：拆解¥25/月起（125GB 中转基础版）真实每 GB 成本、优化中转 / 专线混合架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "梯子云（LadderCloud） 评测 优缺点 套餐 Shadowsocks Trojan V2Ray"
+  },
+  {
+    "path": "review/lingdong/index.html",
+    "title": "灵动云（Lingdong） 深度评测",
+    "desc": "2026 灵动云（Lingdong）独立客观评测：拆解¥20/月起（100GB 均衡基础版）真实每 GB 成本、优化节点线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "灵动云（Lingdong） 评测 优缺点 套餐 Trojan Shadowsocks"
+  },
+  {
+    "path": "review/quanqiuyun/index.html",
+    "title": "全球云（GlobalCloud） 深度评测",
+    "desc": "2026 全球云（GlobalCloud）独立客观评测：拆解¥20/月起（120GB 中转经典版）真实每 GB 成本、中转优化线路架构、协议与客户端支持、优缺点及购买前必查注意事项。",
+    "category": "独立评测",
+    "tags": "全球云（GlobalCloud） 评测 优缺点 套餐 VLESS Trojan"
   },
   {
     "path": "compare/index.html",

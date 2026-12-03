@@ -67,9 +67,9 @@
         <article class="prose">
           
           <h2 id="ss">一、Shadowsocks 与 Shadowsocks-2022</h2>
-          <p>最经典且轻量化的代理协议之一，加解密开销小、几乎所有软路由与手机客户端都原生支持。新版 <strong>SS-2022</strong> 修复了早期加密细节上的弱点，广泛部署在专线机场后端（如飞鸟、TAG、AmyTelecom 等）。</p>
-          <h2 id="trojan">二、Trojan 与 AnyTLS</h2>
-          <p>Trojan 将代理流量封装在标准 HTTPS/TLS 传输层内，行为高度贴近正常网页访问，在多线 BGP 与专线架构中（如 WgetCloud、奶昔）应用广泛。AnyTLS 等较新协议进一步优化了 TLS 填充与连接复用表现。</p>
+          <p>最经典且轻量化的代理协议之一，加解密开销小、几乎所有软路由与手机客户端都原生支持。新版 <strong>SS-2022</strong> 修复了早期加密细节上的弱点，广泛部署在专线机场后端（如闪跃、隐形人、跨界、灵猫等）。</p>
+          <h2 id="trojan">二、Trojan 与 VLESS</h2>
+          <p>Trojan 将代理流量封装在标准 HTTPS/TLS 传输层内，行为高度贴近正常网页访问；VLESS 则是轻量无冗余加密的现代协议框架，两者广泛用于专线与优化中转架构中（如微风网络、浪网、全球云、暮光网络等）。</p>
           <h2 id="hy2">三、Hysteria 2 与 VLESS Reality</h2>
           <p><strong>Hysteria 2</strong> 基于 UDP/QUIC 与改进的拥塞控制，在晚高峰公网丢包严重的环境下表现极具冲击力，但在对 UDP 实施严格限速（QoS）的个别地区宽带上可能出现波动。<strong>VLESS + Reality</strong> 则常用于无需自备域名证书的高伪装直连场景。</p>
           <div class="hero-actions" style="margin-top:1.5rem;">
@@ -83,7 +83,7 @@
       <div class="sidebar-box">
         <h3>文章目录</h3>
         <ul class="toc-list">
-          <li><a href="#ss">一、Shadowsocks 与 Shadowsocks-2022</a></li><li><a href="#trojan">二、Trojan 与 AnyTLS</a></li><li><a href="#hy2">三、Hysteria 2 与 VLESS Reality</a></li>
+          <li><a href="#ss">一、Shadowsocks 与 Shadowsocks-2022</a></li><li><a href="#trojan">二、Trojan 与 VLESS</a></li><li><a href="#hy2">三、Hysteria 2 与 VLESS Reality</a></li>
         </ul>
       </div>
       <div class="sidebar-box">
@@ -95,7 +95,7 @@
       <div class="sidebar-box">
         <h3>最新更新档案</h3>
         <ul class="sidebar-links">
-          <li><a href="../../review/flyingbird/index.html">飞鸟机场（FlyingBird） 评测</a></li><li><a href="../../review/mojie/index.html">魔戒机场（Mojie） 评测</a></li><li><a href="../../review/tagvpn/index.html">TAG VPN（TAG 机场） 评测</a></li><li><a href="../../review/wgetcloud/index.html">WgetCloud（原 GaCloud） 评测</a></li>
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/yinxingren/index.html">隐形人（Invisible） 评测</a></li><li><a href="../../review/flashleap/index.html">闪跃（FlashLeap） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li>
           <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
         </ul>
       </div>
@@ -153,7 +153,7 @@
     <div class="search-dialog">
       <div class="search-input-row">
         <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
-        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：飞鸟、性价比、Clash）..." autocomplete="off">
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
         <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
       </div>
       <div id="site-search-results" class="search-results"></div>

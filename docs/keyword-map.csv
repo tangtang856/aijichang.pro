@@ -3,32 +3,48 @@ Keyword,Intent,Target URL,Page Type,Priority,Title,H1
 机场节点,Informational / Commercial,https://aijichang.pro/,Homepage,P0,2026 机场推荐与性价比 VPN 节点指南：协议、套餐与选购对比 | AI机场志,2026 机场推荐与高性价比 VPN 节点选购指南
 梯子推荐,Commercial,https://aijichang.pro/recommend/,Hub,P0,2026 梯子推荐与分场景 VPN 机场清单：按预算与用途筛选 | AI机场志,2026 梯子推荐与分场景机场选择中心
 vpn推荐,Commercial,https://aijichang.pro/recommend/,Hub,P0,2026 梯子推荐与分场景 VPN 机场清单：按预算与用途筛选 | AI机场志,2026 梯子推荐与分场景机场选择中心
-性价比机场,Commercial,https://aijichang.pro/recommend/budget/,Category,P0,2026 性价比机场推荐：月付低预算与按量不限时套餐对比 | AI机场志,2026 性价比机场与低预算套餐推荐
+性价比机场,Commercial,https://aijichang.pro/recommend/budget/,Category,P0,2026 性价比机场推荐：月付低预算与不限时套餐对比 | AI机场志,2026 性价比机场与低预算套餐推荐
 高端专线机场,Commercial,https://aijichang.pro/recommend/premium/,Category,P1,2026 高端专线机场推荐：IPLC 与 IEPL 内网专线服务整理 | AI机场志,2026 高端专线机场推荐（IPLC / IEPL）
 新手梯子推荐,Informational / Commercial,https://aijichang.pro/recommend/beginner/,Category,P1,新手机场推荐：客户端友好、低门槛上手方案指南 | AI机场志,新手入门机场推荐与首次选购指南
-稳定机场推荐,Commercial,https://aijichang.pro/recommend/stable/,Category,P1,稳定优先机场推荐：多线冗余与成熟协议架构分析 | AI机场志,稳定优先机场推荐：看重连续可用性怎么选
+稳定机场推荐,Commercial,https://aijichang.pro/recommend/stable/,Category,P1,稳定优先机场推荐：多协议专线与双订阅冗余分析 | AI机场志,稳定优先机场推荐：看重连续可用性怎么选
 ChatGPT机场节点,Commercial / Informational,https://aijichang.pro/recommend/ai/,Category,P1,AI 服务机场节点推荐：ChatGPT、Claude 与 Gemini 选型要点 | AI机场志,面向 AI 服务的机场节点与线路选购指南
-流媒体机场节点,Commercial,https://aijichang.pro/recommend/streaming/,Category,P1,流媒体机场推荐：Netflix、Disney+ 地区节点与原生 IP 参考 | AI机场志,流媒体解锁导向机场推荐与节点选择
+流媒体机场节点,Commercial,https://aijichang.pro/recommend/streaming/,Category,P1,流媒体机场推荐：Netflix、Disney+ 地区节点与大流量参考 | AI机场志,流媒体解锁导向机场推荐与节点选择
 机场排行榜,Commercial,https://aijichang.pro/ranking/,Hub,P0,2026 机场排行榜总览：公开透明的评分维度与分类榜单 | AI机场志,2026 机场多维度排行榜与评价体系
 综合机场排名,Commercial,https://aijichang.pro/ranking/overall/,Ranking,P0,2026 机场综合排行榜：基于可核验架构与套餐透明度的评估 | AI机场志,2026 机场综合排行榜（公开可核验维度）
-性价比机场排行,Commercial,https://aijichang.pro/ranking/value/,Ranking,P0,2026 性价比机场排行榜：每 GB 单价精算（月付/季年付/按量分列） | AI机场志,2026 性价比机场排行榜与每 GB 单价对比
-低预算机场排行,Commercial,https://aijichang.pro/ranking/budget/,Ranking,P1,2026 低预算机场排行榜：20 元以内月付及按量方案整理 | AI机场志,2026 低预算机场排行榜
+性价比机场排行,Commercial,https://aijichang.pro/ranking/value/,Ranking,P0,2026 性价比机场排行榜：每 GB 单价精算（月付/年付折算/不限时分列） | AI机场志,2026 性价比机场排行榜与每 GB 单价对比
+低预算机场排行,Commercial,https://aijichang.pro/ranking/budget/,Ranking,P1,2026 低预算机场排行榜：20 元以内月付及不限时方案整理 | AI机场志,2026 低预算机场排行榜
 稳定机场排行,Commercial,https://aijichang.pro/ranking/stable/,Ranking,P1,2026 稳定性导向机场排行榜：专线架构与协议成熟度对比 | AI机场志,2026 稳定性导向机场排行榜
 机场对比,Commercial / Tool,https://aijichang.pro/compare/,Tool,P0,机场横向对比工具：2 至 4 家套餐价格、流量与协议一键比较 | AI机场志,机场横向对比工具
-机场资料库,Informational,https://aijichang.pro/airport/,Hub,P1,中文机场品牌资料库：公开套餐、协议与地区结构化档案 | AI机场志,机场品牌结构化资料库
-飞鸟机场资料,Informational,https://aijichang.pro/airport/flyingbird/,Profile,P1,飞鸟机场（FlyingBird）资料档案：IPLC 专线套餐、协议与设备说明 | AI机场志,飞鸟机场（FlyingBird）品牌资料档案
-魔戒机场资料,Informational,https://aijichang.pro/airport/mojie/,Profile,P1,魔戒机场（Mojie）资料档案：不限时按量流量包与协议信息 | AI机场志,魔戒机场（Mojie）品牌资料档案
-TAG机场资料,Informational,https://aijichang.pro/airport/tagvpn/,Profile,P1,TAG VPN（TAG 机场）资料档案：多国冷门节点与专线套餐整理 | AI机场志,TAG VPN（TAG 机场）品牌资料档案
-WgetCloud资料,Informational,https://aijichang.pro/airport/wgetcloud/,Profile,P1,WgetCloud 资料档案：Trojan 专线套餐与多线 BGP 入口信息 | AI机场志,WgetCloud 品牌资料档案
-奶昔机场资料,Informational,https://aijichang.pro/airport/nexitally/,Profile,P1,奶昔机场（Nexitally）资料档案：高端专线套餐与自研客户端说明 | AI机场志,奶昔机场（Nexitally）品牌资料档案
-AmyTelecom资料,Informational,https://aijichang.pro/airport/amytelecom/,Profile,P1,AmyTelecom（Amy 机场）资料档案：深港专线与套餐结构整理 | AI机场志,AmyTelecom（Amy 机场）品牌资料档案
-机场评测,Commercial / Informational,https://aijichang.pro/review/,Hub,P0,独立机场评测中心：区分官方资料与实测边界的客观分析 | AI机场志,独立机场评测中心
-飞鸟机场评测,Commercial,https://aijichang.pro/review/flyingbird/,Review,P1,飞鸟机场（FlyingBird）深度评测：套餐性价比、专线架构与优缺点 | AI机场志,飞鸟机场（FlyingBird）独立评测分析
-魔戒机场评测,Commercial,https://aijichang.pro/review/mojie/,Review,P1,魔戒机场（Mojie）深度评测：不限时按量计费值得买吗？ | AI机场志,魔戒机场（Mojie）独立评测分析
-TAG机场评测,Commercial,https://aijichang.pro/review/tagvpn/,Review,P1,TAG VPN 深度评测：多国原生节点优势与季付门槛分析 | AI机场志,TAG VPN（TAG 机场）独立评测分析
-WgetCloud评测,Commercial,https://aijichang.pro/review/wgetcloud/,Review,P1,WgetCloud 深度评测：Trojan 高端专线的定位、成本与适用人群 | AI机场志,WgetCloud 独立评测分析
-奶昔机场评测,Commercial,https://aijichang.pro/review/nexitally/,Review,P1,奶昔机场（Nexitally）深度评测：高价旗舰专线适合哪些用户？ | AI机场志,奶昔机场（Nexitally）独立评测分析
-AmyTelecom评测,Commercial,https://aijichang.pro/review/amytelecom/,Review,P1,AmyTelecom 深度评测：奶昔子品牌的轻量专线表现与套餐分析 | AI机场志,AmyTelecom（Amy 机场）独立评测分析
+机场资料库,Informational,https://aijichang.pro/airport/,Hub,P1,中文机场品牌资料库：14 家品牌公开套餐与协议结构化档案 | AI机场志,机场品牌结构化资料库
+微风网络Breezenet资料,Informational,https://aijichang.pro/airport/breezenet/,Profile,P1,微风网络（Breezenet）资料档案：套餐价格、协议与核验信息 | AI机场志,微风网络（Breezenet）品牌资料档案
+隐形人机场资料,Informational,https://aijichang.pro/airport/yinxingren/,Profile,P1,隐形人（Invisible）资料档案：套餐价格、协议与核验信息 | AI机场志,隐形人（Invisible）品牌资料档案
+闪跃FlashLeap资料,Informational,https://aijichang.pro/airport/flashleap/,Profile,P1,闪跃（FlashLeap）资料档案：套餐价格、协议与核验信息 | AI机场志,闪跃（FlashLeap）品牌资料档案
+飞猫云资料,Informational,https://aijichang.pro/airport/feimaoyun/,Profile,P1,飞猫云（FlyCat）资料档案：套餐价格、协议与核验信息 | AI机场志,飞猫云（FlyCat）品牌资料档案
+飞V机场资料,Informational,https://aijichang.pro/airport/feiv/,Profile,P1,飞V（FlyV）资料档案：套餐价格、协议与核验信息 | AI机场志,飞V（FlyV）品牌资料档案
+浪网WaveNet资料,Informational,https://aijichang.pro/airport/wavenet/,Profile,P1,浪网（WaveNet）资料档案：套餐价格、协议与核验信息 | AI机场志,浪网（WaveNet）品牌资料档案
+无忧机场资料,Informational,https://aijichang.pro/airport/wuyou/,Profile,P1,无忧（WorryFree）资料档案：套餐价格、协议与核验信息 | AI机场志,无忧（WorryFree）品牌资料档案
+暮光网络资料,Informational,https://aijichang.pro/airport/muguang/,Profile,P1,暮光网络（Twilight）资料档案：套餐价格、协议与核验信息 | AI机场志,暮光网络（Twilight）品牌资料档案
+灵猫机场资料,Informational,https://aijichang.pro/airport/lingmao/,Profile,P1,灵猫（Civet）资料档案：套餐价格、协议与核验信息 | AI机场志,灵猫（Civet）品牌资料档案
+萤火虫Firefly资料,Informational,https://aijichang.pro/airport/firefly/,Profile,P1,萤火虫（Firefly）资料档案：套餐价格、协议与核验信息 | AI机场志,萤火虫（Firefly）品牌资料档案
+跨界机场资料,Informational,https://aijichang.pro/airport/kuajie/,Profile,P1,跨界（Kuajie）资料档案：套餐价格、协议与核验信息 | AI机场志,跨界（Kuajie）品牌资料档案
+梯子云LadderCloud资料,Informational,https://aijichang.pro/airport/laddercloud/,Profile,P1,梯子云（LadderCloud）资料档案：套餐价格、协议与核验信息 | AI机场志,梯子云（LadderCloud）品牌资料档案
+灵动云资料,Informational,https://aijichang.pro/airport/lingdong/,Profile,P1,灵动云（Lingdong）资料档案：套餐价格、协议与核验信息 | AI机场志,灵动云（Lingdong）品牌资料档案
+全球云资料,Informational,https://aijichang.pro/airport/quanqiuyun/,Profile,P1,全球云（GlobalCloud）资料档案：套餐价格、协议与核验信息 | AI机场志,全球云（GlobalCloud）品牌资料档案
+机场评测,Commercial / Informational,https://aijichang.pro/review/,Hub,P0,独立机场评测中心：14 家品牌透明评测与实测边界说明 | AI机场志,独立机场评测中心
+微风网络评测,Commercial,https://aijichang.pro/review/breezenet/,Review,P1,微风网络（Breezenet）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,微风网络（Breezenet）独立评测分析
+隐形人评测,Commercial,https://aijichang.pro/review/yinxingren/,Review,P1,隐形人（Invisible）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,隐形人（Invisible）独立评测分析
+闪跃FlashLeap评测,Commercial,https://aijichang.pro/review/flashleap/,Review,P1,闪跃（FlashLeap）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,闪跃（FlashLeap）独立评测分析
+飞猫云评测,Commercial,https://aijichang.pro/review/feimaoyun/,Review,P1,飞猫云（FlyCat）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,飞猫云（FlyCat）独立评测分析
+飞V评测,Commercial,https://aijichang.pro/review/feiv/,Review,P1,飞V（FlyV）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,飞V（FlyV）独立评测分析
+浪网WaveNet评测,Commercial,https://aijichang.pro/review/wavenet/,Review,P1,浪网（WaveNet）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,浪网（WaveNet）独立评测分析
+无忧评测,Commercial,https://aijichang.pro/review/wuyou/,Review,P1,无忧（WorryFree）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,无忧（WorryFree）独立评测分析
+暮光网络评测,Commercial,https://aijichang.pro/review/muguang/,Review,P1,暮光网络（Twilight）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,暮光网络（Twilight）独立评测分析
+灵猫评测,Commercial,https://aijichang.pro/review/lingmao/,Review,P1,灵猫（Civet）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,灵猫（Civet）独立评测分析
+萤火虫Firefly评测,Commercial,https://aijichang.pro/review/firefly/,Review,P1,萤火虫（Firefly）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,萤火虫（Firefly）独立评测分析
+跨界评测,Commercial,https://aijichang.pro/review/kuajie/,Review,P1,跨界（Kuajie）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,跨界（Kuajie）独立评测分析
+梯子云LadderCloud评测,Commercial,https://aijichang.pro/review/laddercloud/,Review,P1,梯子云（LadderCloud）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,梯子云（LadderCloud）独立评测分析
+灵动云评测,Commercial,https://aijichang.pro/review/lingdong/,Review,P1,灵动云（Lingdong）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,灵动云（Lingdong）独立评测分析
+全球云评测,Commercial,https://aijichang.pro/review/quanqiuyun/,Review,P1,全球云（GlobalCloud）深度评测：套餐性价比、线路架构与优缺点分析 | AI机场志,全球云（GlobalCloud）独立评测分析
 机场使用教程,Tutorial,https://aijichang.pro/guides/,Hub,P1,机场与 VPN 节点使用教程中心：全平台客户端配置指南 | AI机场志,全平台机场客户端使用教程中心
 Windows机场教程,Tutorial,https://aijichang.pro/guides/windows/,Guide,P1,Windows 机场节点配置教程：Clash Verge Rev 与 sing-box 上手指南 | AI机场志,Windows 机场客户端配置教程
 Android机场教程,Tutorial,https://aijichang.pro/guides/android/,Guide,P1,Android 安卓机场使用教程：Clash Meta 与 sing-box 订阅导入步骤 | AI机场志,Android 安卓机场节点配置教程
