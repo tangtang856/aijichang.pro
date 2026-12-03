@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新手机场推荐：客户端友好、低门槛上手方案指南 | AI机场志</title>
+  <meta name="description" content="为首次接触机场与 VPN 节点的新手整理低门槛方案，重点考察月付灵活度、客户端易用性与通用协议兼容性。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/recommend/beginner/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="新手机场推荐：客户端友好、低门槛上手方案指南 | AI机场志">
+  <meta property="og:description" content="为首次接触机场与 VPN 节点的新手整理低门槛方案，重点考察月付灵活度、客户端易用性与通用协议兼容性。">
+  <meta property="og:url" content="https://aijichang.pro/recommend/beginner/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="新手机场推荐：客户端友好、低门槛上手方案指南 | AI机场志">
+  <meta name="twitter:description" content="为首次接触机场与 VPN 节点的新手整理低门槛方案，重点考察月付灵活度、客户端易用性与通用协议兼容性。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"新手入门机场推荐与首次选购指南","itemListElement":[{"@type":"ListItem","position":1,"name":"飞鸟机场（FlyingBird）","url":"https://aijichang.pro/review/flyingbird/"},{"@type":"ListItem","position":2,"name":"魔戒机场（Mojie）","url":"https://aijichang.pro/review/mojie/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"新手应该选传统 VPN 还是机场节点？","acceptedAnswer":{"@type":"Answer","text":"传统国际大牌 VPN 安装简单，但在复杂跨境网络环境下经常出现连接困难；机场节点配合规则分流客户端，国内外网站自动分流，日常体验往往更顺畅。"}},{"@type":"Question","name":"买完机场后第一步做什么？","acceptedAnswer":{"@type":"Answer","text":"在官网用户面板复制订阅链接（Subscription URL），导入到 Clash Verge Rev、Shadowrocket 或 sing-box 中，开启规则模式（Rule）即可使用。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"机场推荐","item":"https://aijichang.pro/recommend/"},{"@type":"ListItem","position":3,"name":"新手入门","item":"https://aijichang.pro/recommend/beginner/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html" class="is-active" aria-current="page">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../recommend/index.html">机场推荐</a></li><li aria-current="page">新手入门</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">分场景专题 · 新手入门</span>
+          <h1>新手入门机场推荐与首次选购指南</h1>
+          <p class="section-subtitle">新手第一次选购机场，最容易踩的坑是“被花哨的年付促销吸引”或“买完不会配置客户端”。对入门用户而言，最好的起点是支持月付或小额按量、提供主流通用协议（Shadowsocks / Trojan / VMess）或配套官方客户端的服务，先跑通流程再决定是否升级。</p>
+          <div class="page-meta-row">
+            <span>匹配档案：2 家</span>
+            <span>最后核验：2026-12-03</span>
+            <a href="../../compare/index.html#flyingbird,mojie">将本页候选加入横向对比 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="callout">
+            <div class="callout-title">本场景核心选购建议</div>
+            <ul style="margin-bottom:0;">
+              <li>首单坚持月付或小额按量，绝不一次性购买一年以上套餐。</li><li>优先选择支持 Clash Verge Rev（桌面）或 Shadowrocket（iOS）标准订阅链接的服务，后续切换品牌零学习成本。</li><li>购买前先读完对应系统的配置教程，确认手头设备能正常安装客户端。</li>
+            </ul>
+          </div>
+          <h2>匹配“新手入门”方向的品牌资料</h2>
+          <div class="grid-3">
+            
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-blue">IPLC 内网专线</span>
+        <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
+      </div>
+      <h3 class="card-title"><a href="../../review/flyingbird/index.html">飞鸟机场（FlyingBird）</a></h3>
+      <p>运营多年的专线机场服务商，主打全节点 IPLC 内网专线与 Shadowsocks 协议，入门月付门槛相对亲民，且公开说明不限制同时在线客户端数量，并提供多平台定制客户端。</p>
+      <div class="airport-kv">
+        <div><strong>起步参考价</strong><span>约 ¥15/月（青铜月付档）</span></div>
+        <div><strong>起步套餐流量</strong><span>100GB（月付）</span></div>
+        <div><strong>支持协议</strong><span>Shadowsocks</span></div>
+        <div><strong>适合人群</strong><span>预算 15–30 元/月的性价比用户</span></div>
+      </div>
+      <div class="pros-cons-mini">
+        <p><strong>优点：</strong>提供 ¥15/月 100GB 的低门槛月付专线方案，试错成本较低</p>
+        <p><strong>注意：</strong>实时晚高峰峰值速率与丢包率本站尚未独立实测</p>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-sm btn-primary" href="../../review/flyingbird/index.html">查看深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/flyingbird/index.html">资料档案</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-blue">中转与多协议优化混合线路</span>
+        <span class="badge badge-amber">公开资料整理 · 测速尚未核实</span>
+      </div>
+      <h3 class="card-title"><a href="../../review/mojie/index.html">魔戒机场（Mojie）</a></h3>
+      <p>以纯流量按量计费、不限制使用时长为核心特色的机场服务，支持 VMess、Trojan 与 Hysteria 2 等协议，适合低频使用、临时查资料或作为主力专线之外的应急备用节点。</p>
+      <div class="airport-kv">
+        <div><strong>起步参考价</strong><span>约 ¥19.9 / 130GB（不限时按量包，用完为止）</span></div>
+        <div><strong>起步套餐流量</strong><span>130GB（不限时按量）</span></div>
+        <div><strong>支持协议</strong><span>VMess / Trojan / Hysteria 2</span></div>
+        <div><strong>适合人群</strong><span>每月流量消耗低于 20GB 的轻度用户</span></div>
+      </div>
+      <div class="pros-cons-mini">
+        <p><strong>优点：</strong>不限时按量计费，流量用完为止，低频用户不会因月度清零浪费预算</p>
+        <p><strong>注意：</strong>中转与低价定位在晚高峰或敏感时期的稳定性预期通常弱于高端 IPLC/IEPL 专线</p>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-sm btn-primary" href="../../review/mojie/index.html">查看深度评测</a>
+        <a class="btn btn-sm btn-secondary" href="../../airport/mojie/index.html">资料档案</a>
+      </div>
+    </article>
+          </div>
+        </div>
+      </section>
+      <section class="section section-muted">
+        <div class="container">
+          <h2>本专题常见问题</h2>
+          <div class="faq-list">
+            
+            <details class="faq-item" open>
+              <summary>新手应该选传统 VPN 还是机场节点？</summary>
+              <div class="faq-body">传统国际大牌 VPN 安装简单，但在复杂跨境网络环境下经常出现连接困难；机场节点配合规则分流客户端，国内外网站自动分流，日常体验往往更顺畅。</div>
+            </details>
+            <details class="faq-item">
+              <summary>买完机场后第一步做什么？</summary>
+              <div class="faq-body">在官网用户面板复制订阅链接（Subscription URL），导入到 Clash Verge Rev、Shadowrocket 或 sing-box 中，开启规则模式（Rule）即可使用。</div>
+            </details>
+          </div>
+          <div class="hero-actions" style="margin-top:1.5rem;margin-bottom:0;">
+            <a class="btn btn-primary" href="../../ranking/value/index.html">前往性价比排行榜</a>
+            <a class="btn btn-secondary" href="../../ranking/overall/index.html">查看综合排行榜</a>
+            <a class="btn btn-secondary" href="../index.html">切换其他场景专题</a>
+          </div>
+        </div>
+      </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：飞鸟、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "host": "aijichang.pro",
+  "baseUrl": "https://aijichang.pro",
+  "key": "8f4e2a9c7d1b6e3f5a0c4d8e2b7a9f1c",
+  "keyLocation": "https://aijichang.pro/8f4e2a9c7d1b6e3f5a0c4d8e2b7a9f1c.txt",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "stateFile": ".indexnow-state.json",
+  "logFile": "logs/indexnow.log",
+  "maxRetries": 3,
+  "retryDelayMs": 1500
+}

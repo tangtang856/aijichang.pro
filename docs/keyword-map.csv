@@ -1,0 +1,54 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+机场推荐,Commercial / Navigational,https://aijichang.pro/,Homepage,P0,2026 机场推荐与性价比 VPN 节点指南：协议、套餐与选购对比 | AI机场志,2026 机场推荐与高性价比 VPN 节点选购指南
+机场节点,Informational / Commercial,https://aijichang.pro/,Homepage,P0,2026 机场推荐与性价比 VPN 节点指南：协议、套餐与选购对比 | AI机场志,2026 机场推荐与高性价比 VPN 节点选购指南
+梯子推荐,Commercial,https://aijichang.pro/recommend/,Hub,P0,2026 梯子推荐与分场景 VPN 机场清单：按预算与用途筛选 | AI机场志,2026 梯子推荐与分场景机场选择中心
+vpn推荐,Commercial,https://aijichang.pro/recommend/,Hub,P0,2026 梯子推荐与分场景 VPN 机场清单：按预算与用途筛选 | AI机场志,2026 梯子推荐与分场景机场选择中心
+性价比机场,Commercial,https://aijichang.pro/recommend/budget/,Category,P0,2026 性价比机场推荐：月付低预算与按量不限时套餐对比 | AI机场志,2026 性价比机场与低预算套餐推荐
+高端专线机场,Commercial,https://aijichang.pro/recommend/premium/,Category,P1,2026 高端专线机场推荐：IPLC 与 IEPL 内网专线服务整理 | AI机场志,2026 高端专线机场推荐（IPLC / IEPL）
+新手梯子推荐,Informational / Commercial,https://aijichang.pro/recommend/beginner/,Category,P1,新手机场推荐：客户端友好、低门槛上手方案指南 | AI机场志,新手入门机场推荐与首次选购指南
+稳定机场推荐,Commercial,https://aijichang.pro/recommend/stable/,Category,P1,稳定优先机场推荐：多线冗余与成熟协议架构分析 | AI机场志,稳定优先机场推荐：看重连续可用性怎么选
+ChatGPT机场节点,Commercial / Informational,https://aijichang.pro/recommend/ai/,Category,P1,AI 服务机场节点推荐：ChatGPT、Claude 与 Gemini 选型要点 | AI机场志,面向 AI 服务的机场节点与线路选购指南
+流媒体机场节点,Commercial,https://aijichang.pro/recommend/streaming/,Category,P1,流媒体机场推荐：Netflix、Disney+ 地区节点与原生 IP 参考 | AI机场志,流媒体解锁导向机场推荐与节点选择
+机场排行榜,Commercial,https://aijichang.pro/ranking/,Hub,P0,2026 机场排行榜总览：公开透明的评分维度与分类榜单 | AI机场志,2026 机场多维度排行榜与评价体系
+综合机场排名,Commercial,https://aijichang.pro/ranking/overall/,Ranking,P0,2026 机场综合排行榜：基于可核验架构与套餐透明度的评估 | AI机场志,2026 机场综合排行榜（公开可核验维度）
+性价比机场排行,Commercial,https://aijichang.pro/ranking/value/,Ranking,P0,2026 性价比机场排行榜：每 GB 单价精算（月付/季年付/按量分列） | AI机场志,2026 性价比机场排行榜与每 GB 单价对比
+低预算机场排行,Commercial,https://aijichang.pro/ranking/budget/,Ranking,P1,2026 低预算机场排行榜：20 元以内月付及按量方案整理 | AI机场志,2026 低预算机场排行榜
+稳定机场排行,Commercial,https://aijichang.pro/ranking/stable/,Ranking,P1,2026 稳定性导向机场排行榜：专线架构与协议成熟度对比 | AI机场志,2026 稳定性导向机场排行榜
+机场对比,Commercial / Tool,https://aijichang.pro/compare/,Tool,P0,机场横向对比工具：2 至 4 家套餐价格、流量与协议一键比较 | AI机场志,机场横向对比工具
+机场资料库,Informational,https://aijichang.pro/airport/,Hub,P1,中文机场品牌资料库：公开套餐、协议与地区结构化档案 | AI机场志,机场品牌结构化资料库
+飞鸟机场资料,Informational,https://aijichang.pro/airport/flyingbird/,Profile,P1,飞鸟机场（FlyingBird）资料档案：IPLC 专线套餐、协议与设备说明 | AI机场志,飞鸟机场（FlyingBird）品牌资料档案
+魔戒机场资料,Informational,https://aijichang.pro/airport/mojie/,Profile,P1,魔戒机场（Mojie）资料档案：不限时按量流量包与协议信息 | AI机场志,魔戒机场（Mojie）品牌资料档案
+TAG机场资料,Informational,https://aijichang.pro/airport/tagvpn/,Profile,P1,TAG VPN（TAG 机场）资料档案：多国冷门节点与专线套餐整理 | AI机场志,TAG VPN（TAG 机场）品牌资料档案
+WgetCloud资料,Informational,https://aijichang.pro/airport/wgetcloud/,Profile,P1,WgetCloud 资料档案：Trojan 专线套餐与多线 BGP 入口信息 | AI机场志,WgetCloud 品牌资料档案
+奶昔机场资料,Informational,https://aijichang.pro/airport/nexitally/,Profile,P1,奶昔机场（Nexitally）资料档案：高端专线套餐与自研客户端说明 | AI机场志,奶昔机场（Nexitally）品牌资料档案
+AmyTelecom资料,Informational,https://aijichang.pro/airport/amytelecom/,Profile,P1,AmyTelecom（Amy 机场）资料档案：深港专线与套餐结构整理 | AI机场志,AmyTelecom（Amy 机场）品牌资料档案
+机场评测,Commercial / Informational,https://aijichang.pro/review/,Hub,P0,独立机场评测中心：区分官方资料与实测边界的客观分析 | AI机场志,独立机场评测中心
+飞鸟机场评测,Commercial,https://aijichang.pro/review/flyingbird/,Review,P1,飞鸟机场（FlyingBird）深度评测：套餐性价比、专线架构与优缺点 | AI机场志,飞鸟机场（FlyingBird）独立评测分析
+魔戒机场评测,Commercial,https://aijichang.pro/review/mojie/,Review,P1,魔戒机场（Mojie）深度评测：不限时按量计费值得买吗？ | AI机场志,魔戒机场（Mojie）独立评测分析
+TAG机场评测,Commercial,https://aijichang.pro/review/tagvpn/,Review,P1,TAG VPN 深度评测：多国原生节点优势与季付门槛分析 | AI机场志,TAG VPN（TAG 机场）独立评测分析
+WgetCloud评测,Commercial,https://aijichang.pro/review/wgetcloud/,Review,P1,WgetCloud 深度评测：Trojan 高端专线的定位、成本与适用人群 | AI机场志,WgetCloud 独立评测分析
+奶昔机场评测,Commercial,https://aijichang.pro/review/nexitally/,Review,P1,奶昔机场（Nexitally）深度评测：高价旗舰专线适合哪些用户？ | AI机场志,奶昔机场（Nexitally）独立评测分析
+AmyTelecom评测,Commercial,https://aijichang.pro/review/amytelecom/,Review,P1,AmyTelecom 深度评测：奶昔子品牌的轻量专线表现与套餐分析 | AI机场志,AmyTelecom（Amy 机场）独立评测分析
+机场使用教程,Tutorial,https://aijichang.pro/guides/,Hub,P1,机场与 VPN 节点使用教程中心：全平台客户端配置指南 | AI机场志,全平台机场客户端使用教程中心
+Windows机场教程,Tutorial,https://aijichang.pro/guides/windows/,Guide,P1,Windows 机场节点配置教程：Clash Verge Rev 与 sing-box 上手指南 | AI机场志,Windows 机场客户端配置教程
+Android机场教程,Tutorial,https://aijichang.pro/guides/android/,Guide,P1,Android 安卓机场使用教程：Clash Meta 与 sing-box 订阅导入步骤 | AI机场志,Android 安卓机场节点配置教程
+iOS小火箭教程,Tutorial,https://aijichang.pro/guides/ios/,Guide,P1,iOS 苹果设备机场教程：Shadowrocket 小火箭与 Loon 配置详解 | AI机场志,iOS 苹果手机与 iPad 机场配置教程
+macOS机场教程,Tutorial,https://aijichang.pro/guides/macos/,Guide,P1,macOS 机场配置教程：Clash Verge Rev、Surge 与系统代理设置 | AI机场志,macOS 苹果电脑机场客户端配置教程
+机场订阅链接怎么用,Tutorial,https://aijichang.pro/guides/subscription-basics/,Guide,P2,机场订阅链接基础教程：导入、定时更新与分流规则避坑 | AI机场志,机场订阅链接与分流基础教程
+机场选购指南,Informational,https://aijichang.pro/blog/,Hub,P1,机场与 VPN 资讯博客：选购避坑、协议趋势与成本分析 | AI机场志,机场选购指南与行业深度文章
+新手怎么选机场,Informational,https://aijichang.pro/blog/how-to-choose-airport/,Article,P0,2026 新手怎么选机场？购买前必查的 6 项核验清单 | AI机场志,2026 新手怎么选机场：购买前必查 6 项指标
+vpn和机场的区别,Informational,https://aijichang.pro/blog/vpn-vs-airport-proxy/,Article,P0,传统 VPN 与 VPN 机场节点有什么区别？原理、协议与成本对比 | AI机场志,传统 VPN 与机场节点的核心区别解析
+月付机场和按量付费怎么选,Informational,https://aijichang.pro/blog/monthly-vs-payg-plans/,Article,P1,月付机场 vs 不限时按量流量包：哪种计费方式更划算？ | AI机场志,月付机场与不限时按量包怎么选更划算
+为什么不要买低价年付机场,Informational,https://aijichang.pro/blog/why-avoid-annual-cheap-airports/,Article,P1,为什么不建议盲目购买低价年付机场？风险与真实成本拆解 | AI机场志,为什么老手都提醒慎买低价年付机场
+ChatGPT节点风控怎么选,Informational,https://aijichang.pro/blog/chatgpt-claude-node-selection/,Article,P1,ChatGPT 与 Claude 节点怎么选？IP 纯净度与地区合规要点 | AI机场志,AI 工具选节点指南：ChatGPT 与 Claude 线路注意事项
+机场知识百科,Informational,https://aijichang.pro/glossary/,Hub,P2,机场与代理技术知识百科：IPLC、协议、倍率与原生 IP 术语表 | AI机场志,机场与 VPN 节点技术知识百科
+什么是IPLC和IEPL专线,Informational,https://aijichang.pro/glossary/iplc-iepl/,Glossary,P1,什么是 IPLC / IEPL 专线？与中转和直连机场线路的区别 | AI机场志,IPLC 与 IEPL 专线原理解析
+Shadowsocks Trojan Hysteria2区别,Informational,https://aijichang.pro/glossary/protocols-ss-trojan-hysteria2/,Glossary,P1,Shadowsocks、Trojan、VMess 与 Hysteria 2 代理协议对比 | AI机场志,主流代理协议解析：SS、Trojan、VLESS 与 Hysteria 2
+机场节点倍率是什么,Informational,https://aijichang.pro/glossary/traffic-multiplier/,Glossary,P2,机场节点倍率是什么意思？0.5x、1x 与 2x 流量折算公式 | AI机场志,节点倍率与实际可用流量折算说明
+原生IP和家宽IP区别,Informational,https://aijichang.pro/glossary/native-ip-and-unlock/,Glossary,P2,什么是原生 IP 与家宽 IP？与流媒体及 AI 解锁的关系 | AI机场志,原生 IP、住宅家宽 IP 与解锁机制详解
+代理分流规则怎么看,Informational,https://aijichang.pro/glossary/clash-singbox-rules/,Glossary,P2,代理分流规则（Rule / Global / Direct）与 Tun 模式入门 | AI机场志,代理分流规则与 Tun 模式基础百科
+关于我们,Trust,https://aijichang.pro/about/,Trust,P2,关于 AI机场志（aijichang.pro）：站点定位与资料整理原则 | AI机场志,关于 AI机场志
+联系我们,Trust,https://aijichang.pro/contact/,Trust,P2,联系我们与资料勘误通道 | AI机场志,联系我们与数据勘误
+编辑政策,Trust,https://aijichang.pro/editorial-policy/,Trust,P2,编辑政策、评分规则与商业推广披露 | AI机场志,编辑政策与评价标准
+隐私政策,Trust,https://aijichang.pro/privacy-policy/,Trust,P2,隐私政策 | AI机场志,隐私政策
+免责声明,Trust,https://aijichang.pro/disclaimer/,Trust,P2,免责声明与合规使用提示 | AI机场志,免责声明
