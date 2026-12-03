@@ -124,6 +124,8 @@ pre {
 pre code { background: transparent; color: inherit; border: none; padding: 0; }
 
 .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; }
+.table-actions { display: inline-flex; align-items: center; gap: 0.38rem; white-space: nowrap; }
 .icon { width: 18px; height: 18px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
 
 /* Skip Link */
@@ -896,8 +898,8 @@ pre code { background: transparent; color: inherit; border: none; padding: 0; }
   margin-bottom: 1.45rem;
 }
 
-table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 0.9rem; }
-th, td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+table { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 0.89rem; }
+th, td { padding: 0.82rem 0.78rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
 th {
   background: linear-gradient(180deg, #f8faff 0%, #eef2ff 100%);
   color: var(--text);
