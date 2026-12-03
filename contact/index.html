@@ -43,6 +43,7 @@
         <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html">使用教程</a><a href="../blog/index.html">博客文章</a>
       </nav>
       <div class="header-actions">
+        <button type="button" class="icon-btn contact-btn" data-contact-open aria-label="打开联络我们弹窗"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>联络我们</button>
         <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
       </div>
@@ -51,6 +52,7 @@
       <nav aria-label="移动端导航">
         <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html">使用教程</a><a href="../blog/index.html">博客文章</a>
         <a href="../glossary/index.html">知识百科</a>
+        <a href="../contact/index.html">联络我们</a>
       </nav>
     </div>
   </header>
@@ -73,21 +75,51 @@
       <div class="container article-layout">
         <article class="prose">
           
-      <h2>资料勘误与内容反馈</h2>
-      <p>由于代理服务商的套餐价格、流量配额与协议支持可能随时调整，我们非常欢迎读者协助核对最新公开资料。反馈时建议提供以下信息，以便快速复核：</p>
-      <ul>
-        <li>需要更新的页面完整 URL 或品牌名称</li>
-        <li>具体过时或存疑的字段（例如月付价格、设备上限、协议支持、倍率规则）</li>
-        <li>可核验的公开来源说明或官方公告截图描述</li>
-      </ul>
-      <h2>联系渠道</h2>
-      <div class="callout">
-        <div class="callout-title">公开反馈与项目仓库</div>
-        <p><strong>GitHub 仓库议题（推荐勘误渠道）</strong>：<a href="https://github.com/tangtang856/aijichang.pro/issues" rel="noopener noreferrer" target="_blank">github.com/tangtang856/aijichang.pro/issues</a></p>
-        <p><strong>站务联系邮箱</strong>：<code>editorial@aijichang.pro</code>（用于版权通知、隐私咨询与勘误联络，具体收件箱可用性需站长在域名邮局完成解析配置）</p>
+      <h2>官方联络渠道（商务合作 · 收录申请 · 资料勘误）</h2>
+      <p>感谢访问 AI机场志（aijichang.pro）。无论是机场品牌最新套餐价格与节点变动勘误、新服务评测收录申请，还是合规商务合作与版权隐私联络，均可通过以下两条直达渠道与站长取得联系：</p>
+      <div class="contact-grid" style="margin:1.25rem 0;">
+        <div class="contact-card">
+          <div class="contact-card-head">
+            <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+            <div>
+              <h3>Gmail 官方邮箱</h3>
+              <small>适合商务合作、收录资料与正式勘误</small>
+            </div>
+          </div>
+          <div class="contact-handle">xintangtang888@gmail.com</div>
+          <div class="contact-card-actions">
+            <a class="btn btn-sm btn-gmail" href="mailto:xintangtang888@gmail.com">发送 Gmail 邮件</a>
+            <button type="button" class="btn btn-sm btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-head">
+            <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+            <div>
+              <h3>Telegram 即时联络</h3>
+              <small>适合快速对接、域名更新与即时沟通</small>
+            </div>
+          </div>
+          <div class="contact-handle">@xintangtang</div>
+          <div class="contact-card-actions">
+            <a class="btn btn-sm btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">联系 Telegram</a>
+            <button type="button" class="btn btn-sm btn-secondary" data-copy="@xintangtang">复制账号</button>
+          </div>
+        </div>
       </div>
-      <h2>不接受的请求</h2>
-      <p>本站不接受付费篡改排行榜名次、隐藏真实缺点或发布虚构测速数据的商业软文合作。相关原则详见 <a href="../editorial-policy/index.html">编辑政策</a>。</p>
+      <h2>资料勘误提交建议</h2>
+      <p>提交价格或节点变动反馈时，建议附带以下信息以便我们快速核实并更新全站数据库：</p>
+      <ul>
+        <li>需要更新的品牌名称或页面 URL</li>
+        <li>具体变动字段（例如月付价格、流量配额、协议支持、设备上限或官网新入口）</li>
+        <li>可核验的官网公告说明或公开来源链接</li>
+      </ul>
+      <div class="callout">
+        <div class="callout-title">项目代码与公开议题</div>
+        <p><strong>GitHub 仓库</strong>：<a href="https://github.com/tangtang856/aijichang.pro/issues" rel="noopener noreferrer" target="_blank">github.com/tangtang856/aijichang.pro/issues</a></p>
+      </div>
+      <h2>编辑独立性与不接受的请求</h2>
+      <p>本站不接受付费篡改排行榜顺位、隐藏真实缺点或发布虚构测速数据的软文合作。所有商业合作均须遵守 <a href="../editorial-policy/index.html">编辑政策与披露原则</a>。</p>
     
         </article>
         
@@ -164,6 +196,53 @@
         <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
       </div>
       <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-dialog-head">
+        <div>
+          <h2 id="contact-dialog-title">联络我们 · 商务咨询与资料勘误</h2>
+          <p>欢迎提交机场套餐勘误、品牌评测收录申请、合规推广合作或技术交流</p>
+        </div>
+        <button type="button" class="btn btn-xs btn-glass" data-contact-close aria-label="关闭联络弹窗">关闭</button>
+      </div>
+      <div class="contact-dialog-body">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+              <div>
+                <h3>Gmail 邮箱</h3>
+                <small>商务合作 · 资料勘误 · 收录申请</small>
+              </div>
+            </div>
+            <div class="contact-handle">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-gmail" href="mailto:xintangtang888@gmail.com">发送邮件</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+              <div>
+                <h3>Telegram 即时联络</h3>
+                <small>快速沟通 · 官网变动通知</small>
+              </div>
+            </div>
+            <div class="contact-handle">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-note-box">
+          <strong>编辑原则提示：</strong>本站坚持客观数据披露，不接受付费篡改排名或虚构测速合作；如涉及机场套餐变动或链接失效，欢迎随时反馈以便第一时间核验更新。亦可查看完整 <a href="../contact/index.html">联系方式页面</a> 与 <a href="../editorial-policy/index.html">编辑政策</a>。
+        </div>
+      </div>
     </div>
   </div>
 

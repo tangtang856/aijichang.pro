@@ -141,10 +141,70 @@
     });
   }
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") closeSearch();
+    if (e.key === "Escape") {
+      closeSearch();
+      closeContact();
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       openSearch();
+    }
+  });
+
+  /* 2.5 联络我们弹窗与一键复制 */
+  var contactModal = document.getElementById("contact-modal");
+  var contactOpenBtns = document.querySelectorAll("[data-contact-open]");
+  var contactCloseBtns = document.querySelectorAll("[data-contact-close]");
+
+  function openContact() {
+    if (!contactModal) return;
+    contactModal.classList.add("is-open");
+  }
+  function closeContact() {
+    if (!contactModal) return;
+    contactModal.classList.remove("is-open");
+  }
+
+  for (var ci = 0; ci < contactOpenBtns.length; ci++) {
+    contactOpenBtns[ci].addEventListener("click", openContact);
+  }
+  for (var cj = 0; cj < contactCloseBtns.length; cj++) {
+    contactCloseBtns[cj].addEventListener("click", closeContact);
+  }
+  if (contactModal) {
+    contactModal.addEventListener("click", function (e) {
+      if (e.target === contactModal) closeContact();
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var copyBtn = e.target.closest("[data-copy]");
+    if (!copyBtn) return;
+    var val = copyBtn.getAttribute("data-copy");
+    if (!val) return;
+    var orig = copyBtn.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(val).then(function () {
+        copyBtn.textContent = "已复制 ✓";
+        setTimeout(function () {
+          copyBtn.textContent = orig;
+        }, 1800);
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = val;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        copyBtn.textContent = "已复制 ✓";
+        setTimeout(function () {
+          copyBtn.textContent = orig;
+        }, 1800);
+      } catch (err) {}
+      document.body.removeChild(ta);
     }
   });
 
