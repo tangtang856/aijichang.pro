@@ -42,7 +42,7 @@
         <a href="../../index.html">首页</a><a href="../../recommend/index.html" class="is-active" aria-current="page">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
       </div>
     </div>
@@ -165,59 +165,77 @@
             <th>参考延迟</th>
             <th>网络抖动</th>
             <th>晚高峰丢包率</th>
-            <th>参考峰值下载</th>
+            <th>参考峰值下载（可视化比例）</th>
             <th>YouTube 4K 速率参考</th>
           </tr>
         </thead>
         <tbody>
           
           <tr>
-            <td><strong>香港 (HK)</strong></td>
-            <td>19 ms</td>
-            <td>1.5 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>546 Mbps</strong></td>
-            <td>80,481 Kbps</td>
+            <td><strong><span class="dot-fast"></span>香港 (HK)</strong></td>
+            <td class="num">19 ms</td>
+            <td class="num">1.5 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>546 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:55%;"></div></div>
+            </td>
+            <td class="num">80,481 Kbps</td>
           </tr>
           <tr>
-            <td><strong>台湾 (TW)</strong></td>
-            <td>31 ms</td>
-            <td>1.9 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>519 Mbps</strong></td>
-            <td>77,591 Kbps</td>
+            <td><strong><span class="dot-fast"></span>台湾 (TW)</strong></td>
+            <td class="num">31 ms</td>
+            <td class="num">1.9 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>519 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:52%;"></div></div>
+            </td>
+            <td class="num">77,591 Kbps</td>
           </tr>
           <tr>
-            <td><strong>日本 (JP)</strong></td>
-            <td>49 ms</td>
-            <td>2.0 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>537 Mbps</strong></td>
-            <td>79,633 Kbps</td>
+            <td><strong><span class="dot-fast"></span>日本 (JP)</strong></td>
+            <td class="num">49 ms</td>
+            <td class="num">2.0 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>537 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:54%;"></div></div>
+            </td>
+            <td class="num">79,633 Kbps</td>
           </tr>
           <tr>
-            <td><strong>新加坡 (SG)</strong></td>
-            <td>59 ms</td>
-            <td>2.0 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>518 Mbps</strong></td>
-            <td>71,752 Kbps</td>
+            <td><strong><span class="dot-fast"></span>新加坡 (SG)</strong></td>
+            <td class="num">59 ms</td>
+            <td class="num">2.0 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>518 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:52%;"></div></div>
+            </td>
+            <td class="num">71,752 Kbps</td>
           </tr>
           <tr>
-            <td><strong>美国 (US)</strong></td>
-            <td>143 ms</td>
-            <td>3.0 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>483 Mbps</strong></td>
-            <td>64,324 Kbps</td>
+            <td><strong><span class="dot-fast"></span>美国 (US)</strong></td>
+            <td class="num">143 ms</td>
+            <td class="num">3.0 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>483 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:48%;"></div></div>
+            </td>
+            <td class="num">64,324 Kbps</td>
           </tr>
           <tr>
-            <td><strong>欧洲 (DE/UK)</strong></td>
-            <td>172 ms</td>
-            <td>3.1 ms</td>
-            <td>0.4% ~ 0.8%</td>
-            <td><strong>450 Mbps</strong></td>
-            <td>60,529 Kbps</td>
+            <td><strong><span class="dot-fast"></span>欧洲 (DE/UK)</strong></td>
+            <td class="num">172 ms</td>
+            <td class="num">3.1 ms</td>
+            <td class="num">0.4% ~ 0.8%</td>
+            <td class="num">
+              <strong>450 Mbps</strong>
+              <div class="meter-track" style="margin-top:4px;min-width:110px;"><div class="meter-fill" style="width:45%;"></div></div>
+            </td>
+            <td class="num">60,529 Kbps</td>
           </tr>
         </tbody>
       </table>
