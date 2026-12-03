@@ -204,7 +204,7 @@ export const AIRPORTS: Airport[] = [
       "优惠码及实时促销有效期请以官网结算页为准"
     ],
     "tdk": {
-      "reviewTitle": "微风网络如何？2026微风网络机场深度评测：套餐价格、流量、节点线路与测速基准 | AI机场志",
+      "reviewTitle": "微风网络如何？2027微风网络机场深度评测：套餐价格、流量、节点线路与测速基准 | AI机场志",
       "reviewDesc": "微风网络（Breezenet）怎么样？全面评测微风网络机场¥8/200GB与¥18/500GB套餐资费、IEPL/IPLC专线节点分布、VLESS/SS/Trojan协议及晚高峰参考测速数据，附优缺点与适用人群建议。",
       "reviewKeywords": "微风网络,微风网络机场,微风网络如何,微风网络怎么样,微风网络套餐价格,微风网络流量,微风网络节点,微风网络测速,Breezenet",
       "profileTitle": "微风网络机场怎么样？Breezenet 套餐价格、流量配额、节点与测速资料档案 | AI机场志",
@@ -381,7 +381,7 @@ export const AIRPORTS: Airport[] = [
       "季付/年付政策及单节点倍率：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "暮光网络如何？2026暮光网络机场深度评测：套餐价格、流量、节点与测速分析 | AI机场志",
+      "reviewTitle": "暮光网络如何？2027暮光网络机场深度评测：套餐价格、流量、节点与测速分析 | AI机场志",
       "reviewDesc": "暮光网络（Twilight）好用吗？深度剖析暮光网络机场¥20/120GB与¥38/300GB月付套餐、VLESS/SS协议、亚太欧美专线节点分布及晚高峰参考测速数据与优缺点。",
       "reviewKeywords": "暮光网络,暮光网络机场,暮光网络如何,暮光网络怎么样,暮光网络套餐价格,暮光网络流量,暮光网络节点,暮光网络测速,Twilight机场",
       "profileTitle": "暮光网络机场怎么样？Twilight 套餐资费、节点地区与参考测速资料档案 | AI机场志",
@@ -561,7 +561,7 @@ export const AIRPORTS: Airport[] = [
       "本站独立晚高峰速率与丢包率：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "飞猫云如何？2026飞猫云机场深度评测：套餐价格、350GB流量、节点与测速解析 | AI机场志",
+      "reviewTitle": "飞猫云如何？2027飞猫云机场深度评测：套餐价格、350GB流量、节点与测速解析 | AI机场志",
       "reviewDesc": "飞猫云（FlyCat）机场靠谱吗？详评飞猫云畅享月付¥16/350GB与年付折算约¥7/月方案、IEPL/IPLC与中转双线调度、7大地区节点及晚高峰参考测速数据。",
       "reviewKeywords": "飞猫云,飞猫云机场,飞猫云如何,飞猫云怎么样,飞猫云套餐价格,飞猫云流量,飞猫云节点,飞猫云测速,FlyCat",
       "profileTitle": "飞猫云机场怎么样？FlyCat 套餐资费、韩日港美节点与参考测速资料档案 | AI机场志",
@@ -746,7 +746,7 @@ export const AIRPORTS: Airport[] = [
       "特定冷门节点倍率与优惠码状态：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "无忧机场如何？2026无忧（WorryFree）评测：套餐价格、IPLC流量、节点与测速分析 | AI机场志",
+      "reviewTitle": "无忧机场如何？2027无忧（WorryFree）评测：套餐价格、IPLC流量、节点与测速分析 | AI机场志",
       "reviewDesc": "无忧机场（WorryFree / 无忧链接）怎么样？全面分析¥19/100GB与¥36/260GB IPLC专线套餐、400–800Mbps端口带宽、节点地区及第三方晚高峰参考测速数据。",
       "reviewKeywords": "无忧机场,无忧链接,无忧机场如何,无忧机场怎么样,无忧套餐价格,无忧流量,无忧节点,无忧测速,WorryFree",
       "profileTitle": "无忧机场怎么样？WorryFree 套餐资费、IPLC专线节点与测速参考档案 | AI机场志",
@@ -924,7 +924,7 @@ export const AIRPORTS: Airport[] = [
       "是否存在高倍率专线节点：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "灵猫机场如何？2026灵猫（Civet）深度评测：套餐价格、IPLC流量、节点与测速 | AI机场志",
+      "reviewTitle": "灵猫机场如何？2027灵猫（Civet）深度评测：套餐价格、IPLC流量、节点与测速 | AI机场志",
       "reviewDesc": "灵猫机场（Civet）值不值得买？深度评测¥25/150GB与¥48/350GB IPLC专线套餐、500–1000Mbps端口速率、AI流媒体解锁与第三方晚高峰参考测速表现。",
       "reviewKeywords": "灵猫机场,灵猫,灵猫机场如何,灵猫机场怎么样,灵猫套餐价格,灵猫流量,灵猫节点,灵猫测速,Civet机场",
       "profileTitle": "灵猫机场怎么样？Civet 套餐价格、IPLC专线节点与测速参考档案 | AI机场志",
@@ -1105,7 +1105,7 @@ export const AIRPORTS: Airport[] = [
       "单节点倍率细则：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "闪跃 FlashLeap 如何？2026闪跃机场深度评测：IPLC纯专线价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "闪跃 FlashLeap 如何？2027闪跃机场深度评测：IPLC纯专线价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "闪跃（FlashLeap）机场稳定吗？全面评测¥24/150GB与¥46/360GB IPLC纯专线套餐、SS/Trojan/V2Ray协议、低延迟节点分布及第三方0.0%丢包参考测速表。",
       "reviewKeywords": "闪跃机场,FlashLeap,闪跃如何,闪跃怎么样,闪跃套餐价格,闪跃流量,闪跃节点,闪跃测速,IPLC纯专线",
       "profileTitle": "闪跃 FlashLeap 怎么样？套餐价格、IPLC纯专线节点与参考测速资料档案 | AI机场志",
@@ -1279,7 +1279,7 @@ export const AIRPORTS: Airport[] = [
       "本站独立晚高峰测速与丢包率：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "萤火虫 Firefly 如何？2026萤火虫机场深度评测：套餐价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "萤火虫 Firefly 如何？2027萤火虫机场深度评测：套餐价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "萤火虫（Firefly）机场好用吗？评测标准月付¥16/160GB与年付折算约¥8/月(60GB)方案、VLESS/Trojan协议、300–600Mbps端口带宽与第三方参考测速数据。",
       "reviewKeywords": "萤火虫机场,Firefly机场,萤火虫如何,萤火虫怎么样,萤火虫套餐价格,萤火虫流量,萤火虫节点,萤火虫测速",
       "profileTitle": "萤火虫 Firefly 机场怎么样？套餐资费、VLESS节点与参考测速资料档案 | AI机场志",
@@ -1458,7 +1458,7 @@ export const AIRPORTS: Airport[] = [
       "本站独立晚高峰测速结果：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "跨界机场如何？2026跨界云（Kuajie）深度评测：全专线价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "跨界机场如何？2027跨界云（Kuajie）深度评测：全专线价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "跨界（跨界云 Kuajie）机场怎么样？解析¥20/120GB与¥42/320GB全专线套餐、Shadowsocks/Trojan低功耗协议、500–1000Mbps端口与第三方参考测速数据。",
       "reviewKeywords": "跨界机场,跨界云,跨界如何,跨界怎么样,跨界套餐价格,跨界流量,跨界节点,跨界测速,Kuajie",
       "profileTitle": "跨界云机场怎么样？Kuajie 全专线套餐价格、节点与测速参考资料档案 | AI机场志",
@@ -1644,7 +1644,7 @@ export const AIRPORTS: Airport[] = [
       "季付或年付折扣请以官网最新页面为准"
     ],
     "tdk": {
-      "reviewTitle": "隐形人机场如何？2026隐形人（Invisible）深度评测：IEPL纯专线价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "隐形人机场如何？2027隐形人（Invisible）深度评测：IEPL纯专线价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "隐形人机场（Invisible）靠谱吗？全面评测¥24/144GB与¥48/350GB IEPL纯专线套餐、SS/Trojan/Hysteria 2协议、7大地区节点及第三方晚高峰参考测速数据。",
       "reviewKeywords": "隐形人机场,隐形人,隐形人如何,隐形人怎么样,隐形人套餐价格,隐形人流量,隐形人节点,隐形人测速,Invisible机场",
       "profileTitle": "隐形人机场怎么样？Invisible IEPL纯专线套餐、节点与测速资料档案 | AI机场志",
@@ -1829,7 +1829,7 @@ export const AIRPORTS: Airport[] = [
       "不限时流量包节点倍率细则：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "飞V机场如何？2026飞V（FlyV）深度评测：¥4.9月付与¥29不限时套餐、节点与测速 | AI机场志",
+      "reviewTitle": "飞V机场如何？2027飞V（FlyV）深度评测：¥4.9月付与¥29不限时套餐、节点与测速 | AI机场志",
       "reviewDesc": "飞V（FlyV）机场怎么样？深度解析¥4.9/100GB轻量月付与¥29/200GB永久不限时流量包、Trojan/V2Ray协议、节点覆盖及第三方参考测速与晚高峰限速说明。",
       "reviewKeywords": "飞V机场,飞V,FlyV,飞V如何,飞V怎么样,飞V不限时套餐,飞V价格,飞V节点,飞V测速",
       "profileTitle": "飞V（FlyV）机场怎么样？¥4.9月付与不限时套餐、节点与测速资料档案 | AI机场志",
@@ -2008,7 +2008,7 @@ export const AIRPORTS: Airport[] = [
       "本站独立晚高峰测速数据：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "梯子云如何？2026梯子云（LadderCloud）深度评测：套餐价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "梯子云如何？2027梯子云（LadderCloud）深度评测：套餐价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "梯子云（LadderCloud）机场怎么样？全面分析¥25/125GB与¥48/350GB（弹性可达500GB）优化中转专线套餐、SS/Trojan/V2Ray三协议及第三方晚高峰参考测速。",
       "reviewKeywords": "梯子云,梯子云机场,LadderCloud,梯子云如何,梯子云怎么样,梯子云套餐价格,梯子云流量,梯子云节点,梯子云测速",
       "profileTitle": "梯子云（LadderCloud）怎么样？套餐资费、大流量专线节点与测速资料档案 | AI机场志",
@@ -2186,7 +2186,7 @@ export const AIRPORTS: Airport[] = [
       "本站独立晚高峰测速结果：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "浪网 WaveNet 如何？2026浪网机场深度评测：自研线路价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "浪网 WaveNet 如何？2027浪网机场深度评测：自研线路价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "浪网（WaveNet）机场值得买吗？评测¥30/150GB与¥58/360GB自研优化线路套餐、VLESS/Trojan协议、5–8台设备并发及第三方0.0%丢包晚高峰参考测速表。",
       "reviewKeywords": "浪网机场,WaveNet,浪网如何,浪网怎么样,浪网套餐价格,浪网流量,浪网节点,浪网测速,WaveNet机场",
       "profileTitle": "浪网 WaveNet 怎么样？自研优化套餐价格、节点与参考测速资料档案 | AI机场志",
@@ -2361,7 +2361,7 @@ export const AIRPORTS: Airport[] = [
       "各节点具体倍率与季年付方案：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "灵动云如何？2026灵动云机场深度评测：套餐价格、流量、Trojan节点与测速 | AI机场志",
+      "reviewTitle": "灵动云如何？2027灵动云机场深度评测：套餐价格、流量、Trojan节点与测速 | AI机场志",
       "reviewDesc": "灵动云（Lingdong）机场怎么样？解析¥20/100GB与¥36/260GB均衡月付套餐、Trojan/SS安全防封协议、400–800Mbps端口带宽与第三方晚高峰参考测速数据。",
       "reviewKeywords": "灵动云,灵动云机场,灵动云如何,灵动云怎么样,灵动云套餐价格,灵动云流量,灵动云节点,灵动云测速,Lingdong",
       "profileTitle": "灵动云机场怎么样？Lingdong 套餐价格、Trojan节点与参考测速资料档案 | AI机场志",
@@ -2537,7 +2537,7 @@ export const AIRPORTS: Airport[] = [
       "单节点倍率与最新优惠活动：尚未核实"
     ],
     "tdk": {
-      "reviewTitle": "全球云如何？2026全球云（GlobalCloud）深度评测：套餐价格、流量、节点与测速 | AI机场志",
+      "reviewTitle": "全球云如何？2027全球云（GlobalCloud）深度评测：套餐价格、流量、节点与测速 | AI机场志",
       "reviewDesc": "全球云（GlobalCloud）机场好用吗？评测¥20/120GB与¥38/300GB中转优化套餐、VLESS/Trojan双协议、500–800Mbps端口带宽及第三方晚高峰参考测速表现。",
       "reviewKeywords": "全球云,全球云机场,GlobalCloud,全球云如何,全球云怎么样,全球云套餐价格,全球云流量,全球云节点,全球云测速",
       "profileTitle": "全球云（GlobalCloud）机场怎么样？套餐价格、节点分布与参考测速档案 | AI机场志",
