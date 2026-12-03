@@ -22,30 +22,46 @@
     /* already wired */
   }
 
-  /* 1.5 分类筛选标签（博客 100 篇 / 教程 30 篇渐进增强，无 JS 时默认全部展示） */
+  /* 1.5 分类筛选标签 + 关键词实时过滤（首页矩阵 / 博客 100 篇 / 教程 30 篇渐进增强） */
   var filterBars = document.querySelectorAll("[data-filter-bar]");
   for (var f = 0; f < filterBars.length; f++) {
     (function (bar) {
       var targetSel = bar.getAttribute("data-filter-bar");
       var container = document.querySelector(targetSel);
       var countEl = document.querySelector("[data-filter-count]");
+      var searchBox = document.querySelector("[data-hub-search]");
       if (!container) return;
       var items = container.querySelectorAll("[data-category]");
+      var activeCat = "all";
+
+      function applyFilters() {
+        var q = searchBox ? (searchBox.value || "").trim().toLowerCase() : "";
+        var visible = 0;
+        for (var k = 0; k < items.length; k++) {
+          var el = items[k];
+          var cats = (el.getAttribute("data-category") || "").split(/\s+/);
+          var catMatch = activeCat === "all" || cats.indexOf(activeCat) !== -1;
+          var textMatch = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
+          var show = catMatch && textMatch;
+          el.classList.toggle("is-hidden", !show);
+          if (show) visible++;
+        }
+        if (countEl) countEl.textContent = "当前显示 " + visible + " 项";
+      }
+
       bar.addEventListener("click", function (e) {
         var btn = e.target.closest("[data-filter]");
         if (!btn) return;
-        var cat = btn.getAttribute("data-filter");
+        activeCat = btn.getAttribute("data-filter");
         var btns = bar.querySelectorAll("[data-filter]");
         for (var b = 0; b < btns.length; b++) btns[b].classList.remove("is-active");
         btn.classList.add("is-active");
-        var visible = 0;
-        for (var k = 0; k < items.length; k++) {
-          var match = cat === "all" || items[k].getAttribute("data-category") === cat;
-          items[k].classList.toggle("is-hidden", !match);
-          if (match) visible++;
-        }
-        if (countEl) countEl.textContent = "当前显示 " + visible + " 篇";
+        applyFilters();
       });
+
+      if (searchBox) {
+        searchBox.addEventListener("input", applyFilters);
+      }
     })(filterBars[f]);
   }
 
