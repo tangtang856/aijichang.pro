@@ -32,7 +32,7 @@ async function main() {
 | 检查项目 | 状态 | 实测详情 |
 | --- | --- | --- |
 | 静态生产构建（\`npm run build\` -> \`dist/\`） | **${status(distExists)}** | ${distExists ? "dist/ 产物完整，可直接用于 Cloudflare Pages 部署" : "尚未执行 npm run build"} |
-| 缺失 / 重复 Title 与 Description | **${status(!seo.issues.some((x) => x.includes("TITLE") || x.includes("DESCRIPTION")))}** | 检查 ${seo.totalHtmlPages} 个 HTML 页面 |
+| 缺失 / 重复 Title、Description 与 Keywords（TDK 完整度） | **${status(!seo.issues.some((x) => x.includes("TITLE") || x.includes("DESCRIPTION") || x.includes("KEYWORDS")))}** | 检查 ${seo.totalHtmlPages} 个 HTML 页面 |
 | 唯一 H1 标签检查 | **${status(!seo.issues.some((x) => x.includes("H1 COUNT")))}** | 全站页面逐一核验 |
 | Canonical 规范网址（\`https://aijichang.pro/\`） | **${status(!seo.issues.some((x) => x.includes("CANONICAL")))}** | 无 localhost 或测试域名残留 |
 | Robots Meta 与 \`robots.txt\` | **${status(!seo.issues.some((x) => x.includes("ROBOTS") || x.includes("NOINDEX")))}** | 404 为 \`noindex, follow\`，公开页允许抓取且不封锁 CSS/JS |

@@ -36,11 +36,9 @@ export function runSeoAudit(rootDir = process.cwd()) {
       descriptions.set(d, rel);
     }
 
-    if (/^(airport|review)\/[^/]+\/index\.html$/.test(rel)) {
-      const kwMatch = content.match(/<meta\s+name="keywords"\s+content="([^"]*)"/i);
-      if (!kwMatch || !kwMatch[1].trim()) {
-        issues.push(`[MISSING BRAND KEYWORDS TDK] ${rel}`);
-      }
+    const kwMatch = content.match(/<meta\s+name="keywords"\s+content="([^"]*)"/i);
+    if (!kwMatch || !kwMatch[1].trim()) {
+      issues.push(`[MISSING KEYWORDS] ${rel}`);
     }
 
     const h1Matches = content.match(/<h1[\s>]/gi) || [];

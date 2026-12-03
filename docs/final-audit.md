@@ -7,13 +7,13 @@
 | 检查项目 | 状态 | 实测详情 |
 | --- | --- | --- |
 | 静态生产构建（`npm run build` -> `dist/`） | **PASS** | dist/ 产物完整，可直接用于 Cloudflare Pages 部署 |
-| 缺失 / 重复 Title 与 Description | **PASS** | 检查 188 个 HTML 页面 |
+| 缺失 / 重复 Title、Description 与 Keywords（TDK 完整度） | **PASS** | 检查 188 个 HTML 页面 |
 | 唯一 H1 标签检查 | **PASS** | 全站页面逐一核验 |
 | Canonical 规范网址（`https://aijichang.pro/`） | **PASS** | 无 localhost 或测试域名残留 |
 | Robots Meta 与 `robots.txt` | **PASS** | 404 为 `noindex, follow`，公开页允许抓取且不封锁 CSS/JS |
 | XML Sitemap（`sitemap-index.xml` / `sitemap-0.xml`） | **PASS** | 收录 187 个正式可索引 URL，已排除 404 |
 | 结构化数据 Schema（JSON-LD） | **PASS** | 共校验通过 380 个 JSON-LD 区块 |
-| 严格相对路径规范（禁用 `/` 根绝对路径，适配 `file://`） | **PASS** | 扫描 10981 条站内链接与静态资源路径 |
+| 严格相对路径规范（禁用 `/` 根绝对路径，适配 `file://`） | **PASS** | 扫描 10967 条站内链接与静态资源路径 |
 | 失效内链与孤岛页面检查 | **PASS** | 孤岛页面数：0 |
 | 空白页面、未替换变量与重复正文检查 | **PASS** | 独立不重复正文数：188 / 188 |
 | 虚构测速数据防护检查 | **PASS** | 无虚构晚高峰测速或虚假跑分 |
