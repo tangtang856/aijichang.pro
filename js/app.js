@@ -118,7 +118,7 @@
       map[a.slug] = a;
     });
 
-    var selected = ["breezenet", "yinxingren", "feiv"];
+    var selected = ["breezenet", "muguang", "feimaoyun"];
     if (window.location.hash && window.location.hash.length > 1) {
       var fromHash = window.location.hash
         .slice(1)
@@ -376,7 +376,7 @@
 
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
-        selected = ["breezenet", "yinxingren", "feiv"];
+        selected = ["breezenet", "muguang", "feimaoyun"];
         renderCompare();
       });
     }
