@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置 | AI机场志</title>
+  <meta name="description" content="详解 OpenWrt 软路由安装 OpenClash 与 Meta 内核、导入 Clash 订阅、开启 Fake-IP 模式与防 DNS 泄漏配置。">
+  <meta name="keywords" content="路由器,教程,客户端,订阅,Clash,Shadowrocket,sing-box">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/openwrt-openclash/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置 | AI机场志">
+  <meta property="og:description" content="详解 OpenWrt 软路由安装 OpenClash 与 Meta 内核、导入 Clash 订阅、开启 Fake-IP 模式与防 DNS 泄漏配置。">
+  <meta property="og:url" content="https://aijichang.pro/guides/openwrt-openclash/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置 | AI机场志">
+  <meta name="twitter:description" content="详解 OpenWrt 软路由安装 OpenClash 与 Meta 内核、导入 Clash 订阅、开启 Fake-IP 模式与防 DNS 泄漏配置。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置","item":"https://aijichang.pro/guides/openwrt-openclash/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span>AI机场志（aijichang.pro） · 收录 14 家实核档案 · 100 篇选购指南 · 30 篇实操教程</span>
+      <span><a href="../../ranking/value/index.html">每 GB 单价精算</a> · <a href="../../compare/index.html">2–4 家横向对比</a> · <a href="../../editorial-policy/index.html">透明编辑政策</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn contact-btn" data-contact-open aria-label="打开联络我们弹窗"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>联络我们</button>
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+        <a href="../../contact/index.html">联络我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">路由器 平台教程</span>
+          <h1>OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置</h1>
+          <p class="section-subtitle">OpenClash 将强大的 Mihomo（Clash Meta）规则引擎引入 OpenWrt 路由器，非常适合需要按地区细分流媒体、AI 服务与局域网分流的家庭用户。关键配置在于正确放置 Meta 内核、选择 Fake-IP（增强）运行模式，并配合自定义上游 DNS 彻底杜绝本地 DNS 泄漏。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、OpenClash 与 PassWall 的差异及内核准备</h2>
+          <p>在 OpenWrt 生态中，<strong>OpenClash</strong> 的最大优势在于直接继承了 Clash/Mihomo 的丰富策略组生态：你可以让家里的设备自动把 Netflix 分流到新加坡、把 ChatGPT 分流到美国、把常用海外网站走延迟最低的香港节点，而不需要在 PassWall 里逐条手写分流规则。</p>
+<ul>
+<li><strong>确认 Meta 内核已就位：</strong>进入 OpenWrt 后台「服务」→「OpenClash」→「插件设置」→「版本更新」，检查 <strong>Meta 内核</strong>是否显示已安装。如果没有内置内核，可点击在线下载，或手动将对应路由器 CPU 架构的 <code>mihomo</code> 二进制文件重命名为 <code>clash_meta</code> 后上传至 <code>/etc/openclash/core/</code> 目录并赋予 <code>0755</code> 权限。</li>
+<li><strong>硬件内存建议：</strong>由于 OpenClash 需要加载完整规则集与 Geo 数据库，建议路由器可用运行内存不低于 256MB（512MB 以上体验更佳），否则在重载配置时容易内存不足。</li>
+</ul>
+          <h2 id="sec-2">二、导入机场 Clash 订阅与启用覆写设置</h2>
+          <p>内核准备完成后，按以下步骤导入机场配置并启动服务：</p>
+<ol>
+<li><strong>添加配置订阅：</strong>进入 OpenClash 的<strong>「配置订阅」</strong>页面，点击底部「添加」。输入机场名称（例如 <a href="../../review/feimaoyun/index.html">飞猫云</a>、<a href="../../review/lingmao/index.html">灵猫</a> 等提供标准 Clash 配置的机场），在「订阅地址」中粘贴 Clash 订阅 URL，勾选自动更新并设定更新时间点。</li>
+<li><strong>下载并切换配置：</strong>点击「保存配置」后再点击「更新配置」，待日志提示下载成功后，切回「运行状态」确认当前选中的配置文件为你刚刚导入的方案。</li>
+<li><strong>选择运行模式：</strong>在「插件设置」→「模式设置」中，将运行模式设为<strong>「Fake-IP（增强）模式」</strong>。Fake-IP 模式能够大幅降低域名解析耗时，减少网页首屏等待时间，且对路由器透明代理下的分流准确率最高。</li>
+<li><strong>启动并打开控制面板：</strong>回到「运行状态」点击「启动 OpenClash」。状态变为运行中后，点击页面中的「打开 YACD 控制面板」或「打开 Metacubexd 控制面板」，即可像桌面端一样直观地测速与切换策略组节点。</li>
+</ol>
+          <h2 id="sec-3">三、配置 DNS 覆写防止本地 DNS 泄漏</h2>
+          <p>很多软路由用户虽然连上了 OpenClash，但在访问 AI 服务或地区敏感网站时仍被识别出真实网络环境，往往是因为局域网设备的 DNS 请求绕过了 OpenClash 直接发给了国内运营商。请进入「覆写设置」→「DNS 设置」完成以下加固：</p>
+<ul>
+<li><strong>开启自定义上游 DNS 服务器：</strong>勾选「自定义上游 DNS 服务器」，并勾选「本地 DNS 劫持」设置为 <code>使用 Dnsmasq 转发</code> 或 <code>使用防火墙转发</code>，强制拦截局域网内所有 53 端口 DNS 查询。</li>
+<li><strong>合理划分 Nameserver 与 Fallback：</strong>在下方服务器列表中，为 <strong>NameServer</strong> 勾选 2 个国内加密 DNS（如阿里 DoH <code>https://dns.alidns.com/dns-query</code>、腾讯 DoH <code>https://doh.pub/dns-query</code>），专门负责高速解析国内域名；为 <strong>FallBack</strong> 勾选 2 个海外加密 DNS（如 Cloudflare DoH 或 Google DoH），确保境外域名全部通过代理节点解析。</li>
+<li><strong>开启大陆白名单与绕过内网：</strong>在「插件设置」→「流量控制」中勾选「仅允许内网」与「绕过中国大陆 IP」，防止国内大流量下载（如 BT、网盘、系统更新）全部灌入 Meta 内核拖垮路由器 CPU。</li>
+</ul>
+          <h2 id="sec-4">四、局域网设备与常见冲突避坑</h2>
+          <p>如果家中同时存在 IPv6 宽带，开启 OpenClash 后偶发部分 App 图片加载慢，可在「插件设置」→「IPv6 设置」中按需关闭「IPv6 流量代理」或在路由器 LAN 口关闭 IPv6 DNS 通告，避免终端绕过 Fake-IP 直接通过 IPv6 发起查询。此外，若 OpenWrt 同时安装了 PassWall 或 SSR Plus，<strong>切勿同时开启两个代理插件</strong>，以免 iptables/nftables 转发规则互相覆盖导致全网瘫痪。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a><a class="btn btn-sm btn-secondary" href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">AI 与开发</span></div>
+              <h3 class="card-title"><a href="../chatgpt-client-setup/index.html">ChatGPT 网页与 App 专用分流策略组绑定固定地区节点教程</a></h3>
+              <div class="card-footer"><a href="../chatgpt-client-setup/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">AI 与开发</span></div>
+              <h3 class="card-title"><a href="../claude-cursor-proxy/index.html">Claude、Cursor 与 VS Code AI 编程插件代理配置实操指南</a></h3>
+              <div class="card-footer"><a href="../claude-cursor-proxy/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">AI 与开发</span></div>
+              <h3 class="card-title"><a href="../git-npm-pip-proxy/index.html">开发者终端代理设置：Git、npm、pip、Docker 与 Homebrew 加速教程</a></h3>
+              <div class="card-footer"><a href="../git-npm-pip-proxy/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+          
+    <nav class="pager-nav" aria-label="连续阅读导航">
+      <a class="pager-card" href="../openwrt-passwall/index.html">
+        <span class="pager-dir">&larr; 上一篇教程 (17/30)</span>
+        <span class="pager-title">OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程</span>
+      </a>
+      <a class="pager-hub" href="../index.html">全部 30 篇教程</a>
+      <a class="pager-card pager-card-next" href="../chatgpt-client-setup/index.html">
+        <span class="pager-dir">下一篇教程 (19/30) &rarr;</span>
+        <span class="pager-title">ChatGPT 网页与 App 专用分流策略组绑定固定地区节点教程</span>
+      </a>
+    </nav>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、OpenClash 与 PassWall 的差异及内核准备</a></li><li><a href="#sec-2">二、导入机场 Clash 订阅与启用覆写设置</a></li><li><a href="#sec-3">三、配置 DNS 覆写防止本地 DNS 泄漏</a></li><li><a href="#sec-4">四、局域网设备与常见冲突避坑</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-dialog-head">
+        <div>
+          <h2 id="contact-dialog-title">联络我们 · 商务咨询与资料勘误</h2>
+          <p>欢迎提交机场套餐勘误、品牌评测收录申请、合规推广合作或技术交流</p>
+        </div>
+        <button type="button" class="btn btn-xs btn-glass" data-contact-close aria-label="关闭联络弹窗">关闭</button>
+      </div>
+      <div class="contact-dialog-body">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+              <div>
+                <h3>Gmail 邮箱</h3>
+                <small>商务合作 · 资料勘误 · 收录申请</small>
+              </div>
+            </div>
+            <div class="contact-handle">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-gmail" href="mailto:xintangtang888@gmail.com">发送邮件</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+              <div>
+                <h3>Telegram 即时联络</h3>
+                <small>快速沟通 · 官网变动通知</small>
+              </div>
+            </div>
+            <div class="contact-handle">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-note-box">
+          <strong>编辑原则提示：</strong>本站坚持客观数据披露，不接受付费篡改排名或虚构测速合作；如涉及机场套餐变动或链接失效，欢迎随时反馈以便第一时间核验更新。亦可查看完整 <a href="../../contact/index.html">联系方式页面</a> 与 <a href="../../editorial-policy/index.html">编辑政策</a>。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

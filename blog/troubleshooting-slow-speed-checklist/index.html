@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检 | AI机场志</title>
+  <meta name="description" content="网页打不开、视频卡顿或延迟飙升不一定是机场故障，按本地网络、代理模式、DNS 解析、节点协议到后台占用的 6 步自检快速定位问题。">
+  <meta name="keywords" content="隐私与排错,感觉机场变慢先别急着换！从本地宽带、DNS,到节点切换的,6,步自检,机场推荐,vpn">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/blog/troubleshooting-slow-speed-checklist/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检 | AI机场志">
+  <meta property="og:description" content="网页打不开、视频卡顿或延迟飙升不一定是机场故障，按本地网络、代理模式、DNS 解析、节点协议到后台占用的 6 步自检快速定位问题。">
+  <meta property="og:url" content="https://aijichang.pro/blog/troubleshooting-slow-speed-checklist/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检 | AI机场志">
+  <meta name="twitter:description" content="网页打不开、视频卡顿或延迟飙升不一定是机场故障，按本地网络、代理模式、DNS 解析、节点协议到后台占用的 6 步自检快速定位问题。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检","description":"网页打不开、视频卡顿或延迟飙升不一定是机场故障，按本地网络、代理模式、DNS 解析、节点协议到后台占用的 6 步自检快速定位问题。","datePublished":"2026-11-30","dateModified":"2026-12-03","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"AI机场志","url":"https://aijichang.pro/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://aijichang.pro/blog/"},{"@type":"ListItem","position":3,"name":"感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检","item":"https://aijichang.pro/blog/troubleshooting-slow-speed-checklist/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span>AI机场志（aijichang.pro） · 收录 14 家实核档案 · 100 篇选购指南 · 30 篇实操教程</span>
+      <span><a href="../../ranking/value/index.html">每 GB 单价精算</a> · <a href="../../compare/index.html">2–4 家横向对比</a> · <a href="../../editorial-policy/index.html">透明编辑政策</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html" class="is-active" aria-current="page">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn contact-btn" data-contact-open aria-label="打开联络我们弹窗"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>联络我们</button>
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+        <a href="../../contact/index.html">联络我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../blog/index.html">博客文章</a></li><li aria-current="page">感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">隐私与排错</span>
+          <h1>感觉机场变慢先别急着换！从本地宽带、DNS 到节点切换的 6 步自检</h1>
+          <div class="page-meta-row">
+            <span>发布日期：2026-11-30</span>
+            <span>更新日期：2026-12-03</span>
+            <a href="../../recommend/stable/index.html">查看相关推荐专题 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          <div class="callout">
+            <div class="callout-title">核心结论速览</div>
+            <p>直接结论：超过一半的“机场突然变慢”源于本地 Wi-Fi 干扰、错误开启全局模式、DNS 缓存污染、旧版订阅未更新或后台云盘占满带宽；按这 6 步从近到远排查，3 分钟即可判断是本机配置问题还是服务商线路波动。</p>
+          </div>
+          
+          <h2 id="s1">一、先排除本机与本地宽带干扰（第 1–3 步）</h2>
+          <p>排查网络故障必须遵循<strong>“先内后外”</strong>的顺序，先确认问题不是出在自己电脑、手机或路由器上：</p>
+<ul>
+  <li><strong>第 1 步：验证本地基础网络与 Wi-Fi 切换</strong>：先关闭代理访问几个国内常规网站，或把手机切到 5G 流量做对照测试。如果关掉代理本身都很卡，或切到 5G 立刻恢复顺畅，说明瓶颈在路由器信道拥挤、光猫过热或本地宽带晚高峰拥塞。</li>
+  <li><strong>第 2 步：检查代理模式与 TUN / 系统代理冲突</strong>：确认客户端处于<strong>规则模式（Rule）</strong>而非全局模式（Global），同时检查是否误开了两个代理软件（或浏览器自带代理插件与桌面客户端叠加），多重代理套娃会导致延迟成倍恶化。</li>
+  <li><strong>第 3 步：刷新 DNS 缓存与排查 IPv6 回退</strong>：某些国内宽带开启 IPv6 后，若客户端未正确处理 IPv6 分流，可能引发海外域名解析超时。尝试在客户端中切换 Fake-IP / Redir-Host 设置、关闭无用的 IPv6 代理监听，并刷新操作系统 DNS 缓存。</li>
+</ul>
+          <h2 id="s2">二、再核查订阅、协议与后台占用（第 4–6 步）</h2>
+          <ul>
+  <li><strong>第 4 步：手动拉取最新订阅并切换地区/协议</strong>：服务商更换中转入口 IP 后，长期不更新订阅的客户端仍会傻等旧入口超时。手动点击一次“更新订阅”，随后在香港、日本、新加坡等相邻地区节点间切换，或者在 Shadowsocks、Trojan、VLESS、Hysteria 2 等不同协议节点间做横向切换对比。</li>
+  <li><strong>第 5 步：检查任务管理器与后台偷跑流量</strong>：打开系统网络监视器，确认没有云盘同步（OneDrive/iCloud/百度网盘）、系统大版本更新、游戏平台下载或视频缓存正在后台跑满你的上行/下行宽带。</li>
+  <li><strong>第 6 步：登录面板核对剩余流量与账号状态</strong>：如果所有节点同时无响应，请登录机场用户面板检查是否已达到本月流量上限、套餐是否到期、或因多台设备同时在线触发了并发上限保护。</li>
+</ul>
+          <h2 id="s3">三、何时才真的需要更换或增加备用机场？</h2>
+          <p>完成上述 6 步自检后，如果你确认本机宽带正常、订阅已最新、切换多个地区与协议后连续多天依然在晚间频繁断流，且工单长时间无人响应，那才说明当前服务商与你所在地区运营商（电信/联通/移动）的匹配度确实变差。</p>
+<p>此时不必在焦虑中盲目买大额年付，可以先借助本站 <a href="../../compare/index.html">机场横向对比工具</a> 挑选一家不同线路架构的品牌月付试水（例如从普通中转升级到 IPLC/IEPL 专线），或查阅 <a href="../../ranking/stable/index.html">稳定排行页</a> 寻找更稳健的替代方案。</p>
+
+          
+    <div class="callout" style="margin-top:1.5rem;">
+      <div class="callout-title">延伸行动与站内关联推荐</div>
+      <p style="margin-bottom:0.65rem;">读完本文后，您可以直接进入对应的 <strong>稳定优先专题</strong>、查看实核品牌深度评测或同屏横向对比：</p>
+      <div class="hero-actions" style="margin-bottom:0;">
+        <a class="btn btn-sm btn-primary" href="../../recommend/stable/index.html">稳定优先专题</a>
+        <a class="btn btn-sm btn-secondary" href="../../compare/index.html#muguang,wuyou,lingmao">横向对比相关品牌</a>
+        <a class="btn btn-sm btn-secondary" href="../../review/muguang/index.html">暮光网络评测</a><a class="btn btn-sm btn-secondary" href="../../review/wuyou/index.html">无忧评测</a><a class="btn btn-sm btn-secondary" href="../../review/lingmao/index.html">灵猫评测</a>
+      </div>
+    </div>
+
+          <h2>相关推荐阅读</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">隐私与排错</span></div>
+              <h3 class="card-title"><a href="../airport-audit-rules-explained/index.html">什么是机场审计规则？为什么禁止 BT/PT 下载与发垃圾邮件？</a></h3>
+              <div class="card-footer"><a href="../airport-audit-rules-explained/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">隐私与排错</span></div>
+              <h3 class="card-title"><a href="../2027-airport-buying-summary/index.html">2027 中文机场选购年终总结：按预算、流量与用途的完整决策树</a></h3>
+              <div class="card-footer"><a href="../2027-airport-buying-summary/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">选购指南</span></div>
+              <h3 class="card-title"><a href="../how-to-choose-airport/index.html">2027 新手怎么选机场：购买前必查 6 项指标</a></h3>
+              <div class="card-footer"><a href="../how-to-choose-airport/index.html">阅读 &rarr;</a></div>
+            </div>
+          </div>
+          
+    <nav class="pager-nav" aria-label="连续阅读导航">
+      <a class="pager-card" href="../mac-windows-mobile-sync-workflow/index.html">
+        <span class="pager-dir">&larr; 上一篇 (98/100)</span>
+        <span class="pager-title">电脑 + 手机 + 平板多端统一订阅管理与节点命名整理技巧</span>
+      </a>
+      <a class="pager-hub" href="../index.html">全部 100 篇文章</a>
+      <a class="pager-card pager-card-next" href="../2027-airport-buying-summary/index.html">
+        <span class="pager-dir">下一篇 (100/100) &rarr;</span>
+        <span class="pager-title">2027 中文机场选购年终总结：按预算、流量与用途的完整决策树</span>
+      </a>
+    </nav>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#s1">一、先排除本机与本地宽带干扰（第 1–3 步）</a></li><li><a href="#s2">二、再核查订阅、协议与后台占用（第 4–6 步）</a></li><li><a href="#s3">三、何时才真的需要更换或增加备用机场？</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../recommend/stable/index.html">进入对应场景机场推荐</a></li><li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li><li><a href="../../compare/index.html">机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台使用教程中心</a></li><li><a href="../../blog/proxy-privacy-https-basics/index.html">使用机场节点安全吗？HTTPS 端到端加密、DNS 防泄漏与账号安全常识</a></li><li><a href="../../blog/public-wifi-airport-protection/index.html">咖啡馆与酒店公共 Wi-Fi 下开启代理节点能保护隐私吗？边界说明</a></li><li><a href="../../blog/airport-audit-rules-explained/index.html">什么是机场审计规则？为什么禁止 BT/PT 下载与发垃圾邮件？</a></li><li><a href="../../blog/how-to-verify-airport-domain/index.html">机场官网打不开或疑似钓鱼站怎么办？核实官方最新入口的 4 个方法</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-dialog-head">
+        <div>
+          <h2 id="contact-dialog-title">联络我们 · 商务咨询与资料勘误</h2>
+          <p>欢迎提交机场套餐勘误、品牌评测收录申请、合规推广合作或技术交流</p>
+        </div>
+        <button type="button" class="btn btn-xs btn-glass" data-contact-close aria-label="关闭联络弹窗">关闭</button>
+      </div>
+      <div class="contact-dialog-body">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+              <div>
+                <h3>Gmail 邮箱</h3>
+                <small>商务合作 · 资料勘误 · 收录申请</small>
+              </div>
+            </div>
+            <div class="contact-handle">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-gmail" href="mailto:xintangtang888@gmail.com">发送邮件</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+              <div>
+                <h3>Telegram 即时联络</h3>
+                <small>快速沟通 · 官网变动通知</small>
+              </div>
+            </div>
+            <div class="contact-handle">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-note-box">
+          <strong>编辑原则提示：</strong>本站坚持客观数据披露，不接受付费篡改排名或虚构测速合作；如涉及机场套餐变动或链接失效，欢迎随时反馈以便第一时间核验更新。亦可查看完整 <a href="../../contact/index.html">联系方式页面</a> 与 <a href="../../editorial-policy/index.html">编辑政策</a>。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

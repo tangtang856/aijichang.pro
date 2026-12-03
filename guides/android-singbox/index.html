@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android sing-box 官方客户端导入 JSON 订阅配置指南 | AI机场志</title>
+  <meta name="description" content="教你用 Android 官方 sing-box（SFA）导入远程 JSON 订阅并开启自动更新，流畅支持 Hysteria2、TUIC 与 Reality。">
+  <meta name="keywords" content="Android,教程,客户端,订阅,Clash,Shadowrocket,sing-box">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/android-singbox/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="Android sing-box 官方客户端导入 JSON 订阅配置指南 | AI机场志">
+  <meta property="og:description" content="教你用 Android 官方 sing-box（SFA）导入远程 JSON 订阅并开启自动更新，流畅支持 Hysteria2、TUIC 与 Reality。">
+  <meta property="og:url" content="https://aijichang.pro/guides/android-singbox/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android sing-box 官方客户端导入 JSON 订阅配置指南 | AI机场志">
+  <meta name="twitter:description" content="教你用 Android 官方 sing-box（SFA）导入远程 JSON 订阅并开启自动更新，流畅支持 Hysteria2、TUIC 与 Reality。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Android sing-box 官方客户端导入 JSON 订阅配置指南","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"Android sing-box 官方客户端导入 JSON 订阅配置指南","item":"https://aijichang.pro/guides/android-singbox/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span>AI机场志（aijichang.pro） · 收录 14 家实核档案 · 100 篇选购指南 · 30 篇实操教程</span>
+      <span><a href="../../ranking/value/index.html">每 GB 单价精算</a> · <a href="../../compare/index.html">2–4 家横向对比</a> · <a href="../../editorial-policy/index.html">透明编辑政策</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn contact-btn" data-contact-open aria-label="打开联络我们弹窗"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>联络我们</button>
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+        <a href="../../contact/index.html">联络我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">Android sing-box 官方客户端导入 JSON 订阅配置指南</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Android 平台教程</span>
+          <h1>Android sing-box 官方客户端导入 JSON 订阅配置指南</h1>
+          <p class="section-subtitle">Android 版 sing-box 官方客户端（SFA）由内核作者直接维护，原生支持 Hysteria2、TUIC v5 与 VLESS Reality 等前沿协议且极其省电。只需导入机场提供的 sing-box 专用远程 JSON 订阅，即可在 Dashboard 一键开启并实时查看连接分流状态。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、为什么安卓用户越来越青睐 sing-box（SFA）</h2>
+          <p><strong>sing-box for Android（简称 SFA）</strong> 是官方原生 Kotlin 应用，直接调用底层 Go 内核，没有多余的第三方套壳开销。随着越来越多机场（如 <a href="../../review/flashleap/index.html">闪跃</a>、<a href="../../review/quanqiuyun/index.html">全球云</a>、<a href="../../review/lingdong/index.html">灵动云</a> 等）全面部署 Hysteria2 与 VLESS Reality 节点，SFA 凭借对新协议的零延迟跟进以及极低的内存占用，成为安卓端非常稳健的选择。</p>
+<ul>
+<li><strong>获取渠道：</strong>可在 Google Play 商店直接搜索 <code>sing-box</code> 安装，或前往 GitHub <code>SagerNet/sing-box</code> 官方 Releases 页面下载最新 <code>SFA-*-universal.apk</code>。</li>
+<li><strong>订阅格式要求：</strong>注意 SFA 不能直接粘贴旧版 Base64 通用订阅或 Clash YAML 链接，必须使用符合 sing-box 规范的 <strong>JSON 格式配置文件</strong>或远程 JSON 订阅 URL。</li>
+</ul>
+          <h2 id="sec-2">二、导入远程 JSON 订阅并启用代理的步骤</h2>
+          <p>准备好机场提供的 sing-box 订阅链接后，按以下流程操作：</p>
+<ol>
+<li><strong>新建配置档案：</strong>打开 sing-box App，点击底部导航栏的<strong>「Profiles（配置）」</strong>页签，再点击右下角的添加按钮，选择<strong>「Create Manually（手动创建）」</strong>。</li>
+<li><strong>填写远程订阅信息：</strong>在 <code>Name</code> 中输入机场名称；将 <code>Type</code> 切换为<strong>「Remote（远程）」</strong>；在 <code>URL</code> 栏粘贴机场后台复制的 sing-box 订阅链接。如果机场只提供 Clash 或通用订阅，需先使用支持 sing-box 1.11+ 标准的转换接口生成对应 URL。</li>
+<li><strong>开启自动更新：</strong>打开 <code>Auto Update</code> 开关，并将 <code>Auto Update Interval</code> 设为 <code>720</code>（分钟，即每 12 小时同步一次），点击右上角保存。App 会立即拉取并校验 JSON 结构。</li>
+<li><strong>激活连接并切换节点：</strong>回到<strong>「Dashboard（仪表盘）」</strong>页，确认刚才创建的档案已被勾选为活动状态，点击右下角播放按钮授予安卓系统 VPN 权限。启动后点击顶部 <strong>Groups（节点组）</strong> 展开列表，点击右上角闪电图标进行延迟测速并选择目标地区节点。</li>
+</ol>
+          <h2 id="sec-3">三、SFA 分应用控制与高级设置说明</h2>
+          <p>在 Dashboard 成功连接后，你还可以在「Settings（设置）」中针对移动网络特点做进一步优化：</p>
+<ul>
+<li><strong>按需配置每应用代理：</strong>如果配置文件本身开启了 Tun，SFA 允许在设置或配置 JSON 的 <code>inbounds.tun</code> 段中通过 <code>exclude_package</code> 排除特定安卓包名（如国内银行、打车、地图应用），让这些 App 完全绕过虚拟网卡。</li>
+<li><strong>开启内存限制选项：</strong>在「Settings」→「Core」中保持默认内存优化开启，可在中低端安卓机上避免后台长时间挂机触发系统 OOM 杀进程。</li>
+<li><strong>查看实时连接日志：</strong>遇到网页无法加载时，切到「Logs」页观察是否有红色报错，能快速区分是 DNS 解析失败、远端节点超时还是配置字段版本不匹配。</li>
+</ul>
+          <h2 id="sec-4">四、版本兼容性与常见 JSON 报错处理</h2>
+          <p>sing-box 内核迭代节奏很快，不同主版本（如 1.10、1.11 与 1.12）之间偶尔会移除已弃用的旧配置语法（例如旧版 <code>outbound</code> 规则写法或 legacy DNS 配置）。如果导入远程订阅时弹出语法校验错误，首先检查机场后台是否提供了区分版本的 sing-box 订阅选项；若机场尚未跟进最新内核字段，可以暂时在 GitHub Releases 安装对应兼容版本的 SFA，或者改用带有自动配置迁移功能的图形前端（如 Hiddify、Karing）。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/protocols-ss-trojan-hysteria2/index.html">百科：代理协议（SS / Trojan / Hy2）</a><a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">Linux</span></div>
+              <h3 class="card-title"><a href="../linux-clash-singbox/index.html">Linux（Ubuntu/Debian）命令行配置 Mihomo 与 sing-box 代理教程</a></h3>
+              <div class="card-footer"><a href="../linux-clash-singbox/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">路由器</span></div>
+              <h3 class="card-title"><a href="../openwrt-passwall/index.html">OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程</a></h3>
+              <div class="card-footer"><a href="../openwrt-passwall/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">路由器</span></div>
+              <h3 class="card-title"><a href="../openwrt-openclash/index.html">OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置</a></h3>
+              <div class="card-footer"><a href="../openwrt-openclash/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+          
+    <nav class="pager-nav" aria-label="连续阅读导航">
+      <a class="pager-card" href="../android-v2rayng/index.html">
+        <span class="pager-dir">&larr; 上一篇教程 (14/30)</span>
+        <span class="pager-title">Android v2rayNG 导入订阅、绕过大陆与分应用代理教程</span>
+      </a>
+      <a class="pager-hub" href="../index.html">全部 30 篇教程</a>
+      <a class="pager-card pager-card-next" href="../linux-clash-singbox/index.html">
+        <span class="pager-dir">下一篇教程 (16/30) &rarr;</span>
+        <span class="pager-title">Linux（Ubuntu/Debian）命令行配置 Mihomo 与 sing-box 代理教程</span>
+      </a>
+    </nav>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、为什么安卓用户越来越青睐 sing-box（SFA）</a></li><li><a href="#sec-2">二、导入远程 JSON 订阅并启用代理的步骤</a></li><li><a href="#sec-3">三、SFA 分应用控制与高级设置说明</a></li><li><a href="#sec-4">四、版本兼容性与常见 JSON 报错处理</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/protocols-ss-trojan-hysteria2/index.html">百科：代理协议（SS / Trojan / Hy2）</a></li><li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-dialog-head">
+        <div>
+          <h2 id="contact-dialog-title">联络我们 · 商务咨询与资料勘误</h2>
+          <p>欢迎提交机场套餐勘误、品牌评测收录申请、合规推广合作或技术交流</p>
+        </div>
+        <button type="button" class="btn btn-xs btn-glass" data-contact-close aria-label="关闭联络弹窗">关闭</button>
+      </div>
+      <div class="contact-dialog-body">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+              <div>
+                <h3>Gmail 邮箱</h3>
+                <small>商务合作 · 资料勘误 · 收录申请</small>
+              </div>
+            </div>
+            <div class="contact-handle">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-gmail" href="mailto:xintangtang888@gmail.com">发送邮件</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+              <div>
+                <h3>Telegram 即时联络</h3>
+                <small>快速沟通 · 官网变动通知</small>
+              </div>
+            </div>
+            <div class="contact-handle">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-note-box">
+          <strong>编辑原则提示：</strong>本站坚持客观数据披露，不接受付费篡改排名或虚构测速合作；如涉及机场套餐变动或链接失效，欢迎随时反馈以便第一时间核验更新。亦可查看完整 <a href="../../contact/index.html">联系方式页面</a> 与 <a href="../../editorial-policy/index.html">编辑政策</a>。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

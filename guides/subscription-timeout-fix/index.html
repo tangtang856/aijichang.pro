@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>机场订阅更新失败、超时或节点全部红叉的 7 步排查教程 | AI机场志</title>
+  <meta name="description" content="系统梳理 Clash、sing-box、v2rayN 与小火箭更新机场订阅报错、节点全超时或无法连接的 7 步标准排查清单，快速定位本地网络与订阅异常。">
+  <meta name="keywords" content="排错与进阶,教程,客户端,订阅,Clash,Shadowrocket,sing-box">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/subscription-timeout-fix/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="机场订阅更新失败、超时或节点全部红叉的 7 步排查教程 | AI机场志">
+  <meta property="og:description" content="系统梳理 Clash、sing-box、v2rayN 与小火箭更新机场订阅报错、节点全超时或无法连接的 7 步标准排查清单，快速定位本地网络与订阅异常。">
+  <meta property="og:url" content="https://aijichang.pro/guides/subscription-timeout-fix/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="机场订阅更新失败、超时或节点全部红叉的 7 步排查教程 | AI机场志">
+  <meta name="twitter:description" content="系统梳理 Clash、sing-box、v2rayN 与小火箭更新机场订阅报错、节点全超时或无法连接的 7 步标准排查清单，快速定位本地网络与订阅异常。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"机场订阅更新失败、超时或节点全部红叉的 7 步排查教程","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"机场订阅更新失败、超时或节点全部红叉的 7 步排查教程","item":"https://aijichang.pro/guides/subscription-timeout-fix/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span>AI机场志（aijichang.pro） · 收录 14 家实核档案 · 100 篇选购指南 · 30 篇实操教程</span>
+      <span><a href="../../ranking/value/index.html">每 GB 单价精算</a> · <a href="../../compare/index.html">2–4 家横向对比</a> · <a href="../../editorial-policy/index.html">透明编辑政策</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn contact-btn" data-contact-open aria-label="打开联络我们弹窗"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>联络我们</button>
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+        <a href="../../contact/index.html">联络我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">机场订阅更新失败、超时或节点全部红叉的 7 步排查教程</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">排错与进阶 平台教程</span>
+          <h1>机场订阅更新失败、超时或节点全部红叉的 7 步排查教程</h1>
+          <p class="section-subtitle">遇到机场订阅更新失败或节点列表全部显示超时（Timeout / 红叉），切忌盲目卸载重装客户端。只需按顺序排查「套餐有效期与流量、客户端版本协议兼容性、订阅域名直连拦截、系统时间校准、端口与安全软件冲突」这 7 个核心环节，绝大多数故障都能在 5 分钟内定位解决。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、先区分「订阅拉取失败」还是「节点连接全超时」</h2>
+          <p>很多人在报错时会笼统地觉得“机场挂了”，但实际上这两类现象的根因完全不同：</p>
+<ul>
+<li><strong>订阅更新失败（Failed to fetch / TLS handshake timeout / 403 / 404）：</strong>客户端连节点列表文件都没下载下来，常见原因包括订阅域名在国内被 DNS 污染、后台重置了订阅 Token，或者旧代理开着却断了导致走坏代理去拉订阅。</li>
+<li><strong>订阅能更新，但所有节点测速全红叉 / Timeout：</strong>说明订阅地址本身有效，问题通常出在套餐流量用尽、本机系统时间误差过大、内核版本过旧不支持新协议，或者本地防火墙/多代理端口冲突。</li>
+</ul>
+          <h2 id="sec-2">二、按顺序执行 7 步高效排错流程</h2>
+          <p>遇到无法联网时，建议严格按照由浅入深的 7 步法逐一排除，避免做无用功：</p>
+<ol>
+<li><strong>第 1 步：确认基础网络与关闭坏代理再拉订阅。</strong>先关掉客户端的系统代理和 Tun 开关，用浏览器确认访问国内网站正常。如果你开着已经断连的旧节点去点「更新订阅」，请求会钻进死胡同导致必然超时；关闭系统代理或开启客户端「更新订阅不走代理」重试。</li>
+<li><strong>第 2 步：登录机场官网核查套餐状态与最新公告。</strong>进入机场用户面板（如主域名打不开请查看官方邮件或 Telegram 频道的防失联发布页），检查三件事：套餐是否已到期、本月流量是否已耗尽、订阅链接是否因安全策略发生变更需要重新复制。</li>
+<li><strong>第 3 步：切换手机热点排查运营商/校园网/公司网封锁。</strong>很多企业内网或校园网防火墙会拦截非常规端口或屏蔽常见订阅域名。用手机开 4G/5G 热点给电脑连接，若切热点瞬间恢复正常，即可确诊是原宽带/内网限制。</li>
+<li><strong>第 4 步：校验电脑与手机的系统时间。</strong>VMess、Trojan 与 TLS 协议对时间误差极其敏感，超过 60-90 秒就会导致全节点握手失败。务必打开系统的「自动设置时间」并手动点击一次立即同步。</li>
+<li><strong>第 5 步：核对订阅格式与客户端内核版本是否匹配。</strong>把 Base64 链接直接贴进 Clash，或者用几年前停止维护的旧版 Clash for Windows 去导入包含 Hysteria2 / VLESS Reality 节点的订阅，都会报错或列表为空。请升级至仍在维护的 <strong>Clash Verge Rev（Mihomo 内核）</strong>、<strong>v2rayN</strong> 或 <strong>sing-box</strong>，详见 <a href="../../guides/subscription-basics/index.html">订阅格式识别与客户端匹配指南</a>。</li>
+<li><strong>第 6 步：检查测速地址与多软件端口冲突。</strong>部分客户端默认的测速 URL 在某些节点下响应极慢会误报超时，可把测速链接统一改为 <code>https://www.gstatic.com/generate_204</code> 或 <code>https://cp.cloudflare.com</code>。同时检查是否同时运行了两个代理工具或公司 VPN 导致本地端口和路由表冲突。</li>
+<li><strong>第 7 步：使用无代理浏览器试探订阅链接返回内容。</strong>在手机热点环境下，直接把订阅 URL 复制到浏览器地址栏打开，观察返回状态码：若返回 <code>404/401</code> 说明链接已失效需重新复制；若返回一堆加密字符或 YAML 文本，说明链接完好，可另存为文件后手动拖入客户端进行本地导入。</li>
+</ol>
+          <h2 id="sec-3">三、如何避免日后再次陷入“更新不了订阅”的死循环</h2>
+          <p>养成两个好习惯即可彻底告别焦虑：一是保存好所购机场的官方发布页地址或绑定邮箱通知，方便域名更换时第一时间获取新入口；二是平时准备一家不限时按量机场（如 <a href="../../review/feiv/index.html">飞V</a> 或其他口碑备用方案，参见 <a href="../../ranking/index.html">机场排行榜</a>）留在客户端里作为救援通道，一旦主力订阅直连受阻，切到备用节点再开启「通过代理更新主力订阅」，3 秒就能破局。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/protocols-ss-trojan-hysteria2/index.html">百科：代理协议（SS / Trojan / Hy2）</a><a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../system-time-tls-fix/index.html">解决 Trojan / VLESS / VMess 因系统时间误差导致握手失败的教程</a></h3>
+              <div class="card-footer"><a href="../system-time-tls-fix/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../lan-share-proxy/index.html">电脑开启局域网共享代理让手机、平板与电视免装软件连节点教程</a></h3>
+              <div class="card-footer"><a href="../lan-share-proxy/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../custom-rules-whitelist/index.html">自定义代理分流规则：添加白名单直连、黑名单代理与广告过滤教程</a></h3>
+              <div class="card-footer"><a href="../custom-rules-whitelist/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+          
+    <nav class="pager-nav" aria-label="连续阅读导航">
+      <a class="pager-card" href="../dual-subscription-failover/index.html">
+        <span class="pager-dir">&larr; 上一篇教程 (26/30)</span>
+        <span class="pager-title">双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程</span>
+      </a>
+      <a class="pager-hub" href="../index.html">全部 30 篇教程</a>
+      <a class="pager-card pager-card-next" href="../system-time-tls-fix/index.html">
+        <span class="pager-dir">下一篇教程 (28/30) &rarr;</span>
+        <span class="pager-title">解决 Trojan / VLESS / VMess 因系统时间误差导致握手失败的教程</span>
+      </a>
+    </nav>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、先区分「订阅拉取失败」还是「节点连接全超时」</a></li><li><a href="#sec-2">二、按顺序执行 7 步高效排错流程</a></li><li><a href="#sec-3">三、如何避免日后再次陷入“更新不了订阅”的死循环</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/protocols-ss-trojan-hysteria2/index.html">百科：代理协议（SS / Trojan / Hy2）</a></li><li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-dialog-head">
+        <div>
+          <h2 id="contact-dialog-title">联络我们 · 商务咨询与资料勘误</h2>
+          <p>欢迎提交机场套餐勘误、品牌评测收录申请、合规推广合作或技术交流</p>
+        </div>
+        <button type="button" class="btn btn-xs btn-glass" data-contact-close aria-label="关闭联络弹窗">关闭</button>
+      </div>
+      <div class="contact-dialog-body">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-gmail" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+              <div>
+                <h3>Gmail 邮箱</h3>
+                <small>商务合作 · 资料勘误 · 收录申请</small>
+              </div>
+            </div>
+            <div class="contact-handle">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-gmail" href="mailto:xintangtang888@gmail.com">发送邮件</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-head">
+              <span class="contact-icon-tg" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+              <div>
+                <h3>Telegram 即时联络</h3>
+                <small>快速沟通 · 官网变动通知</small>
+              </div>
+            </div>
+            <div class="contact-handle">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-xs btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>
+              <button type="button" class="btn btn-xs btn-secondary" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-note-box">
+          <strong>编辑原则提示：</strong>本站坚持客观数据披露，不接受付费篡改排名或虚构测速合作；如涉及机场套餐变动或链接失效，欢迎随时反馈以便第一时间核验更新。亦可查看完整 <a href="../../contact/index.html">联系方式页面</a> 与 <a href="../../editorial-policy/index.html">编辑政策</a>。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部">&uarr; 顶部</button>
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>
