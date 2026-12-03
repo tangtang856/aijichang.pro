@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南 | AI机场志</title>
+  <meta name="description" content="解析代理环境下发生 DNS 泄漏的原因、在线自测方法，以及 Mihomo 与 sing-box 中 Fake-IP 与分流 DNS 规范配置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/dns-leak-fix/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南 | AI机场志">
+  <meta property="og:description" content="解析代理环境下发生 DNS 泄漏的原因、在线自测方法，以及 Mihomo 与 sing-box 中 Fake-IP 与分流 DNS 规范配置。">
+  <meta property="og:url" content="https://aijichang.pro/guides/dns-leak-fix/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南 | AI机场志">
+  <meta name="twitter:description" content="解析代理环境下发生 DNS 泄漏的原因、在线自测方法，以及 Mihomo 与 sing-box 中 Fake-IP 与分流 DNS 规范配置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南","item":"https://aijichang.pro/guides/dns-leak-fix/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">排错与进阶 平台教程</span>
+          <h1>代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南</h1>
+          <p class="section-subtitle">DNS 泄漏意味着你虽然通过海外节点传输网页数据，但域名解析请求却偷偷发给了本地运营商，从而暴露访问意图并引发海外网站打不开或 AI 服务风控。彻底修复的关键是启用客户端内置的 Fake-IP 或分流 DNS（nameserver-policy + fallback），并在浏览器层面关闭冲突的本地安全 DNS。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、什么是 DNS 泄漏以及如何准确检测</h2>
+          <p>当你访问一个海外域名时，系统会先向 DNS 服务器查询该域名对应的 IP 地址，再建立连接。所谓 <strong>DNS 泄漏（DNS Leak）</strong>，是指在开启代理的状态下，本应交由海外加密通道解析的域名查询，却直接通过明文 UDP 53 端口发给了中国大陆本地宽带运营商（电信/联通/移动）的 DNS 服务器。</p>
+<ul>
+<li><strong>典型后果：</strong>不仅会收到被污染的错误 IP 导致海外网站加载超时，而且对地区敏感的服务（如 ChatGPT、Claude、部分跨境风控平台）会交叉比对你的出口 IP 与 DNS 出口所在地，一旦发现两者国家不一致就会直接拒绝服务。</li>
+<li><strong>三步自测方法：</strong>保持代理在「规则模式」下开启，打开浏览器访问常见的 DNS 泄漏检测工具站点（例如 <code>browserleaks.com/dns</code> 或 <code>ipleak.net</code>），执行扩展测试（Extended Test）。如果结果列表中<strong>全部显示为你的代理节点同地区或海外公共 DNS（如 Cloudflare、Google）</strong>，则说明无泄漏；如果列表中赫然出现你本地省市运营商的名称，就说明存在 DNS 泄漏需要修复。</li>
+</ul>
+          <h2 id="sec-2">二、Fake-IP 与 Redir-Host 的区别与选型建议</h2>
+          <p>在 Clash Verge Rev、Mihomo、Stash 与 OpenClash 中，<code>enhanced-mode</code> 提供两种核心 DNS 接管机制：</p>
+<ul>
+<li><strong>Fake-IP 模式（日常与软路由首选）：</strong>客户端拦截本机 DNS 请求后，立刻返回一个保留网段（如 <code>198.18.0.1/16</code>）的虚拟 IP，并在内存中建立「域名 ↔ 虚拟 IP」映射表；真正建立 TCP/UDP 连接时再根据原始域名匹配分流规则，海外域名直接交给远端代理节点去解析真实 IP。这种方式<strong>响应最快、从源头杜绝本地解析海外域名</strong>，几乎不会发生 DNS 泄漏。</li>
+<li><strong>Redir-Host 模式（适合特殊内网排错）：</strong>客户端在本地先通过上游 DNS 解析出真实 IP，再进行规则匹配。优点是抓包或 <code>ping</code> 时能看到真实 IP，不会干扰某些严格校验真实 IP 的企业客户端或游戏反作弊程序；缺点是必须严谨配置国内/海外分流 DNS，否则容易泄露或变慢。</li>
+</ul>
+          <h2 id="sec-3">三、Mihomo / Clash 规范防泄漏 DNS 配置范例</h2>
+          <p>很多机场下发的旧版配置缺少 <code>respect-rules</code> 或 <code>proxy-server-nameserver</code> 字段，容易导致 DNS 请求绕道。你可以在客户端的「DNS 覆写」中参考以下标准分流结构：</p>
+<pre><code>dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "time.*.com"
+    - "ntp.*.com"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  fallback:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN</code></pre>
+<p>这套结构的精妙之处在于：<code>proxy-server-nameserver</code> 专门用国内加密 DoH 快速解析机场节点自身的接入域名，避免“鸡生蛋”死循环；国内网站走国内 DoH 保留精准 CDN 就近加速；所有非中国 IP 或海外规则域名则由 <code>fallback</code> 与远端节点安全解析，既快又不泄漏。</p>
+          <h2 id="sec-4">四、容易被忽略的两个浏览器与系统级泄漏源</h2>
+          <p>如果改完客户端配置后测试仍然看到国内 DNS，大概率是以下两个外部干扰源在作祟：</p>
+<ol>
+<li><strong>浏览器自带的“安全 DNS（DoH）”抢跑：</strong>Chrome、Edge 与 Firefox 在「隐私和安全」中默认开启了「使用安全 DNS」。如果浏览器自己直接走 HTTPS 连到了国内公共 DoH，请求就会绕过代理客户端的本地 DNS 劫持。建议在代理期间关闭浏览器内的自定义 DoH（或将其设为“使用当前服务提供商”并由 Tun 模式统一接管）。</li>
+<li><strong>IPv6 DNS 绕道泄漏：</strong>宽带路由器分配的 IPv6 DNS 往往在仅代理 IPv4 的环境下直接泄漏查询。如果你不需要 IPv6 代理，建议在代理客户端中将 <code>ipv6</code> 保持为 <code>false</code>，或关闭操作系统网卡的高优先级 IPv6 DNS 选项，随后重启浏览器重新检测即可通过测试。</li>
+</ol>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a><a class="btn btn-sm btn-secondary" href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../dual-subscription-failover/index.html">双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程</a></h3>
+              <div class="card-footer"><a href="../dual-subscription-failover/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../subscription-timeout-fix/index.html">机场订阅更新失败、超时或节点全部红叉的 7 步排查教程</a></h3>
+              <div class="card-footer"><a href="../subscription-timeout-fix/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../system-time-tls-fix/index.html">解决 Trojan / VLESS / VMess 因系统时间误差导致握手失败的教程</a></h3>
+              <div class="card-footer"><a href="../system-time-tls-fix/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、什么是 DNS 泄漏以及如何准确检测</a></li><li><a href="#sec-2">二、Fake-IP 与 Redir-Host 的区别与选型建议</a></li><li><a href="#sec-3">三、Mihomo / Clash 规范防泄漏 DNS 配置范例</a></li><li><a href="#sec-4">四、容易被忽略的两个浏览器与系统级泄漏源</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>机场与 VPN 节点使用教程中心：全平台客户端配置指南 | AI机场志</title>
-  <meta name="description" content="涵盖 Windows、Android、iOS、macOS 及通用订阅链接基础的机场节点使用教程，手把手配置 Clash Verge Rev、Shadowrocket 与 sing-box。">
+  <title>机场与 VPN 节点使用教程中心：30 篇全平台客户端与排错指南 | AI机场志</title>
+  <meta name="description" content="涵盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、AI 编程分流、流媒体与排错共 30 篇机场节点实操配置教程。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aijichang.pro/guides/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="AI机场志">
-  <meta property="og:title" content="机场与 VPN 节点使用教程中心：全平台客户端配置指南 | AI机场志">
-  <meta property="og:description" content="涵盖 Windows、Android、iOS、macOS 及通用订阅链接基础的机场节点使用教程，手把手配置 Clash Verge Rev、Shadowrocket 与 sing-box。">
+  <meta property="og:title" content="机场与 VPN 节点使用教程中心：30 篇全平台客户端与排错指南 | AI机场志">
+  <meta property="og:description" content="涵盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、AI 编程分流、流媒体与排错共 30 篇机场节点实操配置教程。">
   <meta property="og:url" content="https://aijichang.pro/guides/">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="机场与 VPN 节点使用教程中心：全平台客户端配置指南 | AI机场志">
-  <meta name="twitter:description" content="涵盖 Windows、Android、iOS、macOS 及通用订阅链接基础的机场节点使用教程，手把手配置 Clash Verge Rev、Shadowrocket 与 sing-box。">
+  <meta name="twitter:title" content="机场与 VPN 节点使用教程中心：30 篇全平台客户端与排错指南 | AI机场志">
+  <meta name="twitter:description" content="涵盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、AI 编程分流、流媒体与排错共 30 篇机场节点实操配置教程。">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"}]}</script>
 </head>
@@ -56,43 +56,198 @@
 
     <div class="page-header">
       <div class="container">
-        <h1>全平台机场客户端使用教程中心</h1>
-        <p class="section-subtitle">买完机场套餐不会配置？选择你正在使用的设备系统，按步骤导入订阅链接并正确开启规则分流（Rule）。</p>
+        <h1>全平台机场客户端使用教程中心（共 30 篇）</h1>
+        <p class="section-subtitle">从桌面与手机入门订阅导入，到 OpenWrt 软路由、AI 固定地区绑定、Apple TV / 主机共享与 DNS 排错，按平台快速筛选。</p>
       </div>
     </div>
     <section class="section">
       <div class="container">
-        <div class="grid-3">
+        <div class="filter-bar" data-filter-bar="#guides-grid" role="group" aria-label="按平台筛选教程">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部 (30)</button>
+          <button type="button" class="filter-tab" data-filter="Windows">Windows (4)</button><button type="button" class="filter-tab" data-filter="Android">Android (3)</button><button type="button" class="filter-tab" data-filter="iOS">iOS (4)</button><button type="button" class="filter-tab" data-filter="macOS">macOS (3)</button><button type="button" class="filter-tab" data-filter="通用基础">通用基础 (1)</button><button type="button" class="filter-tab" data-filter="Linux">Linux (1)</button><button type="button" class="filter-tab" data-filter="路由器">路由器 (2)</button><button type="button" class="filter-tab" data-filter="AI 与开发">AI 与开发 (3)</button><button type="button" class="filter-tab" data-filter="流媒体与主机">流媒体与主机 (3)</button><button type="button" class="filter-tab" data-filter="排错与进阶">排错与进阶 (6)</button>
+          <span data-filter-count style="margin-left:auto;font-size:0.86rem;color:#64748b;">当前显示 30 篇</span>
+        </div>
+        <div id="guides-grid" class="grid-3">
           
-          <article class="card">
+          <article class="card" data-category="Windows">
             <div class="card-meta"><span class="badge badge-blue">Windows</span><span>更新：2026-12-03</span></div>
             <h2 class="card-title"><a href="windows/index.html">Windows 机场客户端配置教程</a></h2>
             <p>在 Windows 10 / 11 电脑上，推荐使用开源活跃的 Clash Verge Rev（基于 Mihomo 内核）或 sing-box 客户端导入机场订阅链接，配置清晰且支持现代 Hysteria 2、SS-2022、Trojan 等协议。</p>
             <div class="card-footer"><a class="btn btn-sm btn-primary" href="windows/index.html">开始配置教程</a></div>
           </article>
-          <article class="card">
+          <article class="card" data-category="Android">
             <div class="card-meta"><span class="badge badge-blue">Android</span><span>更新：2026-12-03</span></div>
             <h2 class="card-title"><a href="android/index.html">Android 安卓机场节点配置教程</a></h2>
             <p>安卓设备安装代理客户端无需海外商店账号，通过 GitHub 官方 Release 即可获取开源安装包。推荐优先使用 Clash Meta for Android（Mihomo）或 sing-box，兼容性覆盖绝大多数主流机场。</p>
             <div class="card-footer"><a class="btn btn-sm btn-primary" href="android/index.html">开始配置教程</a></div>
           </article>
-          <article class="card">
+          <article class="card" data-category="iOS">
             <div class="card-meta"><span class="badge badge-blue">iOS</span><span>更新：2026-12-03</span></div>
             <h2 class="card-title"><a href="ios/index.html">iOS 苹果手机与 iPad 机场配置教程</a></h2>
             <p>由于国区 App Store 不上架代理工具，iPhone 和 iPad 用户需使用非中国大陆地区的 Apple ID 登录 App Store 下载正版 Shadowrocket（俗称小火箭）、Loon 或 Stash，再导入机场订阅链接。</p>
             <div class="card-footer"><a class="btn btn-sm btn-primary" href="ios/index.html">开始配置教程</a></div>
           </article>
-          <article class="card">
+          <article class="card" data-category="macOS">
             <div class="card-meta"><span class="badge badge-blue">macOS</span><span>更新：2026-12-03</span></div>
             <h2 class="card-title"><a href="macos/index.html">macOS 苹果电脑机场客户端配置教程</a></h2>
             <p>在 macOS（M1/M2/M3/M4 与 Intel 芯片）上，免费开源的 Clash Verge Rev（Mihomo 内核）和商业级工具 Surge、Stash 是最常见的机场客户端选择。本文以免费通用的 Clash Verge Rev 为主讲解完整配置。</p>
             <div class="card-footer"><a class="btn btn-sm btn-primary" href="macos/index.html">开始配置教程</a></div>
           </article>
-          <article class="card">
+          <article class="card" data-category="通用基础">
             <div class="card-meta"><span class="badge badge-blue">通用基础</span><span>更新：2026-12-03</span></div>
             <h2 class="card-title"><a href="subscription-basics/index.html">机场订阅链接与分流基础教程</a></h2>
             <p>订阅链接是现代机场节点相比传统手动填写 IP/密码的最大效率优势。掌握订阅格式、定时更新与安全保护原则，能在 Windows、macOS、iOS、Android 全平台无缝复用。</p>
             <div class="card-footer"><a class="btn btn-sm btn-primary" href="subscription-basics/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Windows">
+            <div class="card-meta"><span class="badge badge-blue">Windows</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="windows-singbox/index.html">Windows 安装与配置 sing-box 图形客户端完整指南</a></h2>
+            <p>Windows 用户推荐使用 GUI.for.SingBox 或内置 sing-box 内核的图形前端，直接导入机场提供的 sing-box JSON 订阅链接即可启用 Hysteria2、TUIC 与 VLESS Reality 等现代协议。首次运行请先更新内核与规则集，再按需选择系统代理或管理员权限下的 Tun 虚拟网卡模式。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="windows-singbox/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Windows">
+            <div class="card-meta"><span class="badge badge-blue">Windows</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="windows-v2rayn/index.html">Windows 使用 v2rayN 导入机场订阅与路由设置教程</a></h2>
+            <p>v2rayN 是 Windows 平台轻量且高度可定制的开源代理客户端，同时支持 Xray-core、sing-box 与 Mihomo 多内核调度。安装 With-Core 完整版后，依次添加订阅分组、启用「自动配置系统代理」并将路由切换为「绕过大陆」，即可稳定实现国内外分流。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="windows-v2rayn/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Windows">
+            <div class="card-meta"><span class="badge badge-blue">Windows</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="windows-tun-fix/index.html">Windows Clash Verge Rev 开启 Tun 虚拟网卡模式与权限排错</a></h2>
+            <p>在 Windows 上使用 Clash Verge Rev 的 Tun 模式，必须先通过「服务模式（Service Mode）」安装后台系统服务，而不仅是临时以管理员身份启动程序。若开启后出现无网络或开关弹回，请依次排查服务运行状态、Wintun 驱动占用、Windows Defender 放行与 DNS Fake-IP 配置。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="windows-tun-fix/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="macOS">
+            <div class="card-meta"><span class="badge badge-blue">macOS</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="macos-surge/index.html">macOS Surge 客户端导入订阅、策略组与增强模式教程</a></h2>
+            <p>macOS 版 Surge 是苹果生态下的专业网络调试与代理工具，通过「从 URL 下载配置」即可直接导入机场托管配置（Managed Config）。开启「设置为系统代理」满足浏览器日常需求，开启「增强模式」则可接管终端、Docker 与不支持系统代理的桌面 App 流量。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="macos-surge/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="macOS">
+            <div class="card-meta"><span class="badge badge-blue">macOS</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="macos-stash/index.html">macOS 与 iOS 使用 Stash 同步 Clash 规则配置教程</a></h2>
+            <p>Stash 是一款完全兼容 Clash YAML 语法的苹果全平台原生客户端，macOS 与 iOS 端只需导入同一份机场 Clash 订阅即可快速上线。配合 iCloud 同步与覆写（Override）机制，可以在保留机场自动更新节点的同时，将自定义分流规则与策略偏好同步到所有苹果设备。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="macos-stash/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="iOS">
+            <div class="card-meta"><span class="badge badge-blue">iOS</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="ios-loon/index.html">iOS Loon 小风车导入订阅、插件与分流策略设置教程</a></h2>
+            <p>Loon（俗称小风车）是 iOS 平台上界面直观且插件生态丰富的代理工具，支持直接导入机场节点订阅与远程分流配置。新手先添加节点订阅并挂载一份基础分流规则，再根据需求安装去广告或流媒体解锁插件，即可在几分钟内完成全自动分流。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="ios-loon/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="iOS">
+            <div class="card-meta"><span class="badge badge-blue">iOS</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="ios-quantumultx/index.html">iOS Quantumult X（圈X）机场订阅与规则分流入门教程</a></h2>
+            <p>Quantumult X（简称圈 X）在 iOS 端需要分别配置「节点资源」与「分流规则」才能正常实现国内外分流。新手只需在「节点」栏填入机场订阅链接，在「分流」栏挂载标准分流规则集，并将右下角图标切换为彩虹分流模式即可稳定运行。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="ios-quantumultx/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="iOS">
+            <div class="card-meta"><span class="badge badge-blue">iOS</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="ios-apple-id-guide/index.html">海外 Apple ID 注册与安全下载正版代理客户端防锁机指南</a></h2>
+            <p>由于国区 App Store 未上架 Shadowrocket、Stash、Loon 等代理客户端，iOS 用户必须使用海外区（如美区或港区）Apple ID 下载正版应用。最核心的安全铁律是「只在 App Store 内切换登录，绝对不要在系统设置顶部的 iCloud 中登录任何非本人注册的共享账号」。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="ios-apple-id-guide/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Android">
+            <div class="card-meta"><span class="badge badge-blue">Android</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="android-v2rayng/index.html">Android v2rayNG 导入订阅、绕过大陆与分应用代理教程</a></h2>
+            <p>v2rayNG 是 Android 平台上最经典轻量的开源代理工具，支持 Xray 核心下的 Shadowsocks、Trojan、VMess、VLESS 与 Hysteria2 等协议。导入机场订阅后，务必在路由设置中启用「绕过局域网及大陆地址」，并合理设置分应用代理与电池无限制以防断连。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="android-v2rayng/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Android">
+            <div class="card-meta"><span class="badge badge-blue">Android</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="android-singbox/index.html">Android sing-box 官方客户端导入 JSON 订阅配置指南</a></h2>
+            <p>Android 版 sing-box 官方客户端（SFA）由内核作者直接维护，原生支持 Hysteria2、TUIC v5 与 VLESS Reality 等前沿协议且极其省电。只需导入机场提供的 sing-box 专用远程 JSON 订阅，即可在 Dashboard 一键开启并实时查看连接分流状态。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="android-singbox/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="Linux">
+            <div class="card-meta"><span class="badge badge-blue">Linux</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="linux-clash-singbox/index.html">Linux（Ubuntu/Debian）命令行配置 Mihomo 与 sing-box 代理教程</a></h2>
+            <p>在 Ubuntu/Debian 上部署命令行代理最稳妥的方式是将 Mihomo 或 sing-box 安装为 systemd 系统服务，配合本地 Web UI（如 Metacubexd）在浏览器中切换节点。日常开发既可通过导出 HTTP/SOCKS 环境变量按需代理，也可开启 Tun 模式实现系统级透明分流。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="linux-clash-singbox/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="路由器">
+            <div class="card-meta"><span class="badge badge-blue">路由器</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="openwrt-passwall/index.html">OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程</a></h2>
+            <p>在 OpenWrt 路由器上部署 PassWall，可以让家里的手机、电视、游戏主机与笔记本连上 Wi-Fi 即自动分流，彻底免去逐台安装客户端的麻烦。核心步骤包括导入机场订阅、确认 Xray/sing-box 内核完整、开启 ChinaDNS-NG 防 DNS 污染以及启用大陆白名单分流。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="openwrt-passwall/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="路由器">
+            <div class="card-meta"><span class="badge badge-blue">路由器</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="openwrt-openclash/index.html">OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置</a></h2>
+            <p>OpenClash 将强大的 Mihomo（Clash Meta）规则引擎引入 OpenWrt 路由器，非常适合需要按地区细分流媒体、AI 服务与局域网分流的家庭用户。关键配置在于正确放置 Meta 内核、选择 Fake-IP（增强）运行模式，并配合自定义上游 DNS 彻底杜绝本地 DNS 泄漏。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="openwrt-openclash/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="AI 与开发">
+            <div class="card-meta"><span class="badge badge-blue">AI 与开发</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="chatgpt-client-setup/index.html">ChatGPT 网页与 App 专用分流策略组绑定固定地区节点教程</a></h2>
+            <p>稳定使用 ChatGPT 网页版与官方 App 的核心，是把 OpenAI 相关域名单独划分到独立策略组并手动绑定美国、日本或新加坡等受支持地区的干净节点，彻底避开自动测速频繁跳 IP 或误走香港节点。配合清理浏览器缓存与开启客户端 Tun/全局规则模式，即可避免 403 与地区拦截报错。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="chatgpt-client-setup/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="AI 与开发">
+            <div class="card-meta"><span class="badge badge-blue">AI 与开发</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="claude-cursor-proxy/index.html">Claude、Cursor 与 VS Code AI 编程插件代理配置实操指南</a></h2>
+            <p>Claude 与 Cursor 对出口 IP 纯净度和地区一致性的要求远高于普通网页浏览，必须为其配置独立的固定节点分流并启用 Tun 模式接管 IDE 后台进程。针对 Cursor 偶发流式输出中断，还需在编辑器设置中调整代理地址与关闭冲突的 HTTP/2 复用选项。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="claude-cursor-proxy/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="AI 与开发">
+            <div class="card-meta"><span class="badge badge-blue">AI 与开发</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="git-npm-pip-proxy/index.html">开发者终端代理设置：Git、npm、pip、Docker 与 Homebrew 加速教程</a></h2>
+            <p>即使电脑开启了浏览器系统代理，大多数命令行工具默认仍会直连网络导致克隆仓库或拉取依赖超时。最通用的方法是在当前终端导出 HTTP/SOCKS 环境变量，或分别为 Git、npm、pip 与 Docker 守护进程配置本地代理端口（如 127.0.0.1:7897）。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="git-npm-pip-proxy/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="流媒体与主机">
+            <div class="card-meta"><span class="badge badge-blue">流媒体与主机</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="netflix-disney-rules/index.html">Netflix 与 Disney+ 流媒体分流规则分组与 4K 播放排查教程</a></h2>
+            <p>顺畅观看 Netflix 与 Disney+ 地区限定片库，必须为流媒体单独设置策略组并绑定标注「原生解锁」的新加坡、台湾、日本或香港节点，同时避免流媒体流量与普通浏览共用自动切换组。若只能看 1080P 而无法开启 4K，除了检查节点带机量与路由，还需确认浏览器 DRM 级别与显示器 HDCP 2.2 支持。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="netflix-disney-rules/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="流媒体与主机">
+            <div class="card-meta"><span class="badge badge-blue">流媒体与主机</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="apple-tv-proxy/index.html">Apple TV（tvOS）使用 Shadowrocket / Stash 配置机场节点观影教程</a></h2>
+            <p>自 tvOS 17 原生开放系统级 VPN 接口后，Apple TV 4K 不再必须依赖旁路由才能走机场节点，直接在外区 App Store 安装 Stash、Shadowrocket 或 Loon 即可本机分流。通过 iCloud 同步或手机局域网扫码导入机场订阅，即可流畅观看 Netflix、Disney+ 与 YouTube 4K HDR。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="apple-tv-proxy/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="流媒体与主机">
+            <div class="card-meta"><span class="badge badge-blue">流媒体与主机</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="ps5-switch-proxy/index.html">PS5、Xbox 与 Nintendo Switch 通过局域网代理共享机场节点教程</a></h2>
+            <p>PS5、Nintendo Switch 与 Xbox 均无法直接安装代理软件，但只要在同局域网的电脑上打开代理客户端的「允许局域网连接」，并在主机网络设置中手动填入电脑内网 IP 与代理端口，就能立即通过机场节点加速游戏下载、商城访问与系统更新。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="ps5-switch-proxy/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="dns-leak-fix/index.html">代理环境下 DNS 泄漏检测与 Fake-IP / Redir-Host 正确配置指南</a></h2>
+            <p>DNS 泄漏意味着你虽然通过海外节点传输网页数据，但域名解析请求却偷偷发给了本地运营商，从而暴露访问意图并引发海外网站打不开或 AI 服务风控。彻底修复的关键是启用客户端内置的 Fake-IP 或分流 DNS（nameserver-policy + fallback），并在浏览器层面关闭冲突的本地安全 DNS。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="dns-leak-fix/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="dual-subscription-failover/index.html">双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程</a></h2>
+            <p>任何单一机场都无法保证全年零维护，最成熟的高可用架构是「一家月付主力专线 + 一家不限时按量备用（如飞V）」。通过客户端的 Proxy Providers 聚合两份订阅并设置 fallback 故障转移策略组，主力节点一旦波动即可在几秒内自动切到备用线路，无需手动翻找订阅。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="dual-subscription-failover/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="subscription-timeout-fix/index.html">机场订阅更新失败、超时或节点全部红叉的 7 步排查教程</a></h2>
+            <p>遇到机场订阅更新失败或节点列表全部显示超时（Timeout / 红叉），切忌盲目卸载重装客户端。只需按顺序排查「套餐有效期与流量、客户端版本协议兼容性、订阅域名直连拦截、系统时间校准、端口与安全软件冲突」这 7 个核心环节，绝大多数故障都能在 5 分钟内定位解决。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="subscription-timeout-fix/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="system-time-tls-fix/index.html">解决 Trojan / VLESS / VMess 因系统时间误差导致握手失败的教程</a></h2>
+            <p>VMess 协议内置时间戳防重放校验，误差超过约 90 秒会直接拒连；Trojan 与 VLESS Reality 依赖 TLS 证书有效期与握手时钟，系统日期错误同样会触发证书无效报错。在各平台开启自动 NTP 时间同步（优先搭配国内高可用 NTP 源）即可立刻恢复全部节点握手。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="system-time-tls-fix/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="lan-share-proxy/index.html">电脑开启局域网共享代理让手机、平板与电视免装软件连节点教程</a></h2>
+            <p>当你手头的 iPhone 暂无海外 Apple ID，或者智能电视、Kindle、工作测试机不方便安装代理 App 时，只需在一台已连好机场的电脑上开启「允许局域网连接」，然后在移动设备的 Wi-Fi 高级选项中填入电脑的局域网 IP 和代理端口，即可零门槛共享电脑的规则分流能力。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="lan-share-proxy/index.html">开始配置教程</a></div>
+          </article>
+          <article class="card" data-category="排错与进阶">
+            <div class="card-meta"><span class="badge badge-blue">排错与进阶</span><span>更新：2026-12-03</span></div>
+            <h2 class="card-title"><a href="custom-rules-whitelist/index.html">自定义代理分流规则：添加白名单直连、黑名单代理与广告过滤教程</a></h2>
+            <p>机场自带的分流规则很难 100% 贴合每个人的工作与生活习惯，学会用「覆写（Override / Merge）」在规则顶部插入自定义条目，就能在不被订阅更新覆盖的前提下，精准实现公司内网直连、冷门海外网站强制走代理以及屏蔽指定跟踪域名。</p>
+            <div class="card-footer"><a class="btn btn-sm btn-primary" href="custom-rules-whitelist/index.html">开始配置教程</a></div>
           </article>
         </div>
       </div>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程 | AI机场志</title>
+  <meta name="description" content="教你利用 Clash/Mihomo Proxy Providers 聚合两家机场订阅，搭配主力专线套餐与飞V 不限时按量备用套餐，配置自动故障转移实现断网 3 秒无感切换。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/dual-subscription-failover/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程 | AI机场志">
+  <meta property="og:description" content="教你利用 Clash/Mihomo Proxy Providers 聚合两家机场订阅，搭配主力专线套餐与飞V 不限时按量备用套餐，配置自动故障转移实现断网 3 秒无感切换。">
+  <meta property="og:url" content="https://aijichang.pro/guides/dual-subscription-failover/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程 | AI机场志">
+  <meta name="twitter:description" content="教你利用 Clash/Mihomo Proxy Providers 聚合两家机场订阅，搭配主力专线套餐与飞V 不限时按量备用套餐，配置自动故障转移实现断网 3 秒无感切换。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程","item":"https://aijichang.pro/guides/dual-subscription-failover/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">排错与进阶 平台教程</span>
+          <h1>双机场订阅热备配置：主力专线 + 飞V 不限时 3 秒切换教程</h1>
+          <p class="section-subtitle">任何单一机场都无法保证全年零维护，最成熟的高可用架构是「一家月付主力专线 + 一家不限时按量备用（如飞V）」。通过客户端的 Proxy Providers 聚合两份订阅并设置 fallback 故障转移策略组，主力节点一旦波动即可在几秒内自动切到备用线路，无需手动翻找订阅。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、为什么要搭建「主力月付 + 备用不限时」双活架构</h2>
+          <p>对于每天依赖海外文档、AI 编程工具、跨国会议或高频交易的职场人而言，最尴尬的时刻莫过于开会或赶项目时，手头唯一的一家机场恰好遇到上游专线割接或入口维护。此时再去注册新机场、支付买套餐、导入订阅，少说也要耽误半小时。</p>
+<ul>
+<li><strong>高性价比组合思路：</strong>主力选择稳定性高、带宽充裕的月付专线机场（例如 <a href="../../review/breezenet/index.html">微风网络</a>、<a href="../../review/muguang/index.html">暮光网络</a>、<a href="../../review/feimaoyun/index.html">飞猫云</a> 等，可根据预算参考 <a href="../../recommend/index.html">按需机场选型推荐</a>）；备用则选择<strong>不限时按量计费</strong>的机场（如 <a href="../../review/feiv/index.html">飞V</a> 等一次性买断流量不过期的方案）。</li>
+<li><strong>为什么备用必须选不限时：</strong>备用机场平时 95% 的时间几乎零消耗，如果买两份月付套餐非常浪费；而不限时流量包买一次可以躺着放一整年，只在主力临时维护、特殊时期波动或主力单月流量见底时顶上，综合成本极低。</li>
+</ul>
+          <h2 id="sec-2">二、方案一：桌面端直接双 Profile 一键秒切（零代码）</h2>
+          <p>如果你不想编辑 YAML 代码，在 Clash Verge Rev、Stash、v2rayN 或 Shadowrocket 中也可以非常轻松地实现 3 秒手动热备：</p>
+<ol>
+<li>在客户端的「订阅（Profiles）」列表中，同时导入你的主力机场订阅与备用 <a href="../../review/feiv/index.html">飞V</a> 订阅，并分别清晰命名为 <code>01-主力专线</code> 与 <code>02-飞V不限时备用</code>。</li>
+<li>平时保持 <code>01-主力专线</code> 为激活状态，同时为 <code>02-飞V不限时备用</code> 开启每周自动更新，确保备用节点列表永远是最新鲜、未过期的。</li>
+<li>一旦发现主力节点大面积超时或延迟飙升，只需点开客户端订阅页，鼠标单击切换激活 <code>02-飞V不限时备用</code>，内核重载不到 3 秒即可恢复全网畅通，会议和代码推送完全不受中断影响。</li>
+</ol>
+          <h2 id="sec-3">三、方案二：用 Proxy Providers + Fallback 实现全自动故障转移</h2>
+          <p>如果你希望连手动点击都省掉，可以借助 Mihomo（Clash Verge Rev / OpenClash）或 Stash 原生支持的 <code>proxy-providers</code> 与 <code>fallback</code> 策略组，把两家机场合并到同一套配置文件里：</p>
+<pre><code>proxy-providers:
+  Primary_Airport:
+    type: http
+    url: "这里填入你的主力机场Clash订阅链接"
+    interval: 43200
+    path: ./providers/primary.yaml
+    health-check:
+      enable: true
+      interval: 180
+      url: https://www.gstatic.com/generate_204
+  Backup_FeiV:
+    type: http
+    url: "这里填入你的飞V不限时Clash订阅链接"
+    interval: 86400
+    path: ./providers/feiv.yaml
+    health-check:
+      enable: true
+      interval: 300
+      url: https://www.gstatic.com/generate_204
+
+proxy-groups:
+  - name: "主力节点池"
+    type: url-test
+    use:
+      - Primary_Airport
+    interval: 180
+    tolerance: 50
+  - name: "备用节点池"
+    type: url-test
+    use:
+      - Backup_FeiV
+    interval: 300
+  - name: "自动热备出口"
+    type: fallback
+    proxies:
+      - 主力节点池
+      - 备用节点池
+    url: https://www.gstatic.com/generate_204
+    interval: 60</code></pre>
+<p><strong>原理解析：</strong><code>fallback</code> 策略组会严格按照列表顺序优先使用排在第一位的 <code>主力节点池</code>（因此平时一滴备用流量都不会误消耗）；只有当健康检查检测到主力节点池不可用时，才会立即无缝顶上 <code>备用节点池</code>；等主力专线恢复正常后，下一个健康检查周期又会自动切回主力。</p>
+          <h2 id="sec-4">四、双订阅配置的两条避坑提醒</h2>
+          <p>第一，<strong>不要用 <code>url-test</code> 直接把主力和备用混在同一个组里</strong>，否则只要某天备用节点延迟比主力低了几毫秒，你的日常大流量视频就会默默耗光昂贵的不限时备用流量，务必用 <code>fallback</code> 维持主备优先级。第二，定期每两个月手动切到备用订阅做一次真连接抽检，确认账户状态和订阅域名依然有效，真正做到“养兵千日，用兵一时”。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/iplc-iepl/index.html">百科：IPLC / IEPL 专线</a><a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../subscription-timeout-fix/index.html">机场订阅更新失败、超时或节点全部红叉的 7 步排查教程</a></h3>
+              <div class="card-footer"><a href="../subscription-timeout-fix/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../system-time-tls-fix/index.html">解决 Trojan / VLESS / VMess 因系统时间误差导致握手失败的教程</a></h3>
+              <div class="card-footer"><a href="../system-time-tls-fix/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">排错与进阶</span></div>
+              <h3 class="card-title"><a href="../lan-share-proxy/index.html">电脑开启局域网共享代理让手机、平板与电视免装软件连节点教程</a></h3>
+              <div class="card-footer"><a href="../lan-share-proxy/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、为什么要搭建「主力月付 + 备用不限时」双活架构</a></li><li><a href="#sec-2">二、方案一：桌面端直接双 Profile 一键秒切（零代码）</a></li><li><a href="#sec-3">三、方案二：用 Proxy Providers + Fallback 实现全自动故障转移</a></li><li><a href="#sec-4">四、双订阅配置的两条避坑提醒</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/iplc-iepl/index.html">百科：IPLC / IEPL 专线</a></li><li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

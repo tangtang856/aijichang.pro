@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议 | AI机场志</title>
+  <meta name="description" content="解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/blog/midjourney-discord-proxy-tips/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议 | AI机场志">
+  <meta property="og:description" content="解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。">
+  <meta property="og:url" content="https://aijichang.pro/blog/midjourney-discord-proxy-tips/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议 | AI机场志">
+  <meta name="twitter:description" content="解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议","description":"解决 Discord 客户端反复转圈、WebSocket 掉线以及 Midjourney 高清出图裂图问题，解析网关长连接与 CDN 媒体分流的协同配置。","datePublished":"2026-10-22","dateModified":"2026-12-03","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"AI机场志","url":"https://aijichang.pro/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://aijichang.pro/blog/"},{"@type":"ListItem","position":3,"name":"Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议","item":"https://aijichang.pro/blog/midjourney-discord-proxy-tips/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html" class="is-active" aria-current="page">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../blog/index.html">博客文章</a></li><li aria-current="page">Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">AI 与办公</span>
+          <h1>Midjourney 与 Discord 频繁重连？兼顾图片加载与稳定的节点建议</h1>
+          <div class="page-meta-row">
+            <span>发布日期：2026-10-22</span>
+            <span>更新日期：2026-12-03</span>
+            <a href="../../recommend/ai/index.html">查看相关推荐专题 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          <div class="callout">
+            <div class="callout-title">核心结论速览</div>
+            <p>直接结论：Discord 依赖持久 WebSocket 网关维持在线状态，而 Midjourney 的四宫格与高清大图托管在海外媒体 CDN，两者同时要求低断流率与足够带宽。选节点时应避开频繁切线的自动负载均衡，改用稳定的香港、日本或新加坡专线节点，并确保 Discord 语音与媒体域名均纳入代理规则。</p>
+          </div>
+          
+          <h2 id="s1">一、为什么 Discord 会“能发消息却看不到 Midjourney 图片”？</h2>
+          <p>很多设计师在使用 Midjourney 网页版或 Discord 桌面端时，常遇到左侧频道能刷新文字指令，右侧生成的渲染图却一直灰屏转圈，甚至隔几分钟顶部就弹出 <code>RTC Connecting</code> 或 <code>Connecting...</code> 断线重连提示。这背后的根源在于 Discord 将<strong>文字指令信令（gateway.discord.gg）</strong>、<strong>语音视频媒体（UDP）</strong>与<strong>图片附件 CDN（cdn.discordapp.com / media.discordapp.net）</strong>拆分在不同域名和传输协议上。</p>
+        <p>如果代理规则集过旧，漏掉了 Discord 媒体 CDN 域名，或者使用的节点对长连接 WebSocket 存在静默超时回收机制，就会出现聊天不断但图片加载极慢，或是闲置几分钟就强制重新握手的糟糕体验。</p>
+          <h2 id="s2">二、让 Midjourney 与 Discord 同时丝滑的节点与分流要点</h2>
+          <ul>
+          <li><strong>长连接稳定性优先于地区“花哨度”</strong>：Midjourney 与 Discord 对地区不像 Claude 那样严苛，香港、台湾、新加坡、日本与美西节点均可正常登录使用。优先挑选丢包率低、晚高峰不抽风的专线或优质优化节点（如飞猫云、暮光网络、跨界或萤火虫的亚太/美西节点）。</li>
+          <li><strong>确保客户端支持并开启 UDP 转发</strong>：虽然出图本身走 TCP/HTTPS，但如果你同时需要在 Discord 语音房开会或使用屏幕共享，务必选择支持完整 UDP 转发的协议（如 Shadowsocks、Trojan 或 Hysteria 2），并在客户端配置中确认 <code>udp: true</code>。</li>
+          <li><strong>检查客户端是否接管了 Discord 桌面程序</strong>：Windows 与 macOS 版 Discord 客户端有时不会自动继承系统 HTTP 代理，导致网页版能打开而桌面端卡在 <code>Checking for updates</code>。最省心的方案是在客户端开启 TUN 模式，彻底接管桌面进程与媒体下载线程。</li>
+          <li><strong>留意高清出图与参考图上传的流量消耗</strong>：高频调用 Upscale（放大）和浏览器反复加载高清图库（Showcase）会持续消耗下行带宽，设计工作室用户应关注套餐的真实 <a href="../../glossary/traffic-multiplier/index.html">流量倍率</a>，避免高倍率节点快速消耗月配额。</li>
+        </ul>
+          <h2 id="s3">三、网页版 Midjourney 的额外风控提示</h2>
+          <p>如今越来越多创作者直接使用 <code>midjourney.com</code> 网页端生图，其前端托管在 Cloudflare 之后。若频繁切换高污染出口 IP，容易在每次刷新时反复弹出人机校验打断批量作图。建议将 <code>discord.com</code>、<code>discordapp.com</code> 与 <code>midjourney.com</code> 绑定至同一固定策略组，兼顾登录会话一致性与高清出图加载效率。</p>
+
+          <h2>相关推荐阅读</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">AI 与办公</span></div>
+              <h3 class="card-title"><a href="../cross-border-ecommerce-ip-basics/index.html">跨境电商运营为什么对共享机场 IP 敏感？日常查资料与店铺登录隔离原则</a></h3>
+              <div class="card-footer"><a href="../cross-border-ecommerce-ip-basics/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">AI 与办公</span></div>
+              <h3 class="card-title"><a href="../perplexity-ai-search-network/index.html">Perplexity AI 联网检索加速指南：选日新美欧哪个节点更快？</a></h3>
+              <div class="card-footer"><a href="../perplexity-ai-search-network/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">AI 与办公</span></div>
+              <h3 class="card-title"><a href="../openai-api-developer-routing/index.html">开发者调用 OpenAI / Anthropic API 时如何避免代理断连与超时？</a></h3>
+              <div class="card-footer"><a href="../openai-api-developer-routing/index.html">阅读 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#s1">一、为什么 Discord 会“能发消息却看不到 Midjourney 图片”？</a></li><li><a href="#s2">二、让 Midjourney 与 Discord 同时丝滑的节点与分流要点</a></li><li><a href="#s3">三、网页版 Midjourney 的额外风控提示</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../recommend/ai/index.html">进入对应场景机场推荐</a></li><li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li><li><a href="../../compare/index.html">机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台使用教程中心</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

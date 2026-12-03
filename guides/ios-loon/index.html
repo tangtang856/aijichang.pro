@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iOS Loon 小风车导入订阅、插件与分流策略设置教程 | AI机场志</title>
+  <meta name="description" content="详细介绍 iOS 代理工具 Loon（小风车）的机场节点订阅导入、远程分流规则配置、插件模块安装与策略组分组管理实操步骤。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/ios-loon/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="iOS Loon 小风车导入订阅、插件与分流策略设置教程 | AI机场志">
+  <meta property="og:description" content="详细介绍 iOS 代理工具 Loon（小风车）的机场节点订阅导入、远程分流规则配置、插件模块安装与策略组分组管理实操步骤。">
+  <meta property="og:url" content="https://aijichang.pro/guides/ios-loon/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="iOS Loon 小风车导入订阅、插件与分流策略设置教程 | AI机场志">
+  <meta name="twitter:description" content="详细介绍 iOS 代理工具 Loon（小风车）的机场节点订阅导入、远程分流规则配置、插件模块安装与策略组分组管理实操步骤。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"iOS Loon 小风车导入订阅、插件与分流策略设置教程","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"iOS Loon 小风车导入订阅、插件与分流策略设置教程","item":"https://aijichang.pro/guides/ios-loon/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">iOS Loon 小风车导入订阅、插件与分流策略设置教程</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">iOS 平台教程</span>
+          <h1>iOS Loon 小风车导入订阅、插件与分流策略设置教程</h1>
+          <p class="section-subtitle">Loon（俗称小风车）是 iOS 平台上界面直观且插件生态丰富的代理工具，支持直接导入机场节点订阅与远程分流配置。新手先添加节点订阅并挂载一份基础分流规则，再根据需求安装去广告或流媒体解锁插件，即可在几分钟内完成全自动分流。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、Loon 的配置逻辑：节点、规则与插件分离</h2>
+          <p>与 Shadowrocket 偏向“单列表一键连接”不同，<strong>Loon</strong> 采用了非常清晰的模块化架构，将「节点订阅」「策略组」「分流规则」和「功能插件」拆分为独立页签。这种设计的好处在于：当你更换机场或同时使用多家机场（例如主力用 <a href="../../review/kuajie/index.html">跨界</a>，备用配 <a href="../../review/feiv/index.html">飞V</a>）时，只需要增删节点订阅，原本辛苦调好的分流规则和插件完全不需要重新配置。</p>
+<p>在开始前，请确认已在海外区 App Store 购买并下载了正版 Loon（如需下载指引可参考 <a href="../../guides/ios/index.html">iOS 代理客户端使用总览</a>）。</p>
+          <h2 id="sec-2">二、导入机场订阅与配置基础分流规则</h2>
+          <p>打开 Loon 客户端，按照下面四步完成基础联网配置：</p>
+<ol>
+<li><strong>添加节点订阅：</strong>点击底部导航栏「配置」→「节点」→「订阅」，点击右上角 <code>+</code> 号。在「别名」填入机场名字，在「URL」中粘贴机场后台复制的通用订阅或 Loon 专用订阅链接，开启「自动更新」并点击右上角保存，随后下拉刷新拉取全部节点。</li>
+<li><strong>导入完整配置（适合懒人一键起步）：</strong>如果你不想手动逐条创建策略组，也可以在「配置」页点击顶部当前配置名，选择「从 URL 下载配置」，导入机场官方提供的一体化 Loon 托管配置，系统会自动一次性生成策略组与规则。</li>
+<li><strong>检查运行模式：</strong>回到底部「仪表盘」页，确保顶部的运行模式选择为<strong>「自动分流」</strong>（切勿长期停留在「全局代理」，否则国内 App 加载变慢且浪费节点流量）。</li>
+<li><strong>启动连接并测速：</strong>打开仪表盘右上角总开关，首次启动会提示添加 VPN 配置，点击「允许」并验证面容 ID。随后进入「策略」页，点击测速按钮筛选低延迟节点。</li>
+</ol>
+          <h2 id="sec-3">三、配置策略组与安装实用插件（Plugin）</h2>
+          <p>Loon 最受 iOS 用户欢迎的功能之一就是开箱即用的<strong>插件（Plugin）</strong>生态，支持一键安装去开屏广告、流媒体解锁检测、网络信息面板等扩展功能：</p>
+<ul>
+<li><strong>安装插件步骤：</strong>进入「配置」→「插件」，点击右上角 <code>+</code> 号粘贴可信开源仓库的 <code>.plugin</code> 链接，或者直接在 Safari 中点击 Loon 插件一键安装链接唤起 App。</li>
+<li><strong>开启 MITM 与脚本权限：</strong>部分界面净化或重定向类插件依赖 HTTPS 解密（MITM），需要进入「配置」→「MITM」生成本地 CA 证书，前往 iOS「设置」→「通用」→「VPN 与设备管理」安装描述文件，并在「关于本机」→「证书信任设置」中手动开启对该证书的完全信任。</li>
+<li><strong>为 AI 与流媒体建立专属策略组：</strong>在「策略」页新建名为 <code>AI Services</code> 或 <code>Streaming</code> 的手动选择（Select）策略组，仅勾选支持对应地区的原生节点，再在「分流」页将 OpenAI、Claude 或 Netflix 规则集指向该策略组，即可防止自动测速切到香港等受限地区。</li>
+</ul>
+          <h2 id="sec-4">四、日常排错与省电优化建议</h2>
+          <p>iOS 后台内存对代理扩展（Network Extension）有严格上限（通常为 50MB 左右）。如果发现 Loon 偶尔在锁屏或切换 Wi-Fi/5G 时断开，请检查是否挂载了过多体积庞大的去广告规则或几十万条域名列表。保持规则集精简、避免同时启用多个功能重叠的脚本插件，并开启「配置」→「常规」中的按需连接（On-Demand），能够显著提升 iPhone 续航与断网自动重连的可靠性。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a><a class="btn btn-sm btn-secondary" href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">iOS</span></div>
+              <h3 class="card-title"><a href="../ios-quantumultx/index.html">iOS Quantumult X（圈X）机场订阅与规则分流入门教程</a></h3>
+              <div class="card-footer"><a href="../ios-quantumultx/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">iOS</span></div>
+              <h3 class="card-title"><a href="../ios-apple-id-guide/index.html">海外 Apple ID 注册与安全下载正版代理客户端防锁机指南</a></h3>
+              <div class="card-footer"><a href="../ios-apple-id-guide/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">Android</span></div>
+              <h3 class="card-title"><a href="../android-v2rayng/index.html">Android v2rayNG 导入订阅、绕过大陆与分应用代理教程</a></h3>
+              <div class="card-footer"><a href="../android-v2rayng/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、Loon 的配置逻辑：节点、规则与插件分离</a></li><li><a href="#sec-2">二、导入机场订阅与配置基础分流规则</a></li><li><a href="#sec-3">三、配置策略组与安装实用插件（Plugin）</a></li><li><a href="#sec-4">四、日常排错与省电优化建议</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../glossary/native-ip-and-unlock/index.html">百科：原生 IP 与解锁</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

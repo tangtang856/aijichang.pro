@@ -23,7 +23,7 @@
 1. 在 Bing Webmaster Tools 左侧进入 **Sitemaps**。
 2. 点击 **Submit sitemap**，填入：
    `https://aijichang.pro/sitemap-index.xml`
-3. 等待抓取完成，核对已发现 URL 数量与本站 67 个可索引页面一致（`404.html` 已被排除在 Sitemap 外）。
+3. 等待抓取完成，核对已发现 URL 数量与本站 187 个可索引页面一致（`404.html` 已被排除在 Sitemap 外）。
 
 ---
 

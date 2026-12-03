@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程 | AI机场志</title>
+  <meta name="description" content="详解 OpenWrt 软路由下使用 PassWall 导入机场节点订阅、配置 ChinaDNS-NG 防污染、设定分流规则与局域网设备全自动无感科学上网。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/guides/openwrt-passwall/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程 | AI机场志">
+  <meta property="og:description" content="详解 OpenWrt 软路由下使用 PassWall 导入机场节点订阅、配置 ChinaDNS-NG 防污染、设定分流规则与局域网设备全自动无感科学上网。">
+  <meta property="og:url" content="https://aijichang.pro/guides/openwrt-passwall/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程 | AI机场志">
+  <meta name="twitter:description" content="详解 OpenWrt 软路由下使用 PassWall 导入机场节点订阅、配置 ChinaDNS-NG 防污染、设定分流规则与局域网设备全自动无感科学上网。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"zh-CN"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://aijichang.pro/guides/"},{"@type":"ListItem","position":3,"name":"OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程","item":"https://aijichang.pro/guides/openwrt-passwall/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">路由器 平台教程</span>
+          <h1>OpenWrt 软路由 PassWall 导入机场订阅实现全家分流教程</h1>
+          <p class="section-subtitle">在 OpenWrt 路由器上部署 PassWall，可以让家里的手机、电视、游戏主机与笔记本连上 Wi-Fi 即自动分流，彻底免去逐台安装客户端的麻烦。核心步骤包括导入机场订阅、确认 Xray/sing-box 内核完整、开启 ChinaDNS-NG 防 DNS 污染以及启用大陆白名单分流。</p>
+          <div class="page-meta-row">
+            <span>最后更新：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">还没选好机场？看新手推荐 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          
+          <h2 id="sec-1">一、OpenWrt 软路由部署 PassWall 前的硬件与固件核查</h2>
+          <p>相比在单台设备上运行代理软件，在 <strong>OpenWrt</strong> 软路由（如 X86 小主机、R4S/R5S/R6S 等 ARM 软路由）或高性能硬路由上配置 <strong>PassWall</strong>，能够将整个家庭局域网纳入统一分流管理。尤其适合 Apple TV、PS5、Switch 以及不方便装软件的智能电视。</p>
+<ul>
+<li><strong>核对核心组件：</strong>登录 OpenWrt 后台（常见管理地址为 <code>192.168.1.1</code> 或 <code>192.168.100.1</code>），进入「服务」→「PassWall」→「组件更新」，确认 <code>xray</code>、<code>sing-box</code>、<code>chinadns-ng</code> 以及 <code>geosite/geoip</code> 规则文件均已正确安装。</li>
+<li><strong>性能提醒：</strong>开启全局加密转发对路由器 CPU 单核性能有一定要求，建议软路由至少具备双核 ARM64 或 X86 处理器，且搭配路由稳定、中转延迟低的服务商（如 <a href="../../review/breezenet/index.html">微风网络</a>、<a href="../../review/muguang/index.html">暮光网络</a> 等专线节点，关于专线特性可参阅 <a href="../../glossary/iplc-iepl/index.html">IPLC 与 IEPL 专线原理解析</a>）。</li>
+</ul>
+          <h2 id="sec-2">二、在 PassWall 中导入机场订阅与更新节点</h2>
+          <p>完成基础检查后，按以下步骤将机场订阅接入 PassWall：</p>
+<ol>
+<li><strong>添加订阅条目：</strong>进入 PassWall 顶部标签页<strong>「节点订阅」</strong>，点击页面下方的「添加」按钮。</li>
+<li><strong>填写订阅参数：</strong>勾选「启用」，在「机场名称」中填入易识别的备注，在「订阅地址」栏粘贴机场后台的通用订阅（Base64/V2Ray）链接。如果机场包含 Hysteria2 或 TUIC 节点，请将「节点类型」保持自动识别或对应选择 <code>sing-box</code> 解析支持。</li>
+<li><strong>过滤无效信息节点：</strong>在「过滤关键字」中可按需填入 <code>剩余流量|套餐到期|官网|重置</code> 等关键词并选择「丢弃匹配节点」，保持节点列表干净。开启「自动更新」并设定每天凌晨执行一次。</li>
+<li><strong>手动拉取与延迟测试：</strong>点击「保存并应用」，随后点击「手动订阅」按钮拉取节点列表。切换到「节点列表」页，点击「Ping」或「URL Test」筛选出低延迟、可用的主力线路。</li>
+</ol>
+          <h2 id="sec-3">三、基本设置、DNS 防污染与分流模式配置</h2>
+          <p>节点拉取完毕后，回到 PassWall 的<strong>「基本设置」</strong>页完成核心分流与 DNS 配置，这一步直接决定全家上网是否流畅：</p>
+<ul>
+<li><strong>节点分配：</strong>在「主要」页签中勾选「主开关」，将「TCP 节点」选定为你测速筛选出的主力节点；「UDP 节点」一般选择「与 TCP 节点相同」，以便支持 QUIC、语音通话与联机游戏。</li>
+<li><strong>DNS 分流防污染：</strong>切换到「DNS」页签，将「过滤模式」设为<strong>「通过代理请求 DNS」</strong>或启用 <strong>ChinaDNS-NG</strong> 模式。国内 DNS 保持 ISP 自动获取或填写 <code>223.5.5.5</code>，远程 DNS 填写 <code>1.1.1.1</code> 或 <code>8.8.8.8</code>，并勾选「中国域名表」，确保国内网站走本地 CDN 解析不绕路，海外域名经代理隧道解析无污染。</li>
+<li><strong>默认代理模式：</strong>将「TCP 默认代理模式」与「UDP 默认代理模式」均设为<strong>「中国列表以外（大陆白名单）」</strong>，这样国内流量直接由路由器宽带出站，海外流量自动转发至节点。</li>
+<li><strong>按设备精细控制：</strong>在「访问控制」页中，你可以为特定局域网设备（例如 NAS 下载机或老人手机）单独指定「不代理」直连规则，也可以为 Apple TV 或开发主机单独指定特定的美国或日本落地节点。</li>
+</ul>
+          <h2 id="sec-4">四、开启后的验证与故障排查</h2>
+          <p>点击「保存并应用」后，回到顶部「基本设置」查看「运行状态」中 TCP、UDP 与 DNS 三项是否均亮起绿色「运行中」。如果发现国内网页打不开或速度异常，请先检查 OpenWrt 的「网络」→「防火墙」中是否开启了与透明代理冲突的硬件流量卸载（Flow Offloading），建议关闭「软件/硬件流量分载」以及 Turbo ACC 中的 FullCone NAT 冲突选项后再测试，通常即可恢复正常。</p>
+
+          <div class="callout" style="margin-top:1.75rem;">
+            <div class="callout-title">延伸阅读：配合基础知识理解更透彻</div>
+            <p>配置过程中遇到专业术语（如 Rule/Global、Tun 模式、协议或倍率）？点击下方词条快速查阅。</p>
+            <div class="hero-actions" style="margin-bottom:0;margin-top:0.75rem;">
+              <a class="btn btn-sm btn-secondary" href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a><a class="btn btn-sm btn-secondary" href="../../glossary/iplc-iepl/index.html">百科：IPLC / IEPL 专线</a>
+            </div>
+          </div>
+
+          <h2>相关实操教程</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">路由器</span></div>
+              <h3 class="card-title"><a href="../openwrt-openclash/index.html">OpenWrt OpenClash 安装内核、导入订阅与 DNS 防泄漏配置</a></h3>
+              <div class="card-footer"><a href="../openwrt-openclash/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">AI 与开发</span></div>
+              <h3 class="card-title"><a href="../chatgpt-client-setup/index.html">ChatGPT 网页与 App 专用分流策略组绑定固定地区节点教程</a></h3>
+              <div class="card-footer"><a href="../chatgpt-client-setup/index.html">查看教程 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-blue">AI 与开发</span></div>
+              <h3 class="card-title"><a href="../claude-cursor-proxy/index.html">Claude、Cursor 与 VS Code AI 编程插件代理配置实操指南</a></h3>
+              <div class="card-footer"><a href="../claude-cursor-proxy/index.html">查看教程 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#sec-1">一、OpenWrt 软路由部署 PassWall 前的硬件与固件核查</a></li><li><a href="#sec-2">二、在 PassWall 中导入机场订阅与更新节点</a></li><li><a href="#sec-3">三、基本设置、DNS 防污染与分流模式配置</a></li><li><a href="#sec-4">四、开启后的验证与故障排查</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../glossary/clash-singbox-rules/index.html">百科：分流规则与 Tun 模式</a></li><li><a href="../../glossary/iplc-iepl/index.html">百科：IPLC / IEPL 专线</a></li><li><a href="../../guides/index.html">全部 30 篇平台教程</a></li><li><a href="../../recommend/beginner/index.html">新手入门机场推荐</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>

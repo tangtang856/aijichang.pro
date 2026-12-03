@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比 | AI机场志</title>
+  <meta name="description" content="深入剖析 Clash/Mihomo 客户端中 Fake-IP 与 Redir-Host 两种 DNS 增强模式的底层运行流程，对比响应速度、本地局域网兼容性与防 DNS 污染能力。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aijichang.pro/blog/fake-ip-vs-redir-host/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI机场志">
+  <meta property="og:title" content="Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比 | AI机场志">
+  <meta property="og:description" content="深入剖析 Clash/Mihomo 客户端中 Fake-IP 与 Redir-Host 两种 DNS 增强模式的底层运行流程，对比响应速度、本地局域网兼容性与防 DNS 污染能力。">
+  <meta property="og:url" content="https://aijichang.pro/blog/fake-ip-vs-redir-host/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比 | AI机场志">
+  <meta name="twitter:description" content="深入剖析 Clash/Mihomo 客户端中 Fake-IP 与 Redir-Host 两种 DNS 增强模式的底层运行流程，对比响应速度、本地局域网兼容性与防 DNS 污染能力。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比","description":"深入剖析 Clash/Mihomo 客户端中 Fake-IP 与 Redir-Host 两种 DNS 增强模式的底层运行流程，对比响应速度、本地局域网兼容性与防 DNS 污染能力。","datePublished":"2026-11-17","dateModified":"2026-12-03","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"AI机场志","url":"https://aijichang.pro/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aijichang.pro/"},{"@type":"ListItem","position":2,"name":"博客文章","item":"https://aijichang.pro/blog/"},{"@type":"ListItem","position":3,"name":"Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比","item":"https://aijichang.pro/blog/fake-ip-vs-redir-host/"}]}</script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html" aria-label="AI机场志首页">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AI机场志</span>
+        <span class="brand-domain">aijichang.pro</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html" class="is-active" aria-current="page">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="打开站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">菜单</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="移动端导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+        <a href="../../glossary/index.html">知识百科</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="面包屑导航">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../../index.html">首页</a></li><li><a href="../../blog/index.html">博客文章</a></li><li aria-current="page">Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比</li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">协议与线路</span>
+          <h1>Clash 的 Fake-IP 与 Redir-Host 模式怎么选？原理与兼容性对比</h1>
+          <div class="page-meta-row">
+            <span>发布日期：2026-11-17</span>
+            <span>更新日期：2026-12-03</span>
+            <a href="../../recommend/beginner/index.html">查看相关推荐专题 &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="prose">
+          <div class="callout">
+            <div class="callout-title">核心结论速览</div>
+            <p>直接结论：Fake-IP 通过本地秒回虚拟保留 IP（198.18.0.0/16）省去了本地 DNS 解析等待，网页响应更快且彻底杜绝本地 DNS 污染，是绝大多数日常用户与软路由的首选；Redir-Host 则向本地返回真实 IP，更适合需要频繁使用 BT 下载、企业内网 VPN 叠加或对局域网设备解析有特殊依赖的开发者与办公用户。</p>
+          </div>
+          
+          <h2 id="s1">一、Fake-IP 与 Redir-Host 底层到底做了什么？</h2>
+          <p>当你在浏览器输入一个海外网址时，系统必须先通过 DNS 把域名翻译成 IP 地址，代理内核才能接管流量。<strong>Redir-Host</strong> 属于传统稳妥思路：代理客户端先帮系统向配置的真实 DNS 服务器查询并拿到真实 IP 返回给浏览器，等连接建立后再从域名缓存或 TLS SNI 信息反推规则决定直连还是走代理。</p><p><strong>Fake-IP</strong> 则采取了极为巧妙的“先上车后补票”机制：当系统查询任意域名时，代理内核根本不等待远程 DNS 回复，而是当场瞬间返回一个预留内网段虚拟地址（如 <code>198.18.x.x</code>）并在内存里记下“该假 IP 对应某某域名”。等浏览器拿着假 IP 发起请求时，内核立刻查表还原真实域名，如果是直连规则再做本地解析，如果是代理规则则直接把域名交由海外落地机去解析——本地完全不碰真实海外 DNS。</p>
+          <h2 id="s2">二、两种模式在真实使用中的优缺点对比</h2>
+          <ul><li><strong>首包响应与防污染（Fake-IP 完胜）：</strong>Fake-IP 省去了本地等待海外 DNS 解析的一个完整网络往返，网页首开更干脆，且因为海外域名解析全程在落地服务器完成，天然免疫本地 ISP 的 DNS 污染与劫持，同时能精准匹配离落地机最近的 CDN。</li><li><strong>特殊软件兼容性（Redir-Host 更省事）：</strong>某些不支持假 IP 段的软件——例如部分企业内网客户端、网银安全控件、BT/PT 做种软件、局域网投屏（AirPlay/DLNA）以及需要真实 Ping 诊断网络排障的运维工具——在 Fake-IP 下可能因为拿到 <code>198.18.x.x</code> 而报错。</li><li><strong>配置维护门槛：</strong>Fake-IP 需要配合完善的 <code>fake-ip-filter</code> 白名单列表，将局域网域名、NTP 校时、STUN 语音检测和国内登录验证域名放回真实解析；而 Redir-Host 只要配置好防污染加密 DNS（DoH/DoT），几乎不会干扰本机其他软件。</li></ul>
+          <h2 id="s3">三、给普通用户与进阶开发者的切换建议</h2>
+          <p>如果你主要用手机、电脑日常上网、看高清视频、使用 AI 工具和查资料，保持现代客户端默认的 <strong>Fake-IP 模式</strong>（配合主流规则集自带的 <code>fake-ip-filter</code>）即可获得最顺滑的网页响应和最干净的防污染体验。</p><p>如果你在公司电脑上必须同时开启企业零信任 VPN、频繁使用终端 <code>nslookup/ping</code> 调试服务器，或者在 NAS 上挂 PT 下载遇到 Tracker 连接异常，只需在配置中把对应内网域名加入 <code>fake-ip-filter</code>，或者直接切换为 <strong>Redir-Host + DoH/DoT 分流 DNS</strong>，就能兼顾代理顺畅与专业工具兼容。</p>
+
+          <h2>相关推荐阅读</h2>
+          <div class="grid-3" style="margin-top:0.85rem;">
+            
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">协议与线路</span></div>
+              <h3 class="card-title"><a href="../vless-protocol-deep-dive/index.html">VLESS 协议为什么越来越流行？性能优势与客户端适配盘点</a></h3>
+              <div class="card-footer"><a href="../vless-protocol-deep-dive/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">协议与线路</span></div>
+              <h3 class="card-title"><a href="../self-hosted-vps-vs-airport/index.html">自己买海外 VPS 搭建节点好，还是直接买现成机场划算？</a></h3>
+              <div class="card-footer"><a href="../self-hosted-vps-vs-airport/index.html">阅读 &rarr;</a></div>
+            </div>
+            <div class="card">
+              <div class="card-meta"><span class="badge badge-gray">协议与线路</span></div>
+              <h3 class="card-title"><a href="../router-proxy-vs-client-proxy/index.html">软路由全局科学分流 vs 单设备装客户端：优缺点与维护成本对比</a></h3>
+              <div class="card-footer"><a href="../router-proxy-vs-client-proxy/index.html">阅读 &rarr;</a></div>
+            </div>
+          </div>
+        </article>
+        
+    <aside class="sidebar" aria-label="侧边栏导航">
+      
+      <div class="sidebar-box">
+        <h3>文章目录</h3>
+        <ul class="toc-list">
+          <li><a href="#s1">一、Fake-IP 与 Redir-Host 底层到底做了什么？</a></li><li><a href="#s2">二、两种模式在真实使用中的优缺点对比</a></li><li><a href="#s3">三、给普通用户与进阶开发者的切换建议</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>相关专题与工具</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../recommend/beginner/index.html">进入对应场景机场推荐</a></li><li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li><li><a href="../../compare/index.html">机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台使用教程中心</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>最新更新档案</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../review/breezenet/index.html">微风网络（Breezenet） 评测</a></li><li><a href="../../review/muguang/index.html">暮光网络（Twilight） 评测</a></li><li><a href="../../review/feimaoyun/index.html">飞猫云（FlyCat） 评测</a></li><li><a href="../../review/wuyou/index.html">无忧（WorryFree） 评测</a></li>
+          <li><a href="../../editorial-policy/index.html">查看透明评价规则 &rarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AI机场志 · aijichang.pro</div>
+          <p class="footer-desc">专注中文机场推荐、VPN 节点资料整理、透明每 GB 成本核算与全平台客户端教程。坚持区分官方公开资料与独立测速边界，不虚构评分与测速数据。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心栏目</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../airport/index.html">机场品牌资料库</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 配置教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 配置教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 配置教程</a></li>
+            <li><a href="../../glossary/index.html">代理技术知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范与信息</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI机场志 (aijichang.pro) · 仅提供网络技术资讯整理，不直接提供代理服务</span>
+        <span>最后全站核验：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</span>
+        <input id="site-search-input" type="search" placeholder="搜索机场品牌、排行榜、协议、客户端教程（如：微风网络、隐形人、性价比、Clash）..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-secondary" data-search-close>关闭</button>
+      </div>
+      <div id="site-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>
